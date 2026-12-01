@@ -53,7 +53,7 @@ class PackagedDatabaseTest {
             }
             assertTrue(foundIds.contains("first-aid-burn"))
         }
-        assertEquals(53, db.guideDao().countries().first().size)
+        assertEquals(57, db.guideDao().countries().first().size)
         assertEquals(2, db.guideDao().images("ammo-reference-scope").first().size)
     }
 

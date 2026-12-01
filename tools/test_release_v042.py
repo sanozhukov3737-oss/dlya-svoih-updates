@@ -66,13 +66,19 @@ class ReleaseV043Test(unittest.TestCase):
         self.assertIn("imageRightsLabel", detail)
 
     def test_android_test_card_count_matches_the_catalog(self):
-        """PackagedDatabaseTest asserts an exact row count; it drifted for many releases."""
+        """PackagedDatabaseTest asserts exact row counts; they drifted for many releases."""
         source = (ROOT / "app/src/androidTest/java/ru/dlyasvoih/app/PackagedDatabaseTest.kt").read_text(encoding="utf-8")
-        expected = re.search(r"assertEquals\((\d+)L, cursor\.getLong\(0\)\)", source)
-        self.assertIsNotNone(expected, "card count assertion not found")
         catalog = json.loads((ROOT / "content/catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(int(expected.group(1)), len(catalog["cards"]),
-                         "PackagedDatabaseTest expects a stale card count")
+        checks = [
+            (r"assertEquals\((\d+)L, cursor\.getLong\(0\)\)", len(catalog["cards"]), "cards"),
+            (r"assertEquals\((\d+), db\.guideDao\(\)\.countries\(\)\.first\(\)\.size\)",
+             len(catalog["countries"]), "countries"),
+        ]
+        for pattern, expected, label in checks:
+            found = re.search(pattern, source)
+            self.assertIsNotNone(found, f"{label} assertion not found in PackagedDatabaseTest")
+            self.assertEqual(int(found.group(1)), expected,
+                             f"PackagedDatabaseTest expects a stale {label} count")
 
     def test_release_request_matches_the_build(self):
         """build-apk.yml reads content/releases/app-<versionName>.json before publishing."""
