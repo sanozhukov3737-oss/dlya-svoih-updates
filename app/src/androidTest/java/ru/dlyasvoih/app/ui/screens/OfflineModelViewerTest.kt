@@ -11,6 +11,7 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.*
+import org.junit.Assume.assumeTrue
 import org.junit.Rule
 import org.junit.Test
 import android.os.ParcelFileDescriptor
@@ -21,7 +22,21 @@ import java.util.concurrent.atomic.AtomicReference
 class OfflineModelViewerTest {
     @get:Rule val compose = createComposeRule()
 
+    /**
+     * Since 0.3.139 the GLB files ship as a separate optional download (build.gradle.kts
+     * excludes viewer3d GLB files from every APK), so an installed APK carries the registry
+     * but no geometry. These tests verify *packaged* models; they are skipped when the build
+     * has no geometry bundled instead of failing on a collection the user has not downloaded.
+     */
+    private fun bundledModels(): List<OfflineModel> {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        return OfflineModelFiles.models(context).filter { model ->
+            runCatching { context.assets.open("viewer3d/" + model.file).close() }.isSuccess
+        }
+    }
+
     @Test fun modelIsAttachedOnlyToItsExactCardAndDialogCloses() {
+        assumeTrue("No model geometry is bundled in this build", bundledModels().isNotEmpty())
         compose.setContent {
             MaterialTheme {
                 OfflineModelAction("ref-v8-tmn-46", true)
@@ -37,6 +52,7 @@ class OfflineModelViewerTest {
     }
 
     @Test fun packagedModelActuallyRendersWithNetworkAccessDisabled() {
+        assumeTrue("No model geometry is bundled in this build", bundledModels().isNotEmpty())
         lateinit var viewer: WebView
         compose.setContent { MaterialTheme(colorScheme = androidx.compose.material3.darkColorScheme()) { OfflineModelDialog(onViewerCreated = { viewer = it }, onDismiss = {}) } }
         compose.waitForIdle()
@@ -96,6 +112,7 @@ class OfflineModelViewerTest {
     }
 
     @Test fun galleryOpensTheChosenModelAndReturnsToTheList() {
+        assumeTrue("No model geometry is bundled in this build", bundledModels().isNotEmpty())
         compose.setContent { MaterialTheme { OfflineModelGallery {} } }
         compose.onNodeWithTag("offline_3d_gallery").assertIsDisplayed()
         compose.onNodeWithTag("offline_3d_gallery_list").performScrollToNode(hasTestTag("offline_model:m18a1-claymore"))
@@ -109,10 +126,13 @@ class OfflineModelViewerTest {
 
     @Test fun everyPackagedModelRendersWithoutNetworkAndUsesItsOwnAsset() {
         val context = ApplicationProvider.getApplicationContext<Context>()
-        val models = OfflineModelFiles.models(context)
-        assertTrue(models.size >= 19)
+        // Only geometry that actually ships in the APK can be validated here; the rest of the
+        // registry belongs to the optional download and is verified by its own pack checks.
+        val models = bundledModels()
+        assumeTrue("No model geometry is bundled in this build", models.isNotEmpty())
+        assertTrue(models.size >= 1)
         lateinit var viewer: WebView
-        val selectedModel = mutableStateOf("tm-46")
+        val selectedModel = mutableStateOf(models.first().id)
         compose.setContent { MaterialTheme {
             key(selectedModel.value) {
                 OfflineModelDialog(modelId = selectedModel.value, onViewerCreated = { viewer = it }, onDismiss = {})
