@@ -159,13 +159,14 @@ class ComparisonSheetTest {
         val wrong = card("Wrong", "| Цвет | Белый |").copy(categoryId = "Other")
         show(a, options + wrong)
         compose.onNodeWithTag("comparison_choose").performClick()
-        compose.onNodeWithTag("comparison_search").performTextInput("wrong")
-        // Typing changes the query; the filtered list recomposes asynchronously. Wait for the
-        // empty state instead of asserting on the first frame after input.
+        compose.onNodeWithTag("comparison_search").performTextReplacement("wrong")
+        // Typing changes the query; the filtered list recomposes asynchronously. The empty
+        // state sits behind the soft keyboard in the dialog, so assert that it is rendered
+        // rather than that every pixel of it is currently on screen.
         compose.waitUntil(10_000) {
             compose.onAllNodesWithText("Карточки не найдены").fetchSemanticsNodes().isNotEmpty()
         }
-        compose.onNodeWithText("Карточки не найдены").assertIsDisplayed()
+        compose.onNodeWithText("Карточки не найдены").assertExists()
         compose.onNodeWithTag("comparison_search").performTextReplacement("z26")
         compose.onNodeWithTag("comparison_option_Z26").assertIsDisplayed().performClick()
         compose.onNodeWithTag("comparison_apply").performClick()
