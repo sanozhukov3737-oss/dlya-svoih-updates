@@ -18,15 +18,17 @@ class CatalogSearchTests(unittest.TestCase):
         cls.directory = tempfile.TemporaryDirectory()
         cls.addClassCleanup(cls.directory.cleanup)
         sources = ['app/src/main/java/ru/dlyasvoih/app/data/CatalogSearch.java', 'test-common/HostSearchChecks.java']
-        subprocess.run([cls.java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', cls.directory.name,
-                        *[str(ROOT/p) for p in sources]], check=True, capture_output=True, timeout=30)
+        subprocess.run([cls.java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                        '-d', cls.directory.name, *[str(ROOT/p) for p in sources]],
+                       check=True, capture_output=True, timeout=30)
         cls.db = sqlite3.connect(':memory:')
         cls.addClassCleanup(cls.db.close)
         with sqlite3.connect(ROOT/'app/src/main/assets/database/guide-v29.db') as source: source.backup(cls.db)
 
     def plan(self, query):
         output = subprocess.check_output([self.java, '-cp', self.directory.name,
-                    'ru.dlyasvoih.app.data.HostSearchChecks', query], text=True, timeout=10).splitlines()
+                    'ru.dlyasvoih.app.data.HostSearchChecks', query], text=True, encoding='utf-8',
+                    timeout=10).splitlines()
         it = iter(output)
         where = base64.b64decode(next(it)).decode()
         args = [base64.b64decode(next(it)).decode() for _ in range(int(next(it))) ]
@@ -136,7 +138,8 @@ class CatalogSearchTests(unittest.TestCase):
             self.db.execute('ROLLBACK TO probes');self.db.execute('RELEASE probes')
 
     def test_sql_bindings_and_normalization(self):
-        output = subprocess.check_output([self.java,'-cp',self.directory.name,'ru.dlyasvoih.app.data.HostSearchChecks'],text=True)
+        output = subprocess.check_output([self.java,'-cp',self.directory.name,'ru.dlyasvoih.app.data.HostSearchChecks'],
+                                         text=True, encoding='utf-8')
         self.assertIn('checks passed',output)
 
 if __name__=='__main__': unittest.main()

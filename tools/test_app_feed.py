@@ -21,7 +21,7 @@ class AppFeedTests(unittest.TestCase):
         self.catalog = dict(formatVersion=1, contentVersion=147, url='https://example.com/catalog-147.zip',
                             bytes=100, sha256='a' * 64, changes='Каталог', minAppCode=116)
         self.previous = self.root / 'before.json'
-        self.previous.write_text(json.dumps(self.catalog))
+        self.previous.write_text(json.dumps(self.catalog), encoding='utf-8')
         self.output = self.root / 'latest.json'
         self.metadata = dict(packageName='ru.dlyasvoih.app', versionCode=118, versionName='0.3.114', minSdk=26, signerSha256='b' * 64)
 
@@ -36,7 +36,7 @@ class AppFeedTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(before).hexdigest(), feed['app']['sha256'])
         self.assertEqual(len(before), feed['app']['bytes'])
         self.assertEqual(before, self.apk.read_bytes())
-        self.assertEqual(feed, json.loads(self.output.read_text()))
+        self.assertEqual(feed, json.loads(self.output.read_text(encoding='utf-8')))
 
     def test_apk_signing_tool_failure_stops_publication(self):
         with patch('build_app_feed.subprocess.run', side_effect=subprocess.CalledProcessError(1, 'apksigner')):
@@ -98,7 +98,7 @@ class AppFeedTests(unittest.TestCase):
 
     def test_same_or_lower_version_and_changed_key_are_rejected(self):
         previous = self.write()
-        self.previous.write_text(json.dumps(previous))
+        self.previous.write_text(json.dumps(previous), encoding='utf-8')
         self.output.unlink()
         for code, key in ((118, 'b'), (117, 'b'), (119, 'c')):
             self.metadata.update(versionCode=code, signerSha256=key * 64)
@@ -119,7 +119,8 @@ class AppFeedTests(unittest.TestCase):
             write_app_feed(self.apk, self.previous, 'https://example.com/a.apk', self.apk)
 
     def recovery_fixture(self):
-        self.previous.write_text(json.dumps(dict(self.catalog, app=dict(formatVersion=1, **INITIAL_GITHUB_APK))))
+        self.previous.write_text(json.dumps(dict(self.catalog, app=dict(formatVersion=1, **INITIAL_GITHUB_APK))),
+                                 encoding='utf-8')
         self.metadata = {k: v for k, v in RECOVERED_PC_APK.items() if k != 'url'}
 
     def write_recovery(self, enabled=True):
@@ -152,9 +153,9 @@ class AppFeedTests(unittest.TestCase):
             with self.subTest(side=side, field=field):
                 self.recovery_fixture()
                 if side == 'previous':
-                    feed = json.loads(self.previous.read_text())
+                    feed = json.loads(self.previous.read_text(encoding='utf-8'))
                     feed['app'][field] = value
-                    self.previous.write_text(json.dumps(feed))
+                    self.previous.write_text(json.dumps(feed), encoding='utf-8')
                 else:
                     self.metadata[field] = value
                 with self.assertRaisesRegex(ValueError, 'existing signing key'):
@@ -164,7 +165,7 @@ class AppFeedTests(unittest.TestCase):
     def test_later_key_change_remains_blocked_after_recovery(self):
         self.recovery_fixture()
         previous = self.write_recovery()
-        self.previous.write_text(json.dumps(previous))
+        self.previous.write_text(json.dumps(previous), encoding='utf-8')
         self.output.unlink()
         self.metadata.update(versionCode=121, versionName='0.3.117', signerSha256='c' * 64)
         with self.assertRaisesRegex(ValueError, 'existing signing key'):

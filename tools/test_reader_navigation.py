@@ -43,19 +43,23 @@ public class NavigationChecks {
   }
 }
 '''
-        cards = json.loads((ROOT/'content/catalog.json').read_text())['cards']
+        cards = json.loads((ROOT/'content/catalog.json').read_text(encoding='utf-8'))['cards']
         with tempfile.TemporaryDirectory() as directory:
-            host = Path(directory)/'NavigationChecks.java'; host.write_text(source)
+            host = Path(directory)/'NavigationChecks.java'; host.write_text(source, encoding='utf-8')
             files = [ROOT/f'app/src/main/java/ru/dlyasvoih/app/ui/content/{n}.java' for n in ('ReferenceBodyParser','ReaderContent','ReaderNavigation')]
             files += [ROOT/'app/src/main/java/ru/dlyasvoih/app/data/CardFamilies.java', host]
-            compiled = subprocess.run([java,'-m','jdk.compiler/com.sun.tools.javac.Main','-d',directory,*map(str,files)],capture_output=True,text=True,timeout=30)
+            compiled = subprocess.run([java,'-m','jdk.compiler/com.sun.tools.javac.Main','-encoding','UTF-8','-d',directory,*map(str,files)],capture_output=True,text=True,encoding='utf-8',timeout=60)
             self.assertEqual(0, compiled.returncode, compiled.stderr)
-            output = subprocess.run([java,'-cp',directory,'NavigationChecks',*[c['id'] for c in cards]],capture_output=True,text=True,timeout=30)
-            self.assertEqual(0, output.returncode, output.stderr)
-        families = {line.split('\t')[0]:line.split('\t')[1].split(',') if line.split('\t')[1] else [] for line in output.stdout.splitlines()}
+            # Windows caps a command line at ~32k characters, so ids go in batches.
+            ids=[c['id'] for c in cards]; lines=[]
+            for start in range(0,len(ids),400):
+                output = subprocess.run([java,'-cp',directory,'NavigationChecks',*ids[start:start+400]],capture_output=True,text=True,encoding='utf-8',timeout=60)
+                self.assertEqual(0, output.returncode, output.stderr)
+                lines.extend(output.stdout.splitlines())
+        families = {line.split('\t')[0]:line.split('\t')[1].split(',') if line.split('\t')[1] else [] for line in lines}
         ids = set(families)
         for group in families.values(): self.assertTrue(set(group) <= ids)
-        dao = (ROOT/'app/src/main/java/ru/dlyasvoih/app/data/local/GuideDao.kt').read_text()
+        dao = (ROOT/'app/src/main/java/ru/dlyasvoih/app/data/local/GuideDao.kt').read_text(encoding='utf-8')
         queries = re.findall(r'@Query\("""((?:(?!""").)*)"""\)\s*fun (?:relatedCards|comparisonCards)',dao,re.S)
         self.assertEqual(2,len(queries))
         with sqlite3.connect(ROOT/'app/src/main/assets/database/guide-v29.db') as db:

@@ -44,11 +44,11 @@ class UpdateFeedTests(unittest.TestCase):
             signerSha256='b' * 64, changes='Приложение')
         feed = describe_pack(self.pack, 'https://example.com/catalog-147.zip')
         feed['app'] = app
-        previous.write_text(json.dumps(feed))
+        previous.write_text(json.dumps(feed), encoding='utf-8')
         output = Path(self.directory.name) / 'new-feed.json'
         result = write_feed(self.pack, 'https://example.com/catalog-next.zip', output, previous_feed=previous)
         self.assertEqual(app, result['app'])
-        self.assertEqual(app, json.loads(output.read_text())['app'])
+        self.assertEqual(app, json.loads(output.read_text(encoding='utf-8'))['app'])
 
     def test_rejects_package_with_mismatched_declared_version(self):
         broken = Path(self.directory.name) / 'wrong-version.zip'

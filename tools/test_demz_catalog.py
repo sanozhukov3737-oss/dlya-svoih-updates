@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class DemzCatalogTests(unittest.TestCase):
     def test_every_product_page_has_a_real_card_mapping(self):
-        coverage = json.loads((ROOT / 'research/demz-catalog-coverage-2026-10-19.json').read_text())
-        catalog = json.loads((ROOT / 'content/catalog.json').read_text())
+        coverage = json.loads((ROOT / 'research/demz-catalog-coverage-2026-10-19.json').read_text(encoding='utf-8'))
+        catalog = json.loads((ROOT / 'content/catalog.json').read_text(encoding='utf-8'))
         cards = {c['id']: c for c in catalog['cards']}
         products = {p['key']: p for p in coverage['products']}
         self.assertEqual(set(range(3, 89)), {o['page'] for o in coverage['observations']})
@@ -23,7 +23,7 @@ class DemzCatalogTests(unittest.TestCase):
                 self.assertTrue(cards[entry['cardId']]['images'])
 
     def test_components_and_suffix_variants_keep_separate_identities(self):
-        catalog = json.loads((ROOT / 'content/catalog.json').read_text())
+        catalog = json.loads((ROOT / 'content/catalog.json').read_text(encoding='utf-8'))
         cards = {c['id']: c for c in catalog['cards']}
         self.assertEqual('munition-components', cards['demzref-shell-hull-m795']['categoryId'])
         self.assertEqual('artillery', cards['artillery-m795']['categoryId'])

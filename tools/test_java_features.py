@@ -18,10 +18,10 @@ class JavaFeatureTests(unittest.TestCase):
         sources = [ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/CatalogHierarchy.java',
                    ROOT / 'test-common/HostUavHierarchyChecks.java']
         with tempfile.TemporaryDirectory() as directory:
-            subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', directory,
-                            *map(str, sources)], check=True, capture_output=True, timeout=30)
+            subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                            '-d', directory, *map(str, sources)], check=True, capture_output=True, timeout=30)
             checked = subprocess.run([java, '-cp', directory, 'ru.dlyasvoih.app.ui.HostUavHierarchyChecks'],
-                                     check=True, capture_output=True, text=True, timeout=30)
+                                     check=True, capture_output=True, text=True, encoding='utf-8', timeout=30)
             self.assertIn('UAV hierarchy checks passed', checked.stdout)
 
     def test_apk_identity_version_and_signature_policy(self):
@@ -31,8 +31,8 @@ class JavaFeatureTests(unittest.TestCase):
         sources = [ROOT / 'app/src/main/java/ru/dlyasvoih/app/data/update/ApkUpdatePolicy.java',
                    ROOT / 'test-common/HostApkChecks.java']
         with tempfile.TemporaryDirectory() as directory:
-            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', directory,
-                *map(str, sources)], capture_output=True, text=True, timeout=30)
+            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                '-d', directory, *map(str, sources)], capture_output=True, text=True, encoding='utf-8', timeout=30)
             self.assertEqual(0, compiled.returncode, compiled.stdout + compiled.stderr)
             checked = subprocess.run([java, '-cp', directory, 'ru.dlyasvoih.app.data.update.HostApkChecks'],
                 capture_output=True, text=True, timeout=30)
@@ -48,8 +48,8 @@ class JavaFeatureTests(unittest.TestCase):
                    ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/ReaderIndex.java',
                    ROOT / 'test-common/HostFeatureChecks.java']
         with tempfile.TemporaryDirectory() as directory:
-            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', directory,
-                *map(str, sources)], capture_output=True, text=True, timeout=30)
+            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                '-d', directory, *map(str, sources)], capture_output=True, text=True, encoding='utf-8', timeout=30)
             self.assertEqual(0, compiled.returncode, compiled.stdout + compiled.stderr)
             checked = subprocess.run([java, '-cp', directory, 'ru.dlyasvoih.app.data.update.HostFeatureChecks'],
                 capture_output=True, text=True, timeout=30)
@@ -64,8 +64,8 @@ class JavaFeatureTests(unittest.TestCase):
                    ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/content/ReaderContent.java',
                    ROOT / 'test-common/HostReaderContentChecks.java']
         with tempfile.TemporaryDirectory() as directory:
-            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', directory,
-                *map(str, sources)], capture_output=True, text=True, timeout=30)
+            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                '-d', directory, *map(str, sources)], capture_output=True, text=True, encoding='utf-8', timeout=30)
             self.assertEqual(0, compiled.returncode, compiled.stdout + compiled.stderr)
             checked = subprocess.run([java, '-cp', directory, 'ru.dlyasvoih.app.ui.content.HostReaderContentChecks'],
                 capture_output=True, text=True, timeout=30)
@@ -75,9 +75,10 @@ class JavaFeatureTests(unittest.TestCase):
             # Check both editorial boundaries used by this catalog, including
             # source notes introduced in 196. The Java fixture above also tests
             # all supported headings and transitions back to article sections.
-            cards = json.loads((ROOT / 'content/catalog.json').read_text())['cards']
+            cards = json.loads((ROOT / 'content/catalog.json').read_text(encoding='utf-8'))['cards']
             payload = Path(directory) / 'cards.txt'
-            payload.write_text('\n'.join(base64.b64encode(c['body'].encode()).decode() for c in cards) + '\n')
+            payload.write_text('\n'.join(base64.b64encode(c['body'].encode()).decode() for c in cards) + '\n',
+                               encoding='utf-8')
             projected = subprocess.run([java, '-cp', directory, 'ru.dlyasvoih.app.ui.content.HostReaderContentChecks', str(payload)],
                 capture_output=True, text=True, timeout=30)
             self.assertEqual(0, projected.returncode, projected.stderr)

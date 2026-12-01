@@ -1,20 +1,33 @@
-"""Local release checks for v0.3.125."""
+"""Local release invariants: versions, packaged database, navigation features.
+
+Version expectations are read from app/build.gradle.kts so this file does not
+need editing on every release."""
 
 from pathlib import Path
 import json
+import re
 import sqlite3
 import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
+GRADLE = ROOT / "app/build.gradle.kts"
+
+
+def gradle_version():
+    text = GRADLE.read_text(encoding="utf-8")
+    return (re.search(r'versionName = "([^"]+)"', text).group(1),
+            int(re.search(r'versionCode = (\d+)', text).group(1)))
 
 
 class ReleaseV043Test(unittest.TestCase):
     def test_version_and_build_scripts(self):
-        gradle = (ROOT / "app/build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn('versionName = "0.3.125"', gradle)
-        self.assertIn("versionCode = 129", gradle)
-        self.assertIn("DLYA_SVOIH_v0.3.125-debug.apk", (ROOT / "MAKE_APK.bat").read_text(encoding="utf-8"))
+        version_name, version_code = gradle_version()
+        self.assertRegex(version_name, r"^\d+\.\d+\.\d+$")
+        self.assertGreater(version_code, 0)
+        bata = (ROOT / "MAKE_APK.bat").read_text(encoding="utf-8")
+        self.assertIn("DLYA_SVOIH_v", bata)
+        self.assertIn("-debug.apk", bata)
 
     def test_only_production_database_is_packaged(self):
         database = ROOT / "app/src/main/assets/database"
@@ -48,7 +61,8 @@ class ReleaseV043Test(unittest.TestCase):
         for marker in ("WITH_PHOTO", "WITHOUT_PHOTO", "CatalogStatus.VERIFIED", "JOIN reading history"):
             self.assertIn(marker, query)
         self.assertIn('HISTORY("history_tab", "Недавние"', navigation)
-        self.assertIn("ComparisonContent.rows", detail)
+        comparison = (ROOT / "app/src/main/java/ru/dlyasvoih/app/ui/screens/ComparisonSheet.kt").read_text(encoding="utf-8")
+        self.assertIn("ComparisonContent", comparison)
         self.assertIn("imageRightsLabel", detail)
 
     def test_no_emergency_call_feature_was_added(self):

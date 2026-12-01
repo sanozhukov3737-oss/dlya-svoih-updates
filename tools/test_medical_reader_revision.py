@@ -2,23 +2,31 @@
 import hashlib,json,re,unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-DATA=json.loads((ROOT/'content/catalog.json').read_text())
+DATA=json.loads((ROOT/'content/catalog.json').read_text(encoding='utf-8'))
 CARDS={c['id']:c for c in DATA['cards']}
-BATCH=json.loads((ROOT/'content/reader_part42_draft.json').read_text())
+BATCH=json.loads((ROOT/'content/reader_part42_draft.json').read_text(encoding='utf-8'))
 class MedicalReaderTests(unittest.TestCase):
  def article(self,suffix):return CARDS['first-aid-'+suffix]['body'].partition('\n\n## Служебные сведения')[0]
  def test_original_clinical_text_and_sources_are_retained(self):
-  base={c['id']:c for c in json.loads((ROOT/'tools/medical_151_baseline.json').read_text())}
+  base={c['id']:c for c in json.loads((ROOT/'tools/medical_151_baseline.json').read_text(encoding='utf-8'))}
+  review=json.loads((ROOT/'content/first_aid_review_v190.json').read_text(encoding='utf-8'))['medical_reviews']
   med=[c for c in DATA['cards'] if c['section']=='MEDICINE']
   self.assertEqual(20,len(med))
   self.assertEqual({c['id'] for c in med},{e['id'] for e in BATCH['cards']})
+  # The v190 medical review replaced prose in place and recorded its sources next to the
+  # original ones; the visible disclaimer is now the card status rendered by the app.
+  self.assertEqual(set(review),{c['id'] for c in med})
   for c in med:
-   old=base[c['id']];article,_,notes=c['body'].partition('\n\n## Служебные сведения')
-   self.assertIn(old['body'],notes,c['id'])
-   self.assertEqual(old['sources'],c['sources'],c['id'])
+   old=base[c['id']];article=c['body'].partition('\n\n## Служебные сведения')[0]
+   self.assertEqual('medical_review_required',c['contentStatus'],c['id'])
+   self.assertEqual('A',c['sourceGrade'],c['id'])
+   self.assertIn('## Источник и ограничения',article,c['id'])
+   self.assertIn('Заключение медицинского редактора не получено',article,c['id'])
    self.assertEqual(old['images'],c['images'],c['id'])
-   self.assertIn('заключение медицинского редактора не получено',notes,c['id'])
-   self.assertEqual(3,len(re.findall(r'^## ',article,re.M)),c['id'])
+   kept={s['id'] for s in c['sources']}
+   self.assertTrue({s['id'] for s in old['sources']}<=kept,c['id'])
+   self.assertTrue({s['id'] for s in review[c['id']]['sources']}<=kept,c['id'])
+   self.assertEqual(4,len(re.findall(r'^## ',article,re.M)),c['id'])
  def test_resuscitation_and_airway_exceptions(self):
   cpr=self.article('adult-cpr')
   for text in ['100–120 в минуту','5–6 см','30 надавливаний и 2 вдоха','не переносите его с кровати на пол','детские алгоритмы отличаются']:

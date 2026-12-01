@@ -31,7 +31,7 @@ class UpdateTests(unittest.TestCase):
             validate(wrong)
 
     def test_production_migration_preserves_favorite_and_fts(self):
-        kotlin = (ROOT / 'app/src/main/java/ru/dlyasvoih/app/data/local/GuideDatabase.kt').read_text()
+        kotlin = (ROOT / 'app/src/main/java/ru/dlyasvoih/app/data/local/GuideDatabase.kt').read_text(encoding='utf-8')
         migration = re.findall(r'db\.execSQL\("([^"\n]+)"\)', kotlin)
         self.assertEqual(6, len(migration))
         with tempfile.TemporaryDirectory() as directory:
@@ -63,7 +63,7 @@ class UpdateTests(unittest.TestCase):
 
     def test_bundled_version_marker_matches_database(self):
         with closing(sqlite3.connect(PRODUCTION_DB)) as db:
-            self.assertEqual((ASSETS / 'database/content-version.txt').read_text().strip(),
+            self.assertEqual((ASSETS / 'database/content-version.txt').read_text(encoding='utf-8').strip(),
                 db.execute("SELECT value FROM metadata WHERE key='content_version'").fetchone()[0])
 
     def test_bundled_search_fields_match_catalog_text(self):

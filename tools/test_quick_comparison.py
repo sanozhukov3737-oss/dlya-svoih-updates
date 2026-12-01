@@ -18,15 +18,16 @@ class QuickComparisonTests(unittest.TestCase):
                    for name in ('ReferenceBodyParser', 'ReaderContent', 'ComparisonContent')]
         sources.append(ROOT / 'test-common/HostComparisonChecks.java')
         with tempfile.TemporaryDirectory() as directory:
-            result = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', directory,
-                                     *map(str, sources)], capture_output=True, text=True, timeout=30)
+            result = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                                     '-d', directory, *map(str, sources)],
+                                    capture_output=True, text=True, encoding='utf-8', timeout=30)
             self.assertEqual(0, result.returncode, result.stderr)
             result = subprocess.run([java, '-cp', directory, 'ru.dlyasvoih.app.ui.content.HostComparisonChecks'],
-                                    capture_output=True, text=True, timeout=30)
+                                    capture_output=True, text=True, encoding='utf-8', timeout=30)
             self.assertEqual(0, result.returncode, result.stderr)
 
     def test_comparison_never_crosses_categories_or_sections(self):
-        dao = (ROOT / 'app/src/main/java/ru/dlyasvoih/app/data/local/GuideDao.kt').read_text()
+        dao = (ROOT / 'app/src/main/java/ru/dlyasvoih/app/data/local/GuideDao.kt').read_text(encoding='utf-8')
         query = re.search(r'@Query\("""((?:(?!""").)*)"""\)\s*fun comparisonCards', dao, re.S).group(1)
 
         def compare(db, current, family):

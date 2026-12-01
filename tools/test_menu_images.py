@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class MenuImagesTest(unittest.TestCase):
     def test_all_menu_photos_are_application_resources(self):
-        source = (ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/screens/CatalogMenuIcon.kt').read_text()
+        source = (ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/screens/CatalogMenuIcon.kt').read_text(encoding='utf-8')
         resources = set(re.findall(r'photo = R\.drawable\.(\w+)', source))
         self.assertEqual(7, len(resources))
         self.assertNotIn('assetPath', source)

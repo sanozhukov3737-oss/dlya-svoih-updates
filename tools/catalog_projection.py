@@ -35,7 +35,8 @@ def projections(cards):
         helper = work / 'CatalogProjection.java'
         helper.write_text(JAVA, encoding='utf-8')
         production = ROOT / 'app/src/main/java/ru/dlyasvoih/app'
-        subprocess.run(['java', '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-d', str(work),
+        subprocess.run(['java', '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+            '-d', str(work),
             str(production / 'data/CatalogSearch.java'),
             str(production / 'ui/content/ReferenceBodyParser.java'),
             str(production / 'ui/content/ReaderContent.java'), str(helper)], check=True, timeout=60)
@@ -44,7 +45,7 @@ def projections(cards):
             for value in (card['title'], card['summary'], card['body'], ' '.join(card['tags'])))
             for card in cards) + '\n', encoding='ascii')
         result = subprocess.run(['java', '-cp', str(work), 'CatalogProjection', str(payload)],
-            capture_output=True, text=True, check=True, timeout=60)
+            capture_output=True, text=True, encoding='utf-8', check=True, timeout=60)
         pairs = [[base64.b64decode(value).decode() for value in line.split('\t')]
             for line in result.stdout.splitlines()]
         if len(pairs) != len(cards):

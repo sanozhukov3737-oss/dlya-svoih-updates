@@ -20,6 +20,8 @@ phone = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(phone)
 
 
+@unittest.skipIf(os.name == 'nt',
+                 'The simulated adb is a shebang script; device evidence is captured on Linux or a real phone')
 class PhoneCaptureTest(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -93,7 +95,7 @@ class PhoneCaptureTest(unittest.TestCase):
             self.assertTrue(evidence['physicalDevice'])
             self.assertEqual(evidence['manualFunctionalReview'], 'not-asserted-by-capture-script')
             self.assertNotIn('favoritesPreserved', evidence)
-        calls = [json.loads(line) for line in self.log.read_text().splitlines()]
+        calls = [json.loads(line) for line in self.log.read_text(encoding='utf-8').splitlines()]
         self.assertFalse(any(call[:1] in (['install'], ['uninstall'], ['push'], ['root']) for call in calls))
         self.assertFalse(any('clear' in call or 'grant' in call for call in calls))
 
@@ -124,7 +126,7 @@ class PhoneCaptureTest(unittest.TestCase):
     def test_requested_wrong_phase_does_not_downgrade(self):
         with self.assertRaisesRegex(ValueError, 'Не удаляйте и не откатывайте'):
             phone.read_phase(str(self.adb), 'PHONE1', 'before')
-        calls = [json.loads(line) for line in self.log.read_text().splitlines()]
+        calls = [json.loads(line) for line in self.log.read_text(encoding='utf-8').splitlines()]
         self.assertEqual(len(calls), 1)
 
 

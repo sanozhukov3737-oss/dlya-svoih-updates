@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 class UavHandbookTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.coverage = json.loads((ROOT / 'research/uav-handbook-coverage-2026-10-19.json').read_text())
-        catalog = json.loads((ROOT / 'content/catalog.json').read_text())
+        cls.coverage = json.loads((ROOT / 'research/uav-handbook-coverage-2026-10-19.json').read_text(encoding='utf-8'))
+        catalog = json.loads((ROOT / 'content/catalog.json').read_text(encoding='utf-8'))
         cls.cards = {card['id']: card for card in catalog['cards']}
 
     def test_every_table_row_maps_to_a_card_and_exterior_policy(self):

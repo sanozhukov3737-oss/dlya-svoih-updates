@@ -47,23 +47,23 @@ public class AuditReaderTables {
 }'''
     with tempfile.TemporaryDirectory(prefix='catalog-reader-audit-') as directory:
         work = Path(directory)
-        (work / 'AuditReaderTables.java').write_text(code)
+        (work / 'AuditReaderTables.java').write_text(code, encoding='utf-8')
         parser = ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/content/ReferenceBodyParser.java'
-        subprocess.run(['java', '-m', 'jdk.compiler/com.sun.tools.javac.Main',
+        subprocess.run(['java', '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
                         '-d', str(work), str(parser), str(work / 'AuditReaderTables.java')],
                        check=True, timeout=60, capture_output=True)
         (work / 'input.tsv').write_text('\n'.join(c['id'] + '\t' +
-            base64.b64encode(c['body'].encode()).decode() for c in cards))
+            base64.b64encode(c['body'].encode()).decode() for c in cards), encoding='utf-8')
         result = subprocess.run(['java', '-cp', str(work), 'AuditReaderTables',
                                  str(work / 'input.tsv')], check=True,
-                                capture_output=True, text=True, timeout=60)
+                                capture_output=True, text=True, encoding='utf-8', timeout=60)
     return [dict(cardId=f[0], block=int(f[1]), formatted=f[2] == 'true')
             for line in result.stdout.splitlines() if (f := line.split('\t'))]
 
 
 def audit(source, database=None):
     source = Path(source)
-    data = json.loads(source.read_text())
+    data = json.loads(source.read_text(encoding='utf-8'))
     cards = data['cards']
     errors, review = [], []
     # Existing import validation covers all IDs, relationships and image dimensions.
@@ -162,7 +162,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     result = audit(args.source, args.database)
     args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
+    args.report.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(dict(coverage=result['coverage'],
         structuralErrors=len(result['confirmedStructuralErrors']),
         duplicateTitleGroups=len(result['duplicateTitleGroups']),

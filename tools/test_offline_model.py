@@ -12,7 +12,7 @@ ASSETS = ROOT / 'app/src/main/assets/viewer3d'
 
 class OfflineModelTests(unittest.TestCase):
     def test_every_manifest_model_is_self_contained_and_has_valid_credits(self):
-        models = json.loads((ASSETS / 'models.json').read_text())['models']
+        models = json.loads((ASSETS / 'models.json').read_text(encoding='utf-8'))['models']
         self.assertGreaterEqual(len(models), 19)
         self.assertEqual(len(models), len({m['id'] for m in models}))
         self.assertEqual(len(models), len({m['file'] for m in models}))
@@ -70,7 +70,7 @@ class OfflineModelTests(unittest.TestCase):
                     self.assertLessEqual(view.get('byteOffset', 0) + view['byteLength'], binary_size)
 
     def test_exact_card_bindings_exclude_other_variants_and_unrelated_m18_grenade(self):
-        models = json.loads((ASSETS / 'models.json').read_text())['models']
+        models = json.loads((ASSETS / 'models.json').read_text(encoding='utf-8'))['models']
         with sqlite3.connect('file:'+str(ROOT/'app/src/main/assets/database/guide-v29.db')+'?mode=ro', uri=True) as db:
             for model in models:
                 for card_id in model['cardIds']:
@@ -120,7 +120,7 @@ class OfflineModelTests(unittest.TestCase):
             self.assertGreater(accessor['count'], 0)
 
     def test_asset_identity_license_and_card_are_preserved(self):
-        credits = json.loads((ASSETS / 'model-credits.json').read_text())
+        credits = json.loads((ASSETS / 'model-credits.json').read_text(encoding='utf-8'))
         value = (ASSETS / 'tm-46.glb').read_bytes()
         self.assertEqual(credits['packagedSha256'], hashlib.sha256(value).hexdigest())
         self.assertEqual(credits['bytes'], len(value))

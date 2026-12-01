@@ -9,7 +9,7 @@ from build_catalog import validate
 class AndroidCaptionCompatibilityTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.catalog = json.loads((Path(__file__).resolve().parents[1] / 'content/catalog.json').read_text())
+        cls.catalog = json.loads((Path(__file__).resolve().parents[1] / 'content/catalog.json').read_text(encoding='utf-8'))
 
     def validate_caption(self, caption):
         data = copy.deepcopy(self.catalog)
