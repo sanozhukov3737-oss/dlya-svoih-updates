@@ -3,14 +3,19 @@ set -euo pipefail
 mkdir -p build
 bash ./gradlew :app:connectedDebugAndroidTest --no-daemon -PciSigningKeystore="$CI_SIGNING_KEYSTORE" -Pandroid.testInstrumentationRunnerArguments.class=ru.dlyasvoih.app.ui.screens.CardReaderPagesTest,ru.dlyasvoih.app.ui.screens.ComparisonSheetTest,ru.dlyasvoih.app.ui.screens.CatalogMenuIconTest,ru.dlyasvoih.app.ui.screens.OfflineModelViewerTest,ru.dlyasvoih.app.PackagedDatabaseTest,ru.dlyasvoih.app.SearchRegressionTest || true
 adb pull /data/local/tmp/offline-model-tm46.png build/offline-model-tm46.png || true
-python3 -c "import json,subprocess; models=json.load(open('app/src/main/assets/viewer3d/models.json'))['models']; [subprocess.run(['adb','pull','/data/local/tmp/offline-model-'+m['id']+suffix+'.png','build/offline-model-'+m['id']+suffix+'-debug.png'],check=False) for m in models for suffix in ('','-rotated') if not suffix or m['id'] in ('m14-complete','pmn-2-complete','m16-complete','british-drifting-mine')]"
+# Only pull proofs for geometry that this build actually packages; since 0.3.139 the rest of
+# the registry belongs to the optional download, so asking adb for it just floods the log.
+python3 -c "import json,os,subprocess; models=json.load(open('app/src/main/assets/viewer3d/models.json'))['models']; [subprocess.run(['adb','pull','/data/local/tmp/offline-model-'+m['id']+suffix+'.png','build/offline-model-'+m['id']+suffix+'-debug.png'],check=False,capture_output=True) for m in models if os.path.exists(os.path.join('app/src/main/assets/viewer3d',m['file'])) for suffix in ('','-rotated') if not suffix or m['id'] in ('m14-complete','pmn-2-complete','m16-complete','british-drifting-mine')]"
 adb logcat -c
 # Instrumentation just installed the current debug version. Remove that test
 # package only on this newly created emulator before installing the older public
 # baseline; otherwise Android correctly rejects a versionCode downgrade.
+# `pm uninstall` can return DELETE_FAILED_INTERNAL_ERROR transiently right after
+# instrumentation, so fall back to installing with an allowed downgrade (-d) instead of
+# aborting the whole run on a cleanup step.
 test "$(adb shell getprop ro.kernel.qemu | tr -d '\r')" = "1"
-adb uninstall ru.dlyasvoih.app
-adb install --no-streaming build/previous-release.apk
+adb uninstall ru.dlyasvoih.app || adb shell pm uninstall ru.dlyasvoih.app || true
+adb install --no-streaming -d build/previous-release.apk
 adb shell am start -W -n ru.dlyasvoih.app/.MainActivity --es shortcut_route search_tab
 adb shell uiautomator dump /sdcard/before-update.xml
 adb shell am force-stop ru.dlyasvoih.app
