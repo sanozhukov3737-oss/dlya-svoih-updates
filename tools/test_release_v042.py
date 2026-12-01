@@ -65,6 +65,23 @@ class ReleaseV043Test(unittest.TestCase):
         self.assertIn("ComparisonContent", comparison)
         self.assertIn("imageRightsLabel", detail)
 
+    def test_release_request_matches_the_build(self):
+        """build-apk.yml reads content/releases/app-<versionName>.json before publishing."""
+        version_name, version_code = gradle_version()
+        request_path = ROOT / f"content/releases/app-{version_name}.json"
+        self.assertTrue(request_path.is_file(),
+                        f"missing release request: {request_path.name}")
+        request = json.loads(request_path.read_text(encoding="utf-8"))
+        self.assertEqual(version_name, request["versionName"])
+        self.assertEqual(version_code, request["versionCode"])
+        catalog = json.loads((ROOT / "content/catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(catalog["contentVersion"], request["contentVersion"])
+        self.assertEqual(len(catalog["cards"]), request["cards"])
+        self.assertEqual(sum(len(card["images"]) for card in catalog["cards"]),
+                         request["images"])
+        self.assertTrue(request["changes"].strip())
+        self.assertLessEqual(request["minAppCode"], version_code)
+
     def test_no_emergency_call_feature_was_added(self):
         manifest = (ROOT / "app/src/main/AndroidManifest.xml").read_text(encoding="utf-8")
         self.assertNotIn("CALL_PHONE", manifest)
