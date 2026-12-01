@@ -47,6 +47,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
@@ -130,7 +131,7 @@ fun DetailScreen(vm: DetailViewModel, onBack: () -> Unit, active: Boolean = true
                 }
                 val paragraphStart = 2 + secondaryImages.size
                 val sourcesIndex = paragraphStart + displayParagraphs.size +
-                    (if (card.categoryId != "mortars") 1 else 0) + (if (value.related.isNotEmpty()) 1 else 0)
+                    (if (value.related.isNotEmpty()) 1 else 0)
                 val itemCount = sourcesIndex + 1
                 val sections = remember(displayParagraphs) { ReaderNavigation.sections(displayParagraphs) }
                 val matches = remember(displayParagraphs, query) { ReaderNavigation.matchingParagraphs(displayParagraphs, query) }
@@ -210,10 +211,6 @@ fun DetailScreen(vm: DetailViewModel, onBack: () -> Unit, active: Boolean = true
                     }
                     items(displayParagraphs, contentType = { "paragraph" }) { paragraph ->
                         Box(Modifier.padding(horizontal = 18.dp)) { ReferenceBodyBlock(paragraph, textScale, query) }
-                    }
-                    if (card.categoryId != "mortars") item(key = "tags") {
-                        Text(card.tags, Modifier.padding(horizontal = 18.dp), style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.primary)
                     }
                     if (value.related.isNotEmpty()) item(key = "related") {
                         Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
@@ -417,7 +414,8 @@ private fun sourceGradeLabel(value: String): String = when (value) {
 
 @Composable
 private fun ReaderText(text: String, textScale: Float, query: String, modifier: Modifier = Modifier,
-    style: TextStyle = MaterialTheme.typography.bodyLarge, color: Color = Color.Unspecified) {
+    style: TextStyle = MaterialTheme.typography.bodyLarge, color: Color = Color.Unspecified,
+    textAlign: TextAlign? = null) {
     val highlight = MaterialTheme.colorScheme.primaryContainer
     val foreground = MaterialTheme.colorScheme.onPrimaryContainer
     val annotated = remember(text, query, highlight, foreground) {
@@ -428,7 +426,9 @@ private fun ReaderText(text: String, textScale: Float, query: String, modifier: 
             }
         }
     }
-    Text(annotated, modifier, color = color, style = style.copy(fontSize = style.fontSize * textScale, lineHeight = style.lineHeight * textScale))
+    Text(annotated, modifier, color = color,
+        textAlign = textAlign ?: TextAlign.Unspecified,
+        style = style.copy(fontSize = style.fontSize * textScale, lineHeight = style.lineHeight * textScale))
 }
 
 /** Parsing changes presentation only: each old paragraph still occupies one lazy item. */
@@ -448,37 +448,108 @@ private fun ReferenceBodyBlock(paragraph: String, textScale: Float = 1f, query: 
 @Composable
 private fun ReferenceTable(block: ReferenceBodyParser.Block, textScale: Float, query: String) {
     val fontScale = LocalDensity.current.fontScale
-    OutlinedCard(Modifier.fillMaxWidth()) {
-        BoxWithConstraints(Modifier.fillMaxWidth().padding(horizontal = 14.dp)) {
+    Surface(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)),
+        color = MaterialTheme.colorScheme.surface
+    ) {
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
             val stacked = maxWidth / (fontScale * textScale) < 340.dp
             Column(Modifier.fillMaxWidth()) {
-                if (stacked) {
-                    ReaderText("${block.header.label} — ${block.header.value}", textScale, query, Modifier.fillMaxWidth().padding(vertical = 12.dp),
-                        style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    HorizontalDivider()
-                } else {
-                    Row(Modifier.fillMaxWidth().padding(vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                        ReaderText(block.header.label, textScale, query, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
-                        ReaderText(block.header.value, textScale, query, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                // Accent header band: the only strong colour, so the block reads as a unit.
+                Row(
+                    Modifier.fillMaxWidth()
+                        .background(MaterialTheme.colorScheme.primaryContainer)
+                        .padding(horizontal = 14.dp, vertical = 10.dp),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    TableCellText(block.header.label, textScale, query, Modifier.weight(1f),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer)
+                    if (!stacked) {
+                        TableCellText(block.header.value, textScale, query, Modifier.weight(1f),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer, alignEnd = true)
                     }
-                    HorizontalDivider()
                 }
                 block.rows.forEachIndexed { index, row ->
-                    if (index > 0) HorizontalDivider()
+                    val background = if (index % 2 == 0) Color.Transparent
+                        else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.04f)
+                    val padding = Modifier.fillMaxWidth().background(background)
+                        .padding(horizontal = 14.dp, vertical = 10.dp)
                     if (stacked) {
-                        Column(Modifier.fillMaxWidth().padding(vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                            ReaderText(row.label, textScale, query, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            ReaderText(row.value, textScale, query, style = MaterialTheme.typography.bodyLarge)
+                        Column(padding, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            TableCellText(row.label, textScale, query,
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            TableValue(row.value, textScale, query, Alignment.Start)
                         }
                     } else {
-                        Row(Modifier.fillMaxWidth().padding(vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                            ReaderText(row.label, textScale, query, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge,
+                        Row(padding, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            TableCellText(row.label, textScale, query, Modifier.weight(1f),
+                                style = MaterialTheme.typography.bodyMedium,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            ReaderText(row.value, textScale, query, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                            TableValue(row.value, textScale, query, Alignment.End, Modifier.weight(1f))
                         }
                     }
                 }
             }
+        }
+    }
+}
+
+/** A table value split into a leading word, a number and a unit, when it looks like one. */
+private data class TableMeasure(val raw: String) {
+    private val match: List<String>? = MEASURE.matchEntire(raw.trim())?.groupValues
+    private val simple: List<String>? = if (match == null)
+        SIMPLE_MEASURE.matchEntire(raw.trim())?.groupValues else null
+    val isQuantity get() = match != null || simple != null
+    val prefix get() = (match?.getOrNull(1) ?: simple?.getOrNull(1) ?: "").trim()
+    val number get() = (match?.getOrNull(2) ?: simple?.getOrNull(2) ?: "").trim()
+    val unit get() = (match?.getOrNull(3) ?: simple?.getOrNull(3) ?: "").trim()
+}
+
+private val MEASURE = Regex(
+    "^(до|свыше|более|около|не менее|не более)?\\s*([-\\d.,]+\\s*[–—-]\\s*[-\\d.,]+|[-\\d.,]+)\\s*([^\\d\\s][^\\d]*)$",
+    RegexOption.IGNORE_CASE
+)
+private val SIMPLE_MEASURE = Regex(
+    "^([-\\d.,]+\\s*[–—-]\\s*[-\\d.,]+|[-\\d.,]+)\\s*([^\\d\\s][^\\d]*)$"
+)
+
+@Composable
+private fun TableCellText(text: String, textScale: Float, query: String, modifier: Modifier = Modifier,
+    style: TextStyle, color: Color, alignEnd: Boolean = false) {
+    ReaderText(text, textScale, query,
+        if (alignEnd) modifier.fillMaxWidth() else modifier,
+        style = style, color = color, textAlign = if (alignEnd) TextAlign.End else null)
+}
+
+/** A number is the point of the row, so it is larger and tinted; the unit stays quiet. */
+@Composable
+private fun TableValue(raw: String, textScale: Float, query: String,
+    align: Alignment.Horizontal, modifier: Modifier = Modifier) {
+    val measure = remember(raw) { TableMeasure(raw) }
+    if (!measure.isQuantity) {
+        ReaderText(raw, textScale, query, modifier,
+            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurface,
+            textAlign = if (align == Alignment.End) TextAlign.End else null)
+        return
+    }
+    val scheme = MaterialTheme.colorScheme
+    Row(
+        modifier,
+        horizontalArrangement = if (align == Alignment.End) Arrangement.End else Arrangement.Start,
+        verticalAlignment = Alignment.Bottom
+    ) {
+        if (measure.prefix.isNotEmpty()) {
+            Text(measure.prefix + " ", style = MaterialTheme.typography.bodySmall,
+                color = scheme.onSurfaceVariant)
+        }
+        Text(measure.number, style = MaterialTheme.typography.titleMedium,
+            color = scheme.primary, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (measure.unit.isNotEmpty()) {
+            Text(" " + measure.unit, style = MaterialTheme.typography.labelSmall,
+                color = scheme.onSurfaceVariant)
         }
     }
 }

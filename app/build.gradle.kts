@@ -31,8 +31,8 @@ android {
         applicationId = "ru.dlyasvoih.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 144
-        versionName = "0.3.139"
+        versionCode = 145
+        versionName = "0.3.140"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -144,6 +144,17 @@ tasks.named("preBuild").configure {
             directory.resolve("models.json").readText().contains("\"collectionVersion\"") &&
             directory.resolve("pack.json").isFile) {
             "Prepare the optional model metadata first: python3 tools/prepare_optional_models139.py"
+        }
+        // Only the production database may be packaged; stray scratch .db files silently
+        // inflate the APK and break the release invariant in tools/test_release_v042.py.
+        val database = file("src/main/assets/database")
+        val stray = database.listFiles { entry -> entry.isFile && entry.name.endsWith(".db") &&
+            entry.name != "guide-v29.db" }
+        require(stray.isNullOrEmpty()) {
+            "Only guide-v29.db may be packaged, found: ${stray?.joinToString { it.name }}"
+        }
+        require(database.resolve("content-version.txt").isFile) {
+            "Missing src/main/assets/database/content-version.txt; build the catalog first"
         }
     }
 }
