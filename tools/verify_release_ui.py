@@ -80,6 +80,12 @@ def viewer_geometry():
                               int(x1+width*.75), int(y1+height*.57))))
     return region, gesture, (x1, y1, x2, y2)
 
+def pack_offer_visible(root):
+    """Since 0.3.139 the geometry is an optional download, so the viewer may be absent."""
+    texts = [n.get('text', '') for n in root.iter('node')]
+    return any('скачайте 3D-коллекцию' in text or 'Скачать 615 моделей' in text
+               or '3D-коллекция' in text for text in texts)
+
 def rotate_visible_viewer():
     region, gesture, bounds = viewer_geometry()
     adb('shell', 'input', 'swipe', *gesture, '700')
@@ -119,6 +125,20 @@ try:
     from PIL import Image, ImageChops
     image = Image.open(out / 'offline-model-release.png').convert('RGB')
     w, h = image.size
+    geometry_installed = any(n.attrib.get('class') == 'android.webkit.WebView'
+                             for n in root.iter('node'))
+    assert geometry_installed or pack_offer_visible(root), \
+        'Neither the model viewer nor the collection download offer is visible'
+    if not geometry_installed:
+        # No geometry in this build: the release must offer the download and say the catalog
+        # still works offline. Pixel and rotation checks belong to the installed collection,
+        # which the pack verification covers.
+        texts = [n.get('text', '') for n in root.iter('node')]
+        assert any('615' in text for text in texts), texts
+        assert any('без моделей' in text or 'удалить и скачать' in text for text in texts), texts
+        print('Collection is an optional download in this build; download offer verified', flush=True)
+        (out / 'offline-model-offer-release.png').write_bytes(adb('exec-out', 'screencap', '-p'))
+        raise SystemExit(0)
     region, _, _ = viewer_geometry()
     visible, colors = visible_model_pixels(image, region)
     assert visible > 500 and colors > 100, f'Model pixels are missing: {visible}, colors={colors}'
