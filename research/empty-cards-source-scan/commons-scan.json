@@ -1,0 +1,908 @@
+{
+  "scannedAt": "2026-12-01",
+  "catalogVersion": 270,
+  "source": "Wikimedia Commons API (srnamespace=6)",
+  "emptyCards": 99,
+  "queried": 26,
+  "cards": [
+    {
+      "cardId": "ref-v8-zw-zaps",
+      "designation": "ZAPS / RAPS PloughShear",
+      "category": "mines-antipersonnel",
+      "query": "ZAPS / RAPS PloughShear mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ref-v8-ar-mapg",
+      "designation": "MAPG",
+      "category": "mines-antipersonnel",
+      "query": "MAPG mine",
+      "commons": [
+        "The compleat housewife- or, accomplished gentlewoman's companion- being a collection of upwards of five hundred of the most approved receipts in cookery, pastry, confectionary, preservin (IA b30510168).pdf",
+        "Dimitrie Gusti - Geografie pentru clasa a IV-a primarĭe.pdf",
+        "A treatise concerning adultery and divorce. 1700 (IA bim early-english-books-1641-1700 a-treatise-concerning-ad 1700).pdf",
+        "Federal Register 1950-12-28- Vol 15 Iss 251 (IA sim federal-register-find 1950-12-28 15 251).pdf",
+        "Daily Pacific News 1850-08-24 (IA caclmmgd 000222).pdf",
+        "The Paper Trade Journal 1878-08-17- Vol 7 Iss 33 (IA sim paper-trade-journal 1878-08-17 7 33).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ref-v8-ar-mappg",
+      "designation": "MAPPG",
+      "category": "mines-antipersonnel",
+      "query": "MAPPG mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ref-v9-ro-mss",
+      "designation": "MSS",
+      "category": "mines-antipersonnel",
+      "query": "MSS mine",
+      "commons": [
+        "Coleridge's Poems; a facsimile reproduction of the proofs and mss. of some of the poems (IA coleridgespoemsf01cole).pdf",
+        "Coleridge's Poems; a facsimile reproduction of the proofs and mss. of some of the poems (IA coleridgespoemsf00cole).pdf",
+        "Department Of Defense to Deliver Additional MRAPS, Turrets for The MSS Mission In Haiti (8607908).jpg",
+        "Coleridge's Poems; a facsimile reproduction of the proofs and mss. of some of the poems (IA coleridgespoemsf00colerich).pdf",
+        "Department Of Defense to Deliver Additional MRAPS, Turrets for The MSS Mission In Haiti (8607904).jpg",
+        "Department Of Defense to Deliver Additional MRAPS, Turrets for The MSS Mission In Haiti (8607905).jpg"
+      ],
+      "tokenMatch": [
+        "Coleridge's Poems; a facsimile reproduction of the proofs and mss. of some of the poems (IA coleridgespoemsf01cole).pdf",
+        "Coleridge's Poems; a facsimile reproduction of the proofs and mss. of some of the poems (IA coleridgespoemsf00cole).pdf",
+        "Department Of Defense to Deliver Additional MRAPS, Turrets for The MSS Mission In Haiti (8607908).jpg",
+        "Coleridge's Poems; a facsimile reproduction of the proofs and mss. of some of the poems (IA coleridgespoemsf00colerich).pdf",
+        "Department Of Defense to Deliver Additional MRAPS, Turrets for The MSS Mission In Haiti (8607904).jpg",
+        "Department Of Defense to Deliver Additional MRAPS, Turrets for The MSS Mission In Haiti (8607905).jpg"
+      ]
+    },
+    {
+      "cardId": "ref-v9-il-no22",
+      "designation": "No. 22 AT",
+      "category": "mines-antitank",
+      "query": "No. 22 AT mine",
+      "commons": [
+        "South Phoenix Mine Engine House.jpg",
+        "Gypsum - Sieroszowice mine, Lubin, Lower Silesia, Poland.jpg",
+        "A a mine frit dec 22.jpg",
+        "Slovakia, Hodruša-Hámre, mine, 22.jpg",
+        "Bingham Copper Mine (2023-07-22-04-53-58 UMBRA-05).tiff",
+        "Bingham Copper Mine (2023-08-22-04-19-32 UMBRA-04).tiff"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ref-v10-pz-mi-85m",
+      "designation": "PZ MI 85M",
+      "category": "mines-antibottom",
+      "query": "PZ MI 85M mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ref-v10-artillery-m395",
+      "designation": "M395",
+      "category": "artillery",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v25-yu-cobra",
+      "designation": "COBRA",
+      "category": "mines-antivehicle",
+      "query": "COBRA mine",
+      "commons": [
+        "Eylesbarrow Cobra - geograph.org.uk - 1513561.jpg",
+        "Monocled cobra (Naja kaouthia) Bach Ma 2.jpg",
+        "Dipsas albifrons, Cobra Papa Lesmas.jpg",
+        "US Navy 060519-N-0394C-024 Mine warfare ship USS Patriot (MCM 7) Sailors paint a classroom at Nikom Sang Ton Aeng Rayong-3 elementary school as part of Cobra Gold 2006.jpg",
+        "Cobra-papagaio - Bothrops bilineatus - Ilhéus - Bahia.jpg",
+        "US Navy 100206-N-8335D-192 Ensign Kevin Lewman gives Royal Thai Navy officers a tour of the mine counter-measures ship USS Patriot (MCM 7) during exercise Cobra Gold 2010.jpg"
+      ],
+      "tokenMatch": [
+        "Eylesbarrow Cobra - geograph.org.uk - 1513561.jpg",
+        "Monocled cobra (Naja kaouthia) Bach Ma 2.jpg",
+        "Dipsas albifrons, Cobra Papa Lesmas.jpg",
+        "US Navy 060519-N-0394C-024 Mine warfare ship USS Patriot (MCM 7) Sailors paint a classroom at Nikom Sang Ton Aeng Rayong-3 elementary school as part of Cobra Gold 2006.jpg",
+        "Cobra-papagaio - Bothrops bilineatus - Ilhéus - Bahia.jpg",
+        "US Navy 100206-N-8335D-192 Ensign Kevin Lewman gives Royal Thai Navy officers a tour of the mine counter-measures ship USS Patriot (MCM 7) during exercise Cobra Gold 2010.jpg"
+      ]
+    },
+    {
+      "cardId": "mine-audit-v25-yu-pmb-1",
+      "designation": "PMB-1",
+      "category": "mines-antipersonnel",
+      "query": "PMB-1 mine",
+      "commons": [
+        "Scientific American - Series 1 - Volume 014 - Issue 34.pdf",
+        "Time - first Issue.pdf",
+        "An essay concerning Parliaments ... 1694 (IA bim early-english-books-1641-1700 an-essay-concerning-parl johnson-samuel 1694 1).pdf",
+        "Documents about Martin Luther King, Jr., Executive Order 14176, 44-me-1987 hs1-852611265 88-02-part 1 of 4.pdf",
+        "Beattyville, KY, general investigation feasibility study, Consolidated Appropriations Act of 2022 (PL 117-103), Division D, Title 1- Review plan - decision document - USACE-p16021coll7-25354.pdf",
+        "Olla Potrida, Erstes Stück - Our Digital Library (IA dlibra.bibliotekaelblaska pl.010850-1780-1.84936910).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v25-yu-pmb-2",
+      "designation": "PMB-2",
+      "category": "mines-antipersonnel",
+      "query": "PMB-2 mine",
+      "commons": [
+        "Application of Due Process in Recruitment and Selection of Personnel into the Federal Civil Service. Part 2.pdf",
+        "Netaji Papers MEA 42(2)EAD-61.pdf",
+        "Logbook of the Thames (Ship) of London, mastered by Day, kept by Robert Newby (2° mate) , on voyage from 2 Feb 1824-4 Dec 1826 (IA KWM-974).pdf",
+        "Christmas Message - Radio Report on Cairo and Teheran Conference (2 parts) (Speech File 1497) of December 24, 1943 - DPLA - e101c637f75431a5e5a196b4043aa66e.pdf",
+        "Documents about Martin Luther King, Jr., Executive Order 14176, 44-me-1987 hs1-852611265 72-04-part 2 of 5.pdf",
+        "Federal Register 1977-05-23- Vol 42 Iss 99 (IA sim federal-register-find 1977-05-23 42 99 2).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v25-yu-pmb-3",
+      "designation": "PMB-3",
+      "category": "mines-antipersonnel",
+      "query": "PMB-3 mine",
+      "commons": [
+        "Lectures on the Religion of the Semites edition 3.pdf",
+        "Jadwiga i Jagiełło, 1374-1413 - opowiadanie historyczne. T. 3 (IA bc.wbp.lodz pl.Jadwiga i Jagiello tom3a 88059).pdf",
+        "Prineville District Planning Update... U.S. Department of the Interior... April 1996 (IA doi-report i-532p-93-3-996).pdf",
+        "Reports of the United States commissioners to the Paris Universal Exposition, 1878 (IA reportsofuniteds03unit 0).pdf",
+        "Reports of the United States commissioners to the Paris Universal Exposition, 1878 (IA reportsofuniteds04unit).pdf",
+        "Reports of the United States commissioners to the Paris Universal Exposition, 1878 (IA reportsofuniteds05unit 0).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-udm-2",
+      "designation": "УДМ-2",
+      "category": "mines-naval",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-plt-6",
+      "designation": "ПЛТ-6",
+      "category": "mines-naval",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-plt-4m",
+      "designation": "ПЛТ-4М",
+      "category": "mines-naval",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-plt-5",
+      "designation": "ПЛТ-5",
+      "category": "mines-naval",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-mnp",
+      "designation": "МНП",
+      "category": "mines-naval",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-mtpk-2",
+      "designation": "МТПК-2",
+      "category": "mines-naval",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-kam",
+      "designation": "КАМ",
+      "category": "mines-anchored",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v27-p3-jumping-pakistan",
+      "designation": "P3 Jumping",
+      "category": "mines-antipersonnel",
+      "query": "P3 Jumping mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno",
+      "designation": "УДМ-3",
+      "category": "audit-candidates",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno",
+      "designation": "КРАБ-М",
+      "category": "audit-candidates",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v29-ga-0196",
+      "designation": "120 mm BAE mortar family",
+      "category": "mortars",
+      "query": "120 mm BAE mortar family",
+      "commons": [
+        "The business directory of New York City, and Newark City, N.J. (IA businessdirector18891amer).pdf",
+        "Annual report, Weare, New Hampshire (IA annualreportwear00wear 43).pdf",
+        "Effects of sensing capability on ground platform survivability during ground forces maneuver operations (IA effectsofsensing1094544018).pdf",
+        "Companion to the latest edition of the British pharmacopoeia - comparing the strength of its various preparations with those of the United States and other foreign pharmacopoeias ... (IA b33765054).pdf",
+        "The chemist and druggist (electronic resource) (IA b19974760M0655).pdf",
+        "Scientific American (IA scientificameri1887unse 0).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v29-ga-0388",
+      "designation": "Spider XM332",
+      "category": "mines-special",
+      "query": "Spider XM332 mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v29-ga-0389",
+      "designation": "Spider XM8",
+      "category": "mines-special",
+      "query": "Spider XM8 mine",
+      "commons": [
+        "Showers and sunshine (IA showerssunshine00hale).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v29-ga-0390",
+      "designation": "Spider XM9",
+      "category": "mines-special",
+      "query": "Spider XM9 mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v29-ga-0391",
+      "designation": "Spider XM96",
+      "category": "mines-special",
+      "query": "Spider XM96 mine",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "sensors-contact-overview",
+      "designation": "Контактные датчики цели",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "sensors-noncontact-overview",
+      "designation": "Неконтактные датчики цели",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "sensors-initiation-boards-overview",
+      "designation": "Платы инициации",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-10mo",
+      "designation": "10МО и 10МО-ЗД",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-verba",
+      "designation": "VERBA",
+      "category": "target-sensors-boards",
+      "query": "VERBA",
+      "commons": [
+        "Verba vvr.jpg",
+        "Verba houses.jpg",
+        "Verba.jpg",
+        "Verba selo fl.png",
+        "Verba s.png",
+        "Verba - Wenecja.jpg"
+      ],
+      "tokenMatch": [
+        "Verba vvr.jpg",
+        "Verba houses.jpg",
+        "Verba.jpg",
+        "Verba selo fl.png",
+        "Verba s.png",
+        "Verba - Wenecja.jpg"
+      ]
+    },
+    {
+      "cardId": "atlas-mariupol",
+      "designation": "Маріуполь",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-fcat",
+      "designation": "FCAT",
+      "category": "target-sensors-boards",
+      "query": "FCAT",
+      "commons": [
+        "UNESP logo FCAT Dracena.jpg",
+        "FCAT logo.png",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 02.jpg",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 04.jpg",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 01.jpg",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 03.jpg"
+      ],
+      "tokenMatch": [
+        "UNESP logo FCAT Dracena.jpg",
+        "FCAT logo.png",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 02.jpg",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 04.jpg",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 01.jpg",
+        "M.V. FCAT 2026-10-19 Maritime and TESDA annex 03.jpg"
+      ]
+    },
+    {
+      "cardId": "atlas-kherson",
+      "designation": "Херсон v1",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-t202",
+      "designation": "Т202",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-hiliaka",
+      "designation": "Хиляка",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-u1267",
+      "designation": "U1267 и U1267-K",
+      "category": "target-sensors-boards",
+      "query": "U1267 и U1267-K",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-hx1",
+      "designation": "HX-1",
+      "category": "target-sensors-boards",
+      "query": "HX-1",
+      "commons": [
+        "Tianwen-1 launch 01.jpg",
+        "Tianwen-1 in Mars orbit.jpg",
+        "Tianwen-1 lander on Mars.jpg",
+        "HiRIC on Tianwen-1.jpg",
+        "Tianwen 1 ground test.png",
+        "Tianwen-1 schematic.png"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-ftronic",
+      "designation": "F-tronic Standart",
+      "category": "target-sensors-boards",
+      "query": "F-tronic Standart",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-piu",
+      "designation": "ПИУ-1 и ПИУ-1М",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-piu-pvo",
+      "designation": "ПИУ-ПВО / ПИМ-ПВО",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-uiv",
+      "designation": "УИВ",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-darts",
+      "designation": "ДАРТС / Чека 2.06",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-unidentified-p51-0",
+      "designation": "Плата с. 51",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-unidentified-p71-0",
+      "designation": "НЛО 135",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-unidentified-p78-0",
+      "designation": "НЛО 149",
+      "category": "target-sensors-boards",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-pni-1",
+      "designation": "ПНИ-1",
+      "category": "fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-pnu-1-1-2",
+      "designation": "ПНУ-1-1/2",
+      "category": "fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-pnu-1-36",
+      "designation": "ПНУ-1-36",
+      "category": "fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-ofbch-2-5-mayak-perspektiva",
+      "designation": "ОФБЧ-2.5",
+      "category": "uav-warheads",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-vofbch-2-5",
+      "designation": "ВОФБЧ-2.5",
+      "category": "uav-warheads",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-moa-45-9",
+      "designation": "МОА 45/9",
+      "category": "uav-drop-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-moa-45-13",
+      "designation": "МОА 45/13",
+      "category": "uav-drop-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-moa-60-9",
+      "designation": "МОА 60/9",
+      "category": "uav-drop-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-25e0cca95e3d",
+      "designation": "100-мм выстрел УБР3 с бронебойно-трассирующим снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-c6d4aa08f8cb",
+      "designation": "100-мм выстрел УБК4М с кумулятивным невращающимся снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-2125bf0198b8",
+      "designation": "122-мм выстрел ВО-463А с осколочным снарядом и полным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-55c5ec06edff",
+      "designation": "122-мм выстрел ВОФ31 с осколочно-фугасным снарядом повышенного могущества и полным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-fee002127a7c",
+      "designation": "122-мм выстрел ВОФ80 с осколочно-фугасным цельнокорпусным снарядом повышенного могущества и полным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-af0b136244bb",
+      "designation": "122-мм выстрел ВБК11 с кумулятивным невращающимся снарядом и полным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-fa7672bb7482",
+      "designation": "122-мм выстрел ВОФ21 с осколочно-фугасным снарядом и полным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-40ed43c38a7c",
+      "designation": "122-мм выстрел ВОФ-471Г с осколочно-фугасным снарядом и переменным зарядом N 1",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-6dac45cde30d",
+      "designation": "122-мм выстрел ВБР1 с бронебойно-трассирующим снарядом и специальным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-078285a18d58",
+      "designation": "122-мм выстрел ВБР2 с бронебойно-трассирующим снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-ea35721cbc47",
+      "designation": "122-мм выстрел ВБК6М с кумулятивным оперенным снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-49483d78408d",
+      "designation": "125-мм выстрел ВБМ6 с бронебойным подкалиберным снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-65a99fc0fe0c",
+      "designation": "125-мм выстрел ВБК7 с кумулятивным снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-d3d79247f7b6",
+      "designation": "125-мм выстрел ВБК7М с кумулятивным снарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-28465f200677",
+      "designation": "130-мм выстрел ВОФ11 с осколочно-фугасным снарядом и полным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-00d56d6cdcd4",
+      "designation": "130-мм выстрел ВОФ12 с осколочно-фугасным снарядом и уменьшенным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-3137663eb3b4",
+      "designation": "130-мм выстрел ВОФ44 с осколочно-фугасным снарядом и уменьшенным переменным зарядом",
+      "category": "cannon-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-7d88b5d5a891",
+      "designation": "6,5-мм патрон целевой «Бегущий олень»",
+      "category": "small-arms-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-1a90e52fb5c4",
+      "designation": "6,5-мм патрон целевой «300 м»",
+      "category": "small-arms-ammunition",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-313c485c17ef",
+      "designation": "11-мм зажигательная пуля Vickers",
+      "category": "small-arms-ammunition",
+      "query": "11-мм зажигательная пуля Vickers",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-ebcc8c6ca3fc",
+      "designation": "8-мм зажигательная пуля Ph",
+      "category": "small-arms-ammunition",
+      "query": "8-мм зажигательная пуля Ph",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-de8ca9e0f0b6",
+      "designation": "BR-24/22",
+      "category": "grenade-fuzes",
+      "query": "BR-24/22",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-16c39fa64394",
+      "designation": "ДП",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-4811756b4a01",
+      "designation": "M15/17",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-6c2b28f2545f",
+      "designation": "3 Г.Т.",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-2d0ac8c5e12f",
+      "designation": "C/13nA и C/13nASt",
+      "category": "artillery-fuzes",
+      "query": "C/13nA и C/13nASt",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-4ebd091f4169",
+      "designation": "Взрыватель Шнейдера обр. 1914 г.",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-8cf0eec7cbad",
+      "designation": "ФАБ 50М2 1934",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-1282ec30430b",
+      "designation": "ФАБ 50М3 1934",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-c752e9e51884",
+      "designation": "ФАБ 50М4 1934",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-63c6c4cf0f7e",
+      "designation": "ФАБ 50М5 1939",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-1ed5d5b634a8",
+      "designation": "ФАБ 50М6 1936",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-99207cd87aeb",
+      "designation": "ФАБ 50М7 1935",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-1da7ff82246e",
+      "designation": "ФАБ 50М9 1941 3-01021a",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-3a4fb2ff0c17",
+      "designation": "ФАБ 50М9 1941 3-01245",
+      "category": "air-munitions",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-8-706d922e2b55",
+      "designation": "БПЛА Chorus",
+      "category": "uav-identification",
+      "query": "БПЛА Chorus",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-656c4d06332b",
+      "designation": "Взрыватель М-17",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-25473c24caf1",
+      "designation": "Взрыватель ДБТ",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-1c883bb15505",
+      "designation": "Взрыватель ВС-2",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-83e1da4508ad",
+      "designation": "Взрыватель 9Э239",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-010e10afaf3c",
+      "designation": "Взрыватель 3ВТ-18",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-ca9d02dffde2",
+      "designation": "Взрыватель 3ВТ-25",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-cd14cddf7af3",
+      "designation": "Взрыватель 9Э234",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-3b10055d017e",
+      "designation": "Взрыватель 9Э256",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-1181e80670b4",
+      "designation": "Взрыватель 9Э92",
+      "category": "artillery-fuzes",
+      "query": null,
+      "commons": [],
+      "tokenMatch": []
+    }
+  ]
+}

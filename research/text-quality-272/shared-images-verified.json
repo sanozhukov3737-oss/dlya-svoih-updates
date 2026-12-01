@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-01",
+  "catalogVersion": 275,
+  "source": {
+    "document": "Nammo Ammunition Handbook, Edition 7, August 2024",
+    "url": "https://www.nammo.com/wp-content/uploads/2024/09/Nammo-Handbook-2024_08_Web.cleaned.pdf",
+    "bytes": 10330851,
+    "note": "Открытая публикация. Сравнение велось по самим изображениям: извлечение через PyMuPDF, нормализованная разница 120x560 в градациях серого."
+  },
+  "sources": [
+    {
+      "document": "Nammo Ammunition Handbook, Edition 7, August 2024",
+      "url": "https://www.nammo.com/wp-content/uploads/2024/09/Nammo-Handbook-2024_08_Web.cleaned.pdf",
+      "bytes": 10330851,
+      "sha256": null
+    },
+    {
+      "document": "Классификатор боеприпасов (1).pdf",
+      "url": null,
+      "bytes": 14615850,
+      "sha256": "d0c0046a0681b20652c8a4d1a2c223533f3188845559be3e9af9ec8e729c0b02",
+      "note": "Предоставлен владельцем; в открытом доступе не найден."
+    }
+  ],
+  "verified": [
+    {
+      "path": "images/photo-v153-0ff2035ce8da24f3.webp",
+      "cards": ["ordnance-v29-ga-0421", "ordnance-v29-ga-0422", "ordnance-v29-ga-0423"],
+      "citedPages": ["25 mm x 137 HEI AND HEI-T", "25 mm x 137 HEI/SD AND HEI-T/SD"],
+      "conclusion": "not-an-error",
+      "evidence": "Обе страницы содержат одно и то же изображение (xref 713, 92x283, разница между страницами 0.0000). Наш файл совпадает с ним с разницей 0.373. Обе подписи верны: издатель поставил одинаковый снимок на обе страницы.",
+      "action": "ничего не менялось"
+    },
+    {
+      "path": "images/photo-v153-98c981a2260eb715.webp",
+      "cards": ["ordnance-v29-ga-0437", "ordnance-v29-ga-0438", "ordnance-v29-ga-0439"],
+      "citedPages": ["30 mm x 173 HEI AND HEI-T", "30 mm x 173 HEI/SD AND HEI-T/SD"],
+      "conclusion": "unprovable-not-an-error",
+      "evidence": "Изображения двух страниц почти одинаковы (разница 0.0269), наш файл равноудалён от обоих (0.510 и 0.523). По снимку нельзя установить, с какой из двух страниц сделан кроп; противоречия в подписях нет.",
+      "action": "ничего не менялось"
+    },
+    {
+      "path": "images/photo-v153-78423916cd7f6dda.webp",
+      "cards": ["ordnance-v29-ga-0427", "ordnance-v29-ga-0429", "ordnance-v29-ga-0428", "ordnance-v29-ga-0430"],
+      "citedPages": ["25 mm x 137 TP AND TP-T", "25 mm x 137 TP-RRR AND TP-T RRR"],
+      "conclusion": "error-corrected",
+      "evidence": "Наш файл совпадает со страницей TP AND TP-T (разница 0.381) и не совпадает со страницей TP-RRR (0.922); страницы между собой различаются на 0.764.",
+      "action": "tools/apply_caption_page_fix_274.py: подписи 0428 и 0430 исправлены, остальные две не тронуты"
+    },
+    {
+      "path": "images/pdf198-68df4bd31884.webp",
+      "cards": ["pdf198-5-a3425fe2b476", "pdf198-5-a7b20c5ed786", "pdf198-5-68df4bd31884"],
+      "citedPages": ["PDF-стр. 170 (печатная 171)", "PDF-стр. 171 (печатная 172)"],
+      "conclusion": "error-corrected",
+      "evidence": "На печатной странице 171 одно и то же вложенное изображение (sha 9592e00e25021184) размещено дважды — для МДЗ (индекс 7-3-1) и МДЗМ (7-3-6), то есть источник сам использует одну фотографию для двух изделий. Эти две карточки верны. На печатной странице 172 та же база размещена для БСТ (57-БЗТ-562), но поверх пули лежит отдельный слой 324x78, и на печати БСТ выглядит с красной пулей. Извлечение вложенного изображения давало пулю МДЗ, а не БСТ.",
+      "action": "tools/apply_bst_image_fix_275.py: файл карточки БСТ перерисован с печатной страницы (база + наложение), подпись объясняет сборку кадра; карточки МДЗ и МДЗМ не тронуты"
+    }
+  ],
+  "unresolved": []
+}

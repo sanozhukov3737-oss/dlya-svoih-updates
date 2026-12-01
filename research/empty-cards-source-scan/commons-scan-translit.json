@@ -1,0 +1,739 @@
+{
+  "scannedAt": "2026-12-01",
+  "catalogVersion": 271,
+  "method": "Russian designation transliterated to Latin, then Wikimedia Commons API (srnamespace=6)",
+  "cards": [
+    {
+      "cardId": "ref-v10-artillery-m395",
+      "designation": "M395",
+      "transliteration": "M395",
+      "category": "artillery",
+      "commons": [
+        "Shenzhen Bus Route M395 (Feb 11, 2024).jpg",
+        "45702D Shenzhen Eastern Bus M395 CK6120LLEV1.jpg",
+        "YueB-35671D Shenzhen Eastern Bus M395 29-10-2026.jpg",
+        "Morgan Library MS M.395, fol. MS M.395, fol. 041v - Hezekiah praying for recovery.jpg",
+        "Morgan Library MS M.395, fol. MS M.395, fol. 141r - Nebuchadnezzar's Dream I.jpg",
+        "Valvarrone Mercatini Natalizi.jpg"
+      ],
+      "tokenMatch": [
+        "Shenzhen Bus Route M395 (Feb 11, 2024).jpg",
+        "45702D Shenzhen Eastern Bus M395 CK6120LLEV1.jpg",
+        "YueB-35671D Shenzhen Eastern Bus M395 29-10-2026.jpg",
+        "Morgan Library MS M.395, fol. MS M.395, fol. 041v - Hezekiah praying for recovery.jpg",
+        "Morgan Library MS M.395, fol. MS M.395, fol. 141r - Nebuchadnezzar's Dream I.jpg"
+      ]
+    },
+    {
+      "cardId": "mine-audit-v26-su-udm-2",
+      "designation": "УДМ-2",
+      "transliteration": "UDM-2",
+      "category": "mines-naval",
+      "commons": [
+        "Road bulldozer K-702 MV-UDM-2 - view 2.jpg",
+        "Road bulldozer K-702 MV-UDM-2 - view 1.jpg",
+        "Udmurt altgr.png",
+        "Udmurt 67890.png",
+        "Udmurt alternative.png",
+        "UDM 2.jpg"
+      ],
+      "tokenMatch": [
+        "Road bulldozer K-702 MV-UDM-2 - view 2.jpg",
+        "Road bulldozer K-702 MV-UDM-2 - view 1.jpg",
+        "UDM 2.jpg"
+      ]
+    },
+    {
+      "cardId": "mine-audit-v26-su-plt-6",
+      "designation": "ПЛТ-6",
+      "transliteration": "PLT-6",
+      "category": "mines-naval",
+      "commons": [
+        "Purple Iris Pair PLT-FL-IR-6.jpg",
+        "Lençóis Plt 160208 13.JPG",
+        "The Cycle of a Forest PLT-TR-FT-6.jpg",
+        "Water Lily Reflection PLT-FL-WL-6.jpg",
+        "Lençóis Plt 160208 14.JPG",
+        "Lençóis Plt 160208 1.JPG"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-plt-4m",
+      "designation": "ПЛТ-4М",
+      "transliteration": "PLT-4M",
+      "category": "mines-naval",
+      "commons": [
+        "Surface density profile of big jovian moons 1 1 1 1.png",
+        "Akashdeep by Dhumketu.pdf",
+        "Blackford County, Indiana, estray book, 1839-1857 (IA blackfordcountyi00blac).pdf",
+        "Logbook of the Thames (Ship), mastered by C. H. Marshall, keeper unknown, on voyage from 19 November 1820-24 October 1821 (IA ODHS-847).pdf",
+        "Bureau of the Budget, November 1939 - DPLA - 0f51eab278794fc894fedf9612fc19be (page 2).pdf",
+        "हृदयविकार (मागोवा आरोग्याचा - भाग २).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-plt-5",
+      "designation": "ПЛТ-5",
+      "transliteration": "PLT-5",
+      "category": "mines-naval",
+      "commons": [
+        "Drracket.png",
+        "20200119 Shrewsbury station plt 5 west midlands train.jpg",
+        "White-booted racket-tail (Ocreatus underwoodii melanantherus) male in flight Paz de las Aves.jpg",
+        "Tatarian Honeysuckle PLT-BR-BH-5.jpg",
+        "The Forest Below PLT-TR-FT-5.jpg",
+        "Igreja S José Lençóis Plt 160208 5.JPG"
+      ],
+      "tokenMatch": [
+        "20200119 Shrewsbury station plt 5 west midlands train.jpg"
+      ]
+    },
+    {
+      "cardId": "mine-audit-v26-su-mnp",
+      "designation": "МНП",
+      "transliteration": "MNP",
+      "category": "mines-naval",
+      "commons": [
+        "MNP logo2.jpg",
+        "MNP Tower 2015.jpg",
+        "Museo Nacional, Poznan, Polonia, 2014-09-18, DD 46.jpg",
+        "GDN SE-MNP 1.jpg",
+        "MNPToronto.jpg",
+        "Bental 4.jpg"
+      ],
+      "tokenMatch": [
+        "MNP logo2.jpg",
+        "MNP Tower 2015.jpg",
+        "GDN SE-MNP 1.jpg",
+        "MNPToronto.jpg"
+      ]
+    },
+    {
+      "cardId": "mine-audit-v26-su-mtpk-2",
+      "designation": "МТПК-2",
+      "transliteration": "MTPK-2",
+      "category": "mines-naval",
+      "commons": [
+        "हृदयविकार (मागोवा आरोग्याचा - भाग २).pdf",
+        "The Examiner 1843-12-16- Iss 1872 (IA sim examiner-a-weekly-paper-on-politics-literature-music 1843-12-16 1872).pdf",
+        "Věstnik Matematičeskih Nauk. T.1, № 3-4 (3 fevralâ 1861) + wkładka (IA jbc.bj.uj.edu pl.0004 NDIGCZAS030379 95648597).pdf",
+        "Гном. 1907. №05.pdf",
+        "Anfangsgruende der praktischen Arzneykunst (IA anfangsgruendede04cull).pdf",
+        "Groninger courant 26-05-1807 (IA ddd 010159856 mpeg21).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "mine-audit-v26-su-kam",
+      "designation": "КАМ",
+      "transliteration": "KAM",
+      "category": "mines-anchored",
+      "commons": [
+        "Village Kam, Has (WPWTR17).jpg",
+        "Kám légifotó.jpg",
+        "HUN Kám COA.svg",
+        "Kám. Jeli Arborétum. Virágzó havasszépék..jpg",
+        "Josh at Kam Air.jpg",
+        "Kám, Szentháromság-kápolna 2021 01.jpg"
+      ],
+      "tokenMatch": [
+        "Village Kam, Has (WPWTR17).jpg",
+        "Josh at Kam Air.jpg"
+      ]
+    },
+    {
+      "cardId": "ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno",
+      "designation": "УДМ-3",
+      "transliteration": "UDM-3",
+      "category": "audit-candidates",
+      "commons": [
+        "Udemontreal.jpg",
+        "Université de Montréal sign.jpg",
+        "Place Publique (Université de Montréal).jpg",
+        "Université de Montréal map2.png",
+        "Pavillon André-Aisenstadt (Université de Montréal).jpg",
+        "Université de Montréal map.png"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno",
+      "designation": "КРАБ-М",
+      "transliteration": "KRAB-M",
+      "category": "audit-candidates",
+      "commons": [
+        "Mr Krabs character.png",
+        "Krab1909-1919Nikolaev.jpg",
+        "SpongeBob SquarePants character montage.png",
+        "Liocarcinus vernalis.jpg",
+        "Goneplax rhomboides 2.jpg",
+        "Russian submarine Krab.jpg"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "sensors-contact-overview",
+      "designation": "Контактные датчики цели",
+      "transliteration": "KONTAKTNYE DATCHIKI TSELI",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "sensors-noncontact-overview",
+      "designation": "Неконтактные датчики цели",
+      "transliteration": "NEKONTAKTNYE DATCHIKI TSELI",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "sensors-initiation-boards-overview",
+      "designation": "Платы инициации",
+      "transliteration": "PLATY INITSIATSII",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-10mo",
+      "designation": "10МО и 10МО-ЗД",
+      "transliteration": "10MO I 10MO-ZD",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-mariupol",
+      "designation": "Маріуполь",
+      "transliteration": "MARІUPOL",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-kherson",
+      "designation": "Херсон v1",
+      "transliteration": "KHERSON V1",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-t202",
+      "designation": "Т202",
+      "transliteration": "T202",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-hiliaka",
+      "designation": "Хиляка",
+      "transliteration": "KHILYAKA",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-piu",
+      "designation": "ПИУ-1 и ПИУ-1М",
+      "transliteration": "PIU-1 I PIU-1M",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-piu-pvo",
+      "designation": "ПИУ-ПВО / ПИМ-ПВО",
+      "transliteration": "PIU-PVO / PIM-PVO",
+      "category": "target-sensors-boards",
+      "commons": [
+        "España sagrada - teatro geográfico-histórico de la iglesia de España (IA espaasagradate11madr).pdf",
+        "Manoscritto n. P MSS 1433 I Fondo Principale (Biblioteca 'Joppi' - Udine) (IA P MSS 1433 I).pdf",
+        "Il Friuli giornale politico-amministrativo-letterario-commerciale n. 260 (1888) (IA IlFriuli 260 1888).pdf",
+        "Il Friuli foglio periodico n. 116 (1851) (IA IlFriuliPeriodico1851-85).pdf",
+        "Incipit tractatus venerabil(is) Magistri Ioh(annis). Gerson Cancellarij parisien(sis) de Meditat(ion)e - et ponu(n)tur decem & septem considerat(i)ones Quar(um) prima est ista (IA incipittractatus00gers).pdf",
+        "Il Friuli giornale politico-amministrativo-letterario-commerciale n. 63 (1889) (IA IlFriuli 63 1889).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-uiv",
+      "designation": "УИВ",
+      "transliteration": "UIV",
+      "category": "target-sensors-boards",
+      "commons": [
+        "Ivu 1.jpg",
+        "Medical X-Ray imaging DTX03 nevit.jpg",
+        "Medical X-Ray imaging DBE03 nevit.jpg",
+        "Medical X-Ray imaging EZE04 nevit.jpg",
+        "Medical X-Ray imaging EYF04 nevit.jpg",
+        "Medical X-Ray imaging CWS03 nevit.jpg"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-darts",
+      "designation": "ДАРТС / Чека 2.06",
+      "transliteration": "DARTS / CHEKA 2.06",
+      "category": "target-sensors-boards",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-unidentified-p51-0",
+      "designation": "Плата с. 51",
+      "transliteration": "PLATA S. 51",
+      "category": "target-sensors-boards",
+      "commons": [
+        "Boulevard 51, La Plata. (35347904440).jpg",
+        "La-plata-argentina-tolosa-calle-528.jpg",
+        "Biblioteca de Loma Plata 165122.jpg",
+        "Neg. 51. Plano del Río de la Plata, 1758.jpg",
+        "Festejos en La Plata por el campeonato mundial de Argentina en Qatar 2022 BugWarp 04.jpg",
+        "Meridiano V La Plata train station September 2025 - BugWarp 02.jpg"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-unidentified-p71-0",
+      "designation": "НЛО 135",
+      "transliteration": "NLO 135",
+      "category": "target-sensors-boards",
+      "commons": [
+        "Kurjer Warszawski. 1844, № 135 (21 maja) (IA jbc.bj.uj.edu pl.0135 NDIGCZAS035218 97735360).pdf",
+        "Czas. (R.21), Ner 135 (14 czerwca 1868) (IA jbc.bj.uj.edu pl.0135 NDIGCZAS030416 79818846).pdf",
+        "Czas. (R.31), Ner 135 (14 czerwca 1878) (IA jbc.bj.uj.edu pl.0135 NDIGCZAS026703 79768950).pdf",
+        "Saranac River, N.Y.- Letter from the Secretary of War transmitting report from the Chief of Engineers on Saranac River, N.Y., covering navigation, flood control, power development, and irrigation - USACE-p16021coll5-135.pdf",
+        "Brasil-Portugal (N135).pdf",
+        "Opregte Haarlemsche Courant 10-11-1818 (IA ddd 010519261 mpeg21).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "atlas-unidentified-p78-0",
+      "designation": "НЛО 149",
+      "transliteration": "NLO 149",
+      "category": "target-sensors-boards",
+      "commons": [
+        "Federal Register 1940-08-01- Vol 5 Iss 149 (IA sim federal-register-find 1940-08-01 5 149).pdf",
+        "Storia dell'Italia antica (1873) (14779280251).jpg",
+        "Alojzy Alth - Wycieczka do doliny Chochołowskiej.djvu",
+        "The place-names of Lancashire (IA cu31924028039588).pdf",
+        "Libro de Patentes de los terciarios regulares de San Francisco en la Provincia del Arcángel San Miguel de Andalucía y Reino de Granada. Años 1802-1817 (IA A331149).pdf",
+        "Failure conditions in infinite slopes and the resulting soil pressures (IA failurecondition149hart).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-pni-1",
+      "designation": "ПНИ-1",
+      "transliteration": "PNI-1",
+      "category": "fuzes",
+      "commons": [
+        "PNI - Suwirjo.jpg",
+        "PNI - Sabilal Rasjad.jpg",
+        "PNI - Gulmat Siregar.jpg",
+        "PNI - Rakutta Sembiring Berahmana.jpg",
+        "PNI-GPPS - Anwar Nasution.jpg",
+        "TGV train inside Gare Montparnasse DSC08895.jpg"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-pnu-1-1-2",
+      "designation": "ПНУ-1-1/2",
+      "transliteration": "PNU-1-1/2",
+      "category": "fuzes",
+      "commons": [
+        "PNU-120596.svg",
+        "PNU Logotype, Version 2.svg",
+        "PNU Mezzanino 2.jpg",
+        "PNU Uscita 2.jpg",
+        "PNU front 2.jpg",
+        "PNU Targhe Mezzanino 2.jpg"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-pnu-1-36",
+      "designation": "ПНУ-1-36",
+      "transliteration": "PNU-1-36",
+      "category": "fuzes",
+      "commons": [
+        "PNU Uscita 2.jpg",
+        "Il Friuli giornale politico-amministrativo-letterario-commerciale n. 36 (1893) (IA IlFriuli 36 1893).pdf",
+        "The Billboard 1924-09-20- Vol 36 Iss 38 (IA sim billboard 1924-09-20 36 38).pdf",
+        "MR300 Sec. 2 Operations on Sicily (Husky) (1) - August 1943 - DPLA - 716b12e283327111d25b52fd6a63563c (page 1).pdf",
+        "WHSF- Contested, 12-1 - DPLA - 9bc452b07dcc37ac843c006b0c8ad48d.pdf",
+        "Das Buch Hiob (microform) (IA MN41880ucmf 1).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-ofbch-2-5-mayak-perspektiva",
+      "designation": "ОФБЧ-2.5",
+      "transliteration": "OFBCH-2.5",
+      "category": "uav-warheads",
+      "commons": [
+        "England's deplorable condition- ... 1659 (IA bim early-english-books-1641-1700 englands-deplorable-con f-e-dec-v 1659).pdf"
+      ],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-vofbch-2-5",
+      "designation": "ВОФБЧ-2.5",
+      "transliteration": "VOFBCH-2.5",
+      "category": "uav-warheads",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-moa-45-9",
+      "designation": "МОА 45/9",
+      "transliteration": "MOA 45/9",
+      "category": "uav-drop-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-moa-45-13",
+      "designation": "МОА 45/13",
+      "transliteration": "MOA 45/13",
+      "category": "uav-drop-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "handbookref-moa-60-9",
+      "designation": "МОА 60/9",
+      "transliteration": "MOA 60/9",
+      "category": "uav-drop-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-25e0cca95e3d",
+      "designation": "100-мм выстрел УБР3 с бронебойно-трассирующим снарядом",
+      "transliteration": "100-MM VYSTREL UBR3 S BRONEBOYNO-TRASSIRUYUSHCHIM SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-c6d4aa08f8cb",
+      "designation": "100-мм выстрел УБК4М с кумулятивным невращающимся снарядом",
+      "transliteration": "100-MM VYSTREL UBK4M S KUMULYATIVNYM NEVRASHCHAYUSHCHIMSYA SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-2125bf0198b8",
+      "designation": "122-мм выстрел ВО-463А с осколочным снарядом и полным переменным зарядом",
+      "transliteration": "122-MM VYSTREL VO-463A S OSKOLOCHNYM SNARYADOM I POLNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-55c5ec06edff",
+      "designation": "122-мм выстрел ВОФ31 с осколочно-фугасным снарядом повышенного могущества и полным переменным зарядом",
+      "transliteration": "122-MM VYSTREL VOF31 S OSKOLOCHNO-FUGASNYM SNARYADOM POVYSHENNOGO MOGUSHCHESTVA I POLNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-fee002127a7c",
+      "designation": "122-мм выстрел ВОФ80 с осколочно-фугасным цельнокорпусным снарядом повышенного могущества и полным переменным зарядом",
+      "transliteration": "122-MM VYSTREL VOF80 S OSKOLOCHNO-FUGASNYM TSELNOKORPUSNYM SNARYADOM POVYSHENNOGO MOGUSHCHESTVA I POLNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-af0b136244bb",
+      "designation": "122-мм выстрел ВБК11 с кумулятивным невращающимся снарядом и полным переменным зарядом",
+      "transliteration": "122-MM VYSTREL VBK11 S KUMULYATIVNYM NEVRASHCHAYUSHCHIMSYA SNARYADOM I POLNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-fa7672bb7482",
+      "designation": "122-мм выстрел ВОФ21 с осколочно-фугасным снарядом и полным переменным зарядом",
+      "transliteration": "122-MM VYSTREL VOF21 S OSKOLOCHNO-FUGASNYM SNARYADOM I POLNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-40ed43c38a7c",
+      "designation": "122-мм выстрел ВОФ-471Г с осколочно-фугасным снарядом и переменным зарядом N 1",
+      "transliteration": "122-MM VYSTREL VOF-471G S OSKOLOCHNO-FUGASNYM SNARYADOM I PEREMENNYM ZARYADOM N 1",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-6dac45cde30d",
+      "designation": "122-мм выстрел ВБР1 с бронебойно-трассирующим снарядом и специальным зарядом",
+      "transliteration": "122-MM VYSTREL VBR1 S BRONEBOYNO-TRASSIRUYUSHCHIM SNARYADOM I SPETSIALNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-078285a18d58",
+      "designation": "122-мм выстрел ВБР2 с бронебойно-трассирующим снарядом",
+      "transliteration": "122-MM VYSTREL VBR2 S BRONEBOYNO-TRASSIRUYUSHCHIM SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-ea35721cbc47",
+      "designation": "122-мм выстрел ВБК6М с кумулятивным оперенным снарядом",
+      "transliteration": "122-MM VYSTREL VBK6M S KUMULYATIVNYM OPERENNYM SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-49483d78408d",
+      "designation": "125-мм выстрел ВБМ6 с бронебойным подкалиберным снарядом",
+      "transliteration": "125-MM VYSTREL VBM6 S BRONEBOYNYM PODKALIBERNYM SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-65a99fc0fe0c",
+      "designation": "125-мм выстрел ВБК7 с кумулятивным снарядом",
+      "transliteration": "125-MM VYSTREL VBK7 S KUMULYATIVNYM SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-d3d79247f7b6",
+      "designation": "125-мм выстрел ВБК7М с кумулятивным снарядом",
+      "transliteration": "125-MM VYSTREL VBK7M S KUMULYATIVNYM SNARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-28465f200677",
+      "designation": "130-мм выстрел ВОФ11 с осколочно-фугасным снарядом и полным переменным зарядом",
+      "transliteration": "130-MM VYSTREL VOF11 S OSKOLOCHNO-FUGASNYM SNARYADOM I POLNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-00d56d6cdcd4",
+      "designation": "130-мм выстрел ВОФ12 с осколочно-фугасным снарядом и уменьшенным переменным зарядом",
+      "transliteration": "130-MM VYSTREL VOF12 S OSKOLOCHNO-FUGASNYM SNARYADOM I UMENSHENNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-3137663eb3b4",
+      "designation": "130-мм выстрел ВОФ44 с осколочно-фугасным снарядом и уменьшенным переменным зарядом",
+      "transliteration": "130-MM VYSTREL VOF44 S OSKOLOCHNO-FUGASNYM SNARYADOM I UMENSHENNYM PEREMENNYM ZARYADOM",
+      "category": "cannon-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-7d88b5d5a891",
+      "designation": "6,5-мм патрон целевой «Бегущий олень»",
+      "transliteration": "6,5-MM PATRON TSELEVOY «BEGUSHCHIY OLEN»",
+      "category": "small-arms-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-1a90e52fb5c4",
+      "designation": "6,5-мм патрон целевой «300 м»",
+      "transliteration": "6,5-MM PATRON TSELEVOY «300 M»",
+      "category": "small-arms-ammunition",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-16c39fa64394",
+      "designation": "ДП",
+      "transliteration": "DP",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-4811756b4a01",
+      "designation": "M15/17",
+      "transliteration": "M15/17",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-6c2b28f2545f",
+      "designation": "3 Г.Т.",
+      "transliteration": "3 G.T.",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-4ebd091f4169",
+      "designation": "Взрыватель Шнейдера обр. 1914 г.",
+      "transliteration": "VZRYVATEL SHNEYDERA OBR. 1914 G.",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-8cf0eec7cbad",
+      "designation": "ФАБ 50М2 1934",
+      "transliteration": "FAB 50M2 1934",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-1282ec30430b",
+      "designation": "ФАБ 50М3 1934",
+      "transliteration": "FAB 50M3 1934",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-c752e9e51884",
+      "designation": "ФАБ 50М4 1934",
+      "transliteration": "FAB 50M4 1934",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-63c6c4cf0f7e",
+      "designation": "ФАБ 50М5 1939",
+      "transliteration": "FAB 50M5 1939",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-1ed5d5b634a8",
+      "designation": "ФАБ 50М6 1936",
+      "transliteration": "FAB 50M6 1936",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-99207cd87aeb",
+      "designation": "ФАБ 50М7 1935",
+      "transliteration": "FAB 50M7 1935",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-1da7ff82246e",
+      "designation": "ФАБ 50М9 1941 3-01021a",
+      "transliteration": "FAB 50M9 1941 3-01021A",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-7-3a4fb2ff0c17",
+      "designation": "ФАБ 50М9 1941 3-01245",
+      "transliteration": "FAB 50M9 1941 3-01245",
+      "category": "air-munitions",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-656c4d06332b",
+      "designation": "Взрыватель М-17",
+      "transliteration": "VZRYVATEL M-17",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-25473c24caf1",
+      "designation": "Взрыватель ДБТ",
+      "transliteration": "VZRYVATEL DBT",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-1c883bb15505",
+      "designation": "Взрыватель ВС-2",
+      "transliteration": "VZRYVATEL VS-2",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-83e1da4508ad",
+      "designation": "Взрыватель 9Э239",
+      "transliteration": "VZRYVATEL 9E239",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-010e10afaf3c",
+      "designation": "Взрыватель 3ВТ-18",
+      "transliteration": "VZRYVATEL 3VT-18",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-ca9d02dffde2",
+      "designation": "Взрыватель 3ВТ-25",
+      "transliteration": "VZRYVATEL 3VT-25",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-cd14cddf7af3",
+      "designation": "Взрыватель 9Э234",
+      "transliteration": "VZRYVATEL 9E234",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-3b10055d017e",
+      "designation": "Взрыватель 9Э256",
+      "transliteration": "VZRYVATEL 9E256",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    },
+    {
+      "cardId": "pdf198-5-1181e80670b4",
+      "designation": "Взрыватель 9Э92",
+      "transliteration": "VZRYVATEL 9E92",
+      "category": "artillery-fuzes",
+      "commons": [],
+      "tokenMatch": []
+    }
+  ]
+}

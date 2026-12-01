@@ -1,0 +1,1640 @@
+{
+  "generatedAt": "2026-12-01",
+  "catalogVersion": 275,
+  "note": "Mechanical grouping by file SHA-256. A shared file is not an error by itself; one caption reused across cards, or a caption caliber that contradicts the card title, are signals that need an editorial decision.",
+  "sharedGroups": 77,
+  "cardsInvolved": 166,
+  "oneCaptionGroups": 19,
+  "perCardCaptionGroups": 58,
+  "caliberContradictions": [],
+  "pageAttributionMismatches": [
+    {
+      "path": "images/photo-v153-0ff2035ce8da24f3.webp",
+      "citations": [
+        {
+          "cardId": "ordnance-v29-ga-0421",
+          "cites": [
+            "title:25mm x 137 high explosive and hei-t"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0422",
+          "cites": [
+            "title:25mm x 137 high explosive and hei-t"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0423",
+          "cites": [
+            "title:25mm x 137 high explosive-sd and hei-t/sd"
+          ]
+        }
+      ],
+      "resolution": "not-an-error"
+    },
+    {
+      "path": "images/photo-v153-78423916cd7f6dda.webp",
+      "citations": [
+        {
+          "cardId": "ordnance-v29-ga-0427",
+          "cites": [
+            "title:25mm x 137 tp and tp-t"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0428",
+          "cites": [
+            "title:25mm x 137 tp and tp-t: страница с отдельным исполнением tp-rrr содержит другое изображение"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0429",
+          "cites": [
+            "title:25mm x 137 tp and tp-t"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0430",
+          "cites": [
+            "title:25mm x 137 tp and tp-t: страница с отдельным исполнением tp-t rrr содержит другое изображение"
+          ]
+        }
+      ],
+      "resolution": "error-corrected"
+    },
+    {
+      "path": "images/photo-v153-98c981a2260eb715.webp",
+      "citations": [
+        {
+          "cardId": "ordnance-v29-ga-0437",
+          "cites": [
+            "title:30 mm × 173 high explosive incendiary and hei-t"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0438",
+          "cites": [
+            "title:30 mm × 173 high explosive incendiary and hei-t"
+          ]
+        },
+        {
+          "cardId": "ordnance-v29-ga-0439",
+          "cites": [
+            "title:30 mm × 173 high explosive/sd and hei-t/sd"
+          ]
+        }
+      ],
+      "resolution": "unprovable-not-an-error"
+    }
+  ],
+  "pageAttributionUnresolved": 0,
+  "groups": [
+    {
+      "path": "images/photo-v177-42d8268e4bcecd36.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "eng-m18a1",
+          "title": "M18A1 Claymore",
+          "caption": "M18A1 Claymore — наружный вид музейного образца, AHM, 28.04.2024. Фото: Joshbaumgartner. CC BY-SA 4.0. Преобразовано в WebP без увеличения.",
+          "path": "images/photo-v177-42d8268e4bcecd36.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0371",
+          "title": "M18A1",
+          "caption": "M18A1 Claymore — наружный вид музейного образца, AHM, 28.04.2024. Фото: Joshbaumgartner. CC BY-SA 4.0. Преобразовано в WebP без увеличения.",
+          "path": "images/photo-v177-42d8268e4bcecd36.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/school198-b74ab33fb238.jpg",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "eng-m18a1",
+          "title": "M18A1 Claymore",
+          "caption": "ПРОТИВОПЕХОТНАЯ МИНА  М18A1 \"Клэймор\" (США). Иллюстрация наружного вида по подписи в PDF «М18A1 Клэймор для школы.pdf», PDF-стр. 1. Окраска сохранена; разрешение не увеличено. Автор и отдельная лицензия иллюстрации не установлены.",
+          "path": "images/school198-b74ab33fb238.jpg"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0371",
+          "title": "M18A1",
+          "caption": "ПРОТИВОПЕХОТНАЯ МИНА  М18A1 \"Клэймор\" (США). Иллюстрация наружного вида по подписи в PDF «М18A1 Клэймор для школы.pdf», PDF-стр. 1. Окраска сохранена; разрешение не увеличено. Автор и отдельная лицензия иллюстрации не установлены.",
+          "path": "images/school198-b74ab33fb238.jpg"
+        }
+      ]
+    },
+    {
+      "path": "images/reference-v6-d8d4c004d007a523.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "eng-type-72p-av",
+          "title": "Type 72 (P), противотранспортная",
+          "caption": "Противотанковая Type 72: внешний вид по предоставленному PDF. В подписи источника указан Ю. Г. Веремеев. Источник: Иностранные мины 1, PDF-стр. 31.",
+          "path": "images/reference-v6-d8d4c004d007a523.webp"
+        },
+        {
+          "cardId": "ref-v8-za-type72-at",
+          "title": "Type 72 AT (ЮАР)",
+          "caption": "Семейный ориентир: китайская противотанковая Type 72 (P). Южноафриканское происхождение показанного экземпляра не подтверждено; снимок используется только для сопоставления семейства.",
+          "path": "images/reference-v6-d8d4c004d007a523.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/school198-18f28ae62d49.jpg",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "eng-m86-pdm",
+          "title": "M86 Pursuit Deterrent Munition",
+          "caption": "ПРОТИВОПЕХОТНАЯ МИНА  М-86(США). Иллюстрация наружного вида по подписи в PDF «М-86 для школы.pdf», PDF-стр. 1. Окраска сохранена; разрешение не увеличено. Автор и отдельная лицензия иллюстрации не установлены.",
+          "path": "images/school198-18f28ae62d49.jpg"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0377",
+          "title": "M86",
+          "caption": "ПРОТИВОПЕХОТНАЯ МИНА  М-86(США). Иллюстрация наружного вида по подписи в PDF «М-86 для школы.pdf», PDF-стр. 1. Окраска сохранена; разрешение не увеличено. Автор и отдельная лицензия иллюстрации не установлены.",
+          "path": "images/school198-18f28ae62d49.jpg"
+        }
+      ]
+    },
+    {
+      "path": "images/reference-v6-a4d351ef75f690ec.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "eng-type-72-ap-family",
+          "title": "Type 72 A/B/C (противопехотная ветвь)",
+          "caption": "Type 72A: внешний вид. Подпись PDF приписывает фото сайту Humanitarian Demining. Источник: Иностранные мины 1, PDF-стр. 40.",
+          "path": "images/reference-v6-a4d351ef75f690ec.webp"
+        },
+        {
+          "cardId": "ref-v8-za-type72-ap",
+          "title": "Type 72 AP (ЮАР)",
+          "caption": "Семейный ориентир: китайская противопехотная Type 72A. Южноафриканская Type 72 AP описана как местная копия, но происхождение именно показанного экземпляра как ЮАР не подтверждено.",
+          "path": "images/reference-v6-a4d351ef75f690ec.webp"
+        },
+        {
+          "cardId": "mine-audit-v25-cn-gld-111",
+          "title": "GLD-111",
+          "caption": "Семейный ориентир: китайская Type 72A. В коммерческих спецификациях встречается запись Type 72 (GLD111), но армейский справочник перечисляет GLD-111 отдельно; поэтому снимок не выдаётся за точно маркированную GLD-111.",
+          "path": "images/reference-v6-a4d351ef75f690ec.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/eng-saci-54-family-v19-0.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "eng-saci-54-family",
+          "title": "SACI 54 (семейство)",
+          "caption": "SACI: фотография представителя семейства. Страница источника объединяет SACI 54/5, 54/7 и 54/9; конкретная модификация на этом снимке не установлена. Источник: CAT-UXO — SACI Landmine.",
+          "path": "images/eng-saci-54-family-v19-0.webp"
+        },
+        {
+          "cardId": "eng-pdf-v7-127",
+          "title": "SACI IMAS",
+          "caption": "Семейный ориентир: представитель SACI 54, от которого в источнике выводится семейство SACI IMAS. Точный вариант IMAS 5/7/10 по этому снимку не устанавливается. Источник: CAT-UXO — SACI Landmine.",
+          "path": "images/eng-saci-54-family-v19-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/eng-pdf-v7-088-v13-1.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "eng-pdf-v7-088",
+          "title": "Quickstrike",
+          "caption": "Quickstrike: образец Mk 63 на самолёте P-3 Orion. Фото: US Navy, 180726-N-CL765-002; public domain. Фотография варианта Mk 63; существующая иллюстрация семейства сохранена. Источник: US Navy — Mk 63 Quickstrike, фотография в USNI News.",
+          "path": "images/eng-pdf-v7-088-v13-1.webp"
+        },
+        {
+          "cardId": "mine-audit-v25-us-mk-63-quickstrike",
+          "title": "Mk 63 Quickstrike",
+          "caption": "Mk 63 Quickstrike — точная фотография ВМС США. Повторно использован уже встроенный материал с подтверждённым источником. Quickstrike: образец Mk 63 на самолёте P-3 Orion. Фото: US Navy, 180726-N-CL765-002; public domain. Фотография варианта Mk 63; существующая иллюстрация семейства сохранена. Источник: US Navy — Mk 63 Quickstrike, фотография в USNI News.",
+          "path": "images/eng-pdf-v7-088-v13-1.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/ref-v8-tm-46-v13-0.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ref-v8-tm-46",
+          "title": "ТМ-46",
+          "caption": "ТМ-46: внешний вид. Снимок Министерства обороны США, 1986 год; public domain. Копия уменьшена и преобразована в WebP. Источник: Wikimedia Commons — TM-46_AP-mine.JPEG.",
+          "path": "images/ref-v8-tm-46-v13-0.webp"
+        },
+        {
+          "cardId": "ordnance-v27-atm-46-kndr",
+          "title": "ATM-46 (КНДР)",
+          "caption": "Семейный ориентир: советская ТМ-46, копией которой описывается ATM-46 КНДР. Показанный экземпляр не атрибутирован как северокорейский.",
+          "path": "images/ref-v8-tm-46-v13-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/ref-v8-tmn-46-v14-0.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ref-v8-tmn-46",
+          "title": "ТМН-46",
+          "caption": "Учебный образец с читаемой маркировкой «ТМН-46». Страница IMFDB помещает его в семейство ТМ-46 и подписывает Inert TM-46. К карточке ТМН-46 привязан по маркировке самого образца; это не подтверждение состояния или комплектации боевого изделия. Источник: TMN-46 — www.imfdb.org.",
+          "path": "images/ref-v8-tmn-46-v14-0.webp"
+        },
+        {
+          "cardId": "ordnance-v27-atm-46n-kndr",
+          "title": "ATM-46N (КНДР)",
+          "caption": "Семейный ориентир: учебный образец ТМН-46 с читаемой маркировкой. Он показан для конструктивного сопоставления ATM-46N; северокорейское происхождение предмета не заявляется.",
+          "path": "images/ref-v8-tmn-46-v14-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/ref-v9-su-tm41-v13-0.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ref-v9-su-tm41",
+          "title": "ТМ-41",
+          "caption": "ТМ-41: внешний вид, фотография ORDATA. Автор не указан; US Government, public domain. Копия уменьшена и преобразована в WebP. Источник: Wikimedia Commons — TM-41_1_(ORDATA).jpg.",
+          "path": "images/ref-v9-su-tm41-v13-0.webp"
+        },
+        {
+          "cardId": "ordnance-v27-atm-41-kndr",
+          "title": "ATM-41 (КНДР)",
+          "caption": "Семейный ориентир: советская ТМ-41, на основе которой описывается северокорейская ATM-41. Показанный экземпляр не атрибутирован как производство КНДР.",
+          "path": "images/ref-v9-su-tm41-v13-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/ref-v9-su-ozm3-v13-0.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ref-v9-su-ozm3",
+          "title": "ОЗМ-3",
+          "caption": "ОЗМ-3 — слева, ОЗМ-4 — в центре, ОЗМ-72 — справа. Музейные экспонаты. Фото: MoserB; свободное использование разрешено автором на странице источника. Копия уменьшена и преобразована в WebP. Источник: Wikimedia Commons — OZM_3,_4_und_72.jpg.",
+          "path": "images/ref-v9-su-ozm3-v13-0.webp"
+        },
+        {
+          "cardId": "ref-v9-su-ozm4",
+          "title": "ОЗМ-4",
+          "caption": "ОЗМ-3 — слева, ОЗМ-4 — в центре, ОЗМ-72 — справа. Музейные экспонаты. Фото: MoserB; свободное использование разрешено автором на странице источника. Копия уменьшена и преобразована в WebP. Источник: Wikimedia Commons — OZM 3, 4 und 72.",
+          "path": "images/ref-v9-su-ozm4-v13-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/ref-v10-artillery-lu215-v21-0.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ref-v10-artillery-lu215",
+          "title": "LU215 — 155-мм осветительный снаряд",
+          "caption": "Линейка 155-мм снарядов; LU215 подписан на левом изделии. Источник: Army Recognition — Nexter, Nammo and VAK receive EUR 41Mn; LU215/LU216/LU217.",
+          "path": "images/ref-v10-artillery-lu215-v21-0.webp"
+        },
+        {
+          "cardId": "ref-v10-artillery-lu216",
+          "title": "LU216 — 155-мм инфракрасный осветительный снаряд",
+          "caption": "Линейка 155-мм снарядов; LU216 подписан на центральном изделии. Источник: Army Recognition — Nexter, Nammo and VAK receive EUR 41Mn; LU215/LU216/LU217.",
+          "path": "images/ref-v10-artillery-lu216-v21-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/v40-tmd44-halo-guide.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "mine-audit-v25-su-tmd-44",
+          "title": "ТМД-44",
+          "caption": "ТМД-44: точно подписанная справочная страница HALO Trust с фотографией внешнего вида.",
+          "path": "images/v40-tmd44-halo-guide.webp"
+        },
+        {
+          "cardId": "ordnance-v27-atm-44-kndr",
+          "title": "ATM-44 (КНДР)",
+          "caption": "Семейный ориентир: советская ТМД-44 на точно подписанной странице HALO Trust. ATM-44 КНДР описывается как её увеличенная копия; показанный экземпляр не атрибутирован как северокорейский.",
+          "path": "images/v40-tmd44-halo-guide.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v154-e46400c028fa0c0f.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "mine-audit-v25-fr-mle-1951",
+          "title": "Mle 1951",
+          "caption": "Model 1951/55 — общая иллюстрация совместной страницы французских Mle 1951 и Mle 1955. Раздельное исполнение на рисунке не устанавливается. Это технический рисунок внешнего вида.",
+          "path": "images/photo-v154-e46400c028fa0c0f.webp"
+        },
+        {
+          "cardId": "mine-audit-v25-fr-mle-1955",
+          "title": "Mle 1955",
+          "caption": "Model 1951/55 — общая иллюстрация совместной страницы французских Mle 1951 и Mle 1955. Раздельное исполнение на рисунке не устанавливается. Это технический рисунок внешнего вида.",
+          "path": "images/photo-v154-05652c8f7e3319d1.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/mine-udm-e-allmines-museum.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "mine-audit-v26-su-udm",
+          "title": "УДМ / УДМ-Э",
+          "caption": "УДМ-Э: музейный экземпляр экспортного варианта семейства УДМ. Подпись источника прямо определяет предмет именно как УДМ-Э; фотография не выдаётся за отдельный снимок базовой УДМ. Музей Морских сил самообороны Японии, Куре; фото DK / ALLMINES.NET, 2014.",
+          "path": "images/mine-udm-e-allmines-museum.webp"
+        },
+        {
+          "cardId": "mine-audit-v26-su-udm-m",
+          "title": "УДМ-М",
+          "caption": "Семейный ориентир: точно подписанная музейная УДМ-Э. Это не отдельный подтверждённый снимок УДМ-М; визуал используется только для линии УДМ/МДМ.",
+          "path": "images/mine-udm-e-allmines-museum.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/v40-pmr2e-allmines.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "mine-audit-v26-su-pmr-2m",
+          "title": "ПМР-2М",
+          "caption": "Музейный разрезной макет экспортной морской ПМР-2Э — семейный ориентир. Закрытый наружный вид и исполнение с суффиксом М этим кадром не подтверждаются. С одноимённой югославской сухопутной PMR-2 не смешивать.",
+          "path": "images/v40-pmr2e-allmines.webp"
+        },
+        {
+          "cardId": "mine-audit-v26-su-pmr-2u",
+          "title": "ПМР-2У (учебная)",
+          "caption": "Музейный разрезной макет экспортной морской ПМР-2Э — семейный ориентир. Закрытый наружный вид и исполнение с суффиксом У этим кадром не подтверждаются. С одноимённой югославской сухопутной PMR-2 не смешивать.",
+          "path": "images/v40-pmr2e-allmines.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-f6e51cfda618c3ee.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v27-155-mm-m692-m731-adam",
+          "title": "155-мм M692 / M731 ADAM",
+          "caption": "Документальный наружный рисунок M731, не фотография. Армия США, TM 43-0001-28, PDF 354: лист прямо называет M731. В обзорной карточке M692 / M731 ADAM используется как пример одного исполнения; различия остальных вариантов не показаны. Общественное достояние США.",
+          "path": "images/exterior-190-f6e51cfda618c3ee.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0077",
+          "title": "155 мм M731",
+          "caption": "155 мм M731: наружная иллюстрация из TM 43-0001-28, PDF с. 354. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-e27aaac197cc579d.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/school198-bd39a8edfb14.jpg",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v27-vog-17-vog-17m",
+          "title": "ВОГ-17 / ВОГ-17М",
+          "caption": "ВЫСТРЕЛ С ГРАНАТОЙ  ВОГ-17М. Иллюстрация наружного вида по подписи в PDF «ВОГ-17М для школы.pdf», PDF-стр. 1. Вырезан только целый образец ВОГ-17М; разрез ниже исключён. Для общей карточки это иллюстрация варианта 17М. Окраска сохранена; разрешение не увеличено. Автор и отдельная лицензия иллюстрации не установлены.",
+          "path": "images/school198-bd39a8edfb14.jpg"
+        },
+        {
+          "cardId": "pdf198-5-48859048a05c",
+          "title": "30-мм выстрел ВОГ-17М с осколочной гранатой",
+          "caption": "ВЫСТРЕЛ С ГРАНАТОЙ  ВОГ-17М. Иллюстрация наружного вида по подписи в PDF «ВОГ-17М для школы.pdf», PDF-стр. 1. Вырезан только целый образец ВОГ-17М; разрез ниже исключён. Для общей карточки это иллюстрация варианта 17М. Окраска сохранена; разрешение не увеличено. Автор и отдельная лицензия иллюстрации не установлены.",
+          "path": "images/school198-bd39a8edfb14.jpg"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-6a5b05a4be1afe2c.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v27-m1-he-105-mm-snaryad",
+          "title": "M1 HE — 105-мм снаряд",
+          "caption": "M1 HE — 105-мм снаряд: наружный рисунок из TM 43-0001-28, PDF с. 214. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-6a5b05a4be1afe2c.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0027",
+          "title": "105 мм M1",
+          "caption": "105 мм M1: наружный рисунок из TM 43-0001-28, PDF с. 214. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-b1cbd08523a72e7f.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-14b4165aa770c5c1.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v27-m549-hera-155-mm-snaryad",
+          "title": "M549 HERA — 155-мм снаряд",
+          "caption": "M549 HERA — 155-мм снаряд: наружный рисунок из TM 43-0001-28, PDF с. 330. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-14b4165aa770c5c1.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0071",
+          "title": "155 мм M549",
+          "caption": "155 мм M549: наружный рисунок из TM 43-0001-28, PDF с. 330. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-504bb478b5542f96.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0072",
+          "title": "155 мм M549A1",
+          "caption": "155 мм M549A1: наружный рисунок из TM 43-0001-28, PDF с. 330. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-a38f2ffd025a1aec.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-4652339a70ec3a58.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v27-m718-m741-raam-155-mm-snaryady",
+          "title": "M718 / M741 RAAM — 155-мм снаряды",
+          "caption": "Документальный наружный рисунок M741, не фотография. Армия США, TM 43-0001-28, PDF 358: лист прямо называет M741. В обзорной карточке M718 / M741 RAAM используется как пример одного исполнения; различия остальных вариантов не показаны. Общественное достояние США.",
+          "path": "images/exterior-190-4652339a70ec3a58.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0078",
+          "title": "155 мм M741",
+          "caption": "155 мм M741: наружная иллюстрация из TM 43-0001-28, PDF с. 358. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-2520fd3a53ba459a.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v155-1eb90e76f361f386.webp",
+      "cards": 3,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v27-100-mm-at-mine-vetnam",
+          "title": "100-mm AT Mine (Вьетнам)",
+          "caption": "Сводный справочный рисунок вьетнамской линии 100/150/200 мм из TM 5-280 (1971). Это схематическая иллюстрация, а не фотография закрытого готового изделия. Отдельный размерный вариант данным общим рисунком не подтверждается.",
+          "path": "images/photo-v155-1eb90e76f361f386.webp"
+        },
+        {
+          "cardId": "ordnance-v27-150-mm-at-mine-vetnam",
+          "title": "150-mm AT Mine (Вьетнам)",
+          "caption": "Сводный справочный рисунок вьетнамской линии 100/150/200 мм из TM 5-280 (1971). Это схематическая иллюстрация, а не фотография закрытого готового изделия. Отдельный размерный вариант данным общим рисунком не подтверждается.",
+          "path": "images/photo-v155-8ca8e4512b4380a6.webp"
+        },
+        {
+          "cardId": "ordnance-v27-200-mm-at-mine-vetnam",
+          "title": "200-mm AT Mine (Вьетнам)",
+          "caption": "Сводный справочный рисунок вьетнамской линии 100/150/200 мм из TM 5-280 (1971). Это схематическая иллюстрация, а не фотография закрытого готового изделия. Отдельный размерный вариант данным общим рисунком не подтверждается.",
+          "path": "images/photo-v155-d92591c84aeef1ce.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-6d38e7e64500b1a9.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0018",
+          "title": "M920 — артиллерийский взрыватель",
+          "caption": "Общая иллюстрация из заводских листов Elbit Systems: производитель использует одинаковую фотографию для M920 и M950. Она не показывает различия двух исполнений. © Elbit Systems.",
+          "path": "images/photo-v153-6d38e7e64500b1a9.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0019",
+          "title": "M950 — артиллерийский взрыватель",
+          "caption": "Общая иллюстрация из заводских листов Elbit Systems: производитель использует одинаковую фотографию для M920 и M950. Она не показывает различия двух исполнений. © Elbit Systems.",
+          "path": "images/photo-v153-b680cc3e51d0b8f5.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v155-9e2073a389c731ab.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0024",
+          "title": "OFdMKM BB",
+          "caption": "OFdMKM — общий наружный вид семейства на странице DEZAMET. Одно изображение сопровождает оба исполнения; по нему нельзя подтвердить именно BB.",
+          "path": "images/photo-v155-9e2073a389c731ab.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0025",
+          "title": "OFdMKM HB",
+          "caption": "OFdMKM — общий наружный вид семейства на странице DEZAMET. Одно изображение сопровождает оба исполнения; по нему нельзя подтвердить именно HB.",
+          "path": "images/photo-v155-f719c0aecb5584d0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-0c838308476320aa.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0034",
+          "title": "105 мм M314",
+          "caption": "105 мм M314: наружная иллюстрация из TM 43-0001-28, PDF с. 238. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-0c838308476320aa.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0035",
+          "title": "105 мм M314A2",
+          "caption": "105 мм M314A2: наружная иллюстрация из TM 43-0001-28, PDF с. 238. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-fcef517e230be2c9.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-d5d18aa2daf5f2bc.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0084",
+          "title": "155 мм M825",
+          "caption": "155 мм M825: наружный рисунок из TM 43-0001-28, PDF с. 376. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-d5d18aa2daf5f2bc.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0085",
+          "title": "155 мм M825A1",
+          "caption": "155 мм M825A1: наружный рисунок из TM 43-0001-28, PDF с. 376. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-95cc11970baf14a5.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/grenade-polish-rifle-family-ccby3.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0108",
+          "title": "GNPO",
+          "caption": "Семейство польских винтовочных гранат: слева показаны разрезная и целая GNPO; далее NGOS-93, NGZ-93 и NGO-93. Фото Spike78, CC BY-SA 3.0.",
+          "path": "images/grenade-polish-rifle-family-ccby3.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0110",
+          "title": "NGOS-93",
+          "caption": "Семейство польских винтовочных гранат: слева GNPO (разрезная и целая), затем NGOS-93, NGZ-93 и NGO-93. Фото Spike78, CC BY-SA 3.0.",
+          "path": "images/grenade-polish-rifle-family-ccby3.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0111",
+          "title": "NGZ-93",
+          "caption": "Семейство польских винтовочных гранат: слева GNPO (разрезная и целая), затем NGOS-93, NGZ-93 и NGO-93. Фото Spike78, CC BY-SA 3.0.",
+          "path": "images/grenade-polish-rifle-family-ccby3.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-591cb26d57d32ac1.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0127",
+          "title": "M430",
+          "caption": "M430: наружный рисунок из TM 43-0001-28, PDF с. 596. Не фотография. В источнике рисунок может быть общим для нескольких исполнений; он не подтверждает отличия отдельной модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-591cb26d57d32ac1.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0128",
+          "title": "M430A1 HEDP",
+          "caption": "M430A1: наружный рисунок из TM 43-0001-28, PDF с. 596. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-6add909828cbf154.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-1ab8b476ccc8e9c0.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0132",
+          "title": "M583A1",
+          "caption": "M583A1: наружный рисунок из TM 43-0001-28, PDF с. 606. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-1ab8b476ccc8e9c0.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0134",
+          "title": "M661",
+          "caption": "M661: наружный рисунок из TM 43-0001-28, PDF с. 606. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-c927ec93c0525cdc.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0135",
+          "title": "M662",
+          "caption": "40-мм M662: общий наружный рисунок M583A1 / M661 / M662 из TM 43-0001-28, печатная с. 6-35, PDF 606. Источник прямо перечисляет три исполнения; рисунок не показывает различия цветов сигнала. Армия США; общественное достояние США. Не фотография.",
+          "path": "images/exterior-190-1ab8b476ccc8e9c0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-3d2beeb2518dfcc1.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0141",
+          "title": "M713",
+          "caption": "M713: наружный рисунок из TM 43-0001-28, PDF с. 620. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-3d2beeb2518dfcc1.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0142",
+          "title": "M715",
+          "caption": "M715: наружный рисунок из TM 43-0001-28, PDF с. 620. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-f18b191169b71b0d.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0143",
+          "title": "M716",
+          "caption": "M716: наружный рисунок из TM 43-0001-28, PDF с. 620. Не фотография. В источнике рисунок может быть общим для нескольких исполнений; он не подтверждает отличия отдельной модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-023204c627d987d8.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-b0131717ec219e94.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0150",
+          "title": "M22",
+          "caption": "M22: наружный рисунок из TM 43-0001-29, PDF с. 75. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-b0131717ec219e94.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0151",
+          "title": "M22A2",
+          "caption": "M22A2: наружный рисунок из TM 43-0001-29, PDF с. 75. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-35e518980c2d7b1b.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-d1c597ef54a09789.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0152",
+          "title": "M23 — винтовочная сигнальная граната",
+          "caption": "M23: наружный рисунок из TM 43-0001-29, PDF с. 77. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-d1c597ef54a09789.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0153",
+          "title": "M23A1",
+          "caption": "M23A1: наружный рисунок из TM 43-0001-29, PDF с. 77. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-a1052f8f4bfeb549.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-db12eec1d8fda3ff.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0166",
+          "title": "M7",
+          "caption": "M7: наружный рисунок из TM 43-0001-29, PDF с. 51. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-db12eec1d8fda3ff.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0167",
+          "title": "M7A1",
+          "caption": "M7A1: наружный рисунок из TM 43-0001-29, PDF с. 51. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-c55b66a84d045830.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-74520cea266b64c3.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0176",
+          "title": "M33A1",
+          "caption": "M33A1: наружный рисунок из TM 43-0001-29, PDF с. 19. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-74520cea266b64c3.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0178",
+          "title": "M59",
+          "caption": "M59: наружный рисунок из TM 43-0001-29, PDF с. 19. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-eb4ab0383afa6a38.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-84ca76822c65c830.webp",
+      "cards": 3,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0201",
+          "title": "120 мм Nammo practice",
+          "caption": "Общая иллюстрация страницы Mortar Practice Ammunition. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-84ca76822c65c830.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0202",
+          "title": "60 мм Nammo practice",
+          "caption": "Общая иллюстрация страницы Mortar Practice Ammunition. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-838c66f09125cb03.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0206",
+          "title": "81 мм Nammo practice",
+          "caption": "Общая иллюстрация страницы Mortar Practice Ammunition. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-dfe46c32a7eabc20.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-04ed1c6eb968fbeb.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0224",
+          "title": "4.2-inch M2",
+          "caption": "4.2-inch M2: наружная иллюстрация из TM 43-0001-28, PDF с. 496. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-04ed1c6eb968fbeb.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0225",
+          "title": "4.2-inch M2A1",
+          "caption": "4.2-inch M2A1: наружная иллюстрация из TM 43-0001-28, PDF с. 496. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-47d2cc5994d207bc.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-caf482fc4d751cb3.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0226",
+          "title": "4.2-inch M3",
+          "caption": "4.2-inch M3: наружная иллюстрация из TM 43-0001-28, PDF с. 498. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-caf482fc4d751cb3.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0236",
+          "title": "4.2-inch M3A1",
+          "caption": "4.2-inch M3A1: наружная иллюстрация из TM 43-0001-28, PDF с. 498. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-4128c6b484ce9049.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-8d958131091745f5.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0227",
+          "title": "4.2-inch M328",
+          "caption": "4.2-inch M328: наружный рисунок из TM 43-0001-28, PDF с. 500. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-8d958131091745f5.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0228",
+          "title": "4.2-inch M328A1",
+          "caption": "4.2-inch M328A1: наружный рисунок из TM 43-0001-28, PDF с. 500. Не фотография. В источнике рисунок может быть общим для нескольких исполнений; он не подтверждает отличия отдельной модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-73db76f15a935b79.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-85447c806ff33fdd.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0229",
+          "title": "4.2-inch M329",
+          "caption": "4.2-inch M329: наружная иллюстрация из TM 43-0001-28, PDF с. 502. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-85447c806ff33fdd.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0232",
+          "title": "4.2-inch M329B1",
+          "caption": "4.2-inch M329B1: наружная иллюстрация из TM 43-0001-28, PDF с. 502. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-f14f05ae772ec8fa.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-6d2960bc31157c75.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0233",
+          "title": "4.2-inch M335",
+          "caption": "4.2-inch M335: наружный рисунок из TM 43-0001-28, PDF с. 508. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-6d2960bc31157c75.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0234",
+          "title": "4.2-inch M335A1",
+          "caption": "4.2-inch M335A1: наружный рисунок из TM 43-0001-28, PDF с. 508. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-aee5afd27fefd47f.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-282a9f17df157567.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0247",
+          "title": "60 мм M302A1",
+          "caption": "60 мм M302A1: наружный рисунок из TM 43-0001-28, PDF с. 432. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-282a9f17df157567.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0248",
+          "title": "60 мм M302A2",
+          "caption": "60 мм M302A2: наружный рисунок из TM 43-0001-28, PDF с. 432. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-d8428c521aee49cb.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-17a5b89665ba94e8.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0249",
+          "title": "60 мм M49A2",
+          "caption": "60 мм M49A2: наружный рисунок из TM 43-0001-28, PDF с. 402. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-17a5b89665ba94e8.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0250",
+          "title": "60 мм M49A3",
+          "caption": "60 мм M49A3: наружный рисунок из TM 43-0001-28, PDF с. 402. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-9024331cb9886013.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-3638b123914f49a2.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0259",
+          "title": "60 мм M83A1",
+          "caption": "60 мм M83A1: наружный рисунок из TM 43-0001-28, PDF с. 428. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-3638b123914f49a2.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0260",
+          "title": "60 мм M83A2",
+          "caption": "60 мм M83A2: наружный рисунок из TM 43-0001-28, PDF с. 428. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-1dbb82ed3bd24fbf.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0261",
+          "title": "60 мм M83A3",
+          "caption": "60 мм M83A3: наружный рисунок из TM 43-0001-28, PDF с. 428. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-b29aee660fc17898.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-495b001ee49e9a33.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0271",
+          "title": "81 мм M301A1",
+          "caption": "81 мм M301A1: наружный рисунок из TM 43-0001-28, PDF с. 450. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-495b001ee49e9a33.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0272",
+          "title": "81 мм M301A2",
+          "caption": "81 мм M301A2: наружный рисунок из TM 43-0001-28, PDF с. 450. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-c6005f96ed8692b5.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-d44b2757124c6abd.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0274",
+          "title": "81 мм M362",
+          "caption": "81 мм M362: наружный рисунок из TM 43-0001-28, PDF с. 454. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-d44b2757124c6abd.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0275",
+          "title": "81 мм M362A1",
+          "caption": "81 мм M362A1: наружный рисунок из TM 43-0001-28, PDF с. 454. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-8964f8d282e9f754.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-777ffd0a18e76718.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0277",
+          "title": "81 мм M374",
+          "caption": "81 мм M374: наружный рисунок из TM 43-0001-28, PDF с. 458. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-777ffd0a18e76718.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0278",
+          "title": "81 мм M374A2",
+          "caption": "81 мм M374A2: наружный рисунок из TM 43-0001-28, PDF с. 458. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-59fb048d577806e9.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/v29-s07-page-0464.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0281",
+          "title": "81 мм M375A1",
+          "caption": "Документальная иллюстрация обоих исполнений 81-мм M375A1 и M375A2; не фотография. Армия США, TM 43-0001-28, физическая страница PDF 464. В карточках сохранён общий фрагмент листа с двумя наружными видами. Общественное достояние США.",
+          "path": "images/v29-s07-page-0464.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0282",
+          "title": "81 мм M375A2",
+          "caption": "Документальная иллюстрация обоих исполнений 81-мм M375A1 и M375A2; не фотография. Армия США, TM 43-0001-28, физическая страница PDF 464. В карточках сохранён общий фрагмент листа с двумя наружными видами. Общественное достояние США.",
+          "path": "images/v29-s07-page-0464.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-a5c301bab28dd8ec.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0287",
+          "title": "81 мм M57",
+          "caption": "81 мм M57: наружный рисунок из TM 43-0001-28, PDF с. 446. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-a5c301bab28dd8ec.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0288",
+          "title": "81 мм M57A1",
+          "caption": "81 мм M57A1: наружный рисунок из TM 43-0001-28, PDF с. 446. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-d7d74dde79094661.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-c51422983741d6a8.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0410",
+          "title": "20×102 MP LD M70",
+          "caption": "Общая иллюстрация страницы 20 mm x 102 MP LD M70 and MP LD M70 A1. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-c51422983741d6a8.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0411",
+          "title": "20×102 MP LD M70A1",
+          "caption": "Общая иллюстрация страницы 20 mm x 102 MP LD M70 and MP LD M70 A1. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-ebcceef0d15d0e8f.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-d8f205aad65d045c.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0413",
+          "title": "20×102 TP LD M12",
+          "caption": "Общая иллюстрация страницы 20 mm x 102 TP LD M12 and TP-T LD M13. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-d8f205aad65d045c.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0415",
+          "title": "20×102 TP-T LD M13",
+          "caption": "Общая иллюстрация страницы 20 mm x 102 TP LD M12 and TP-T LD M13. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-4423514dadefe23d.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-0ff2035ce8da24f3.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0421",
+          "title": "25×137 HEI",
+          "caption": "Общая иллюстрация страницы 25mm x 137 High Explosive and HEI-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-0ff2035ce8da24f3.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0422",
+          "title": "25×137 HEI-T",
+          "caption": "Общая иллюстрация страницы 25mm x 137 High Explosive and HEI-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-99731204ba5b52ed.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0423",
+          "title": "25×137 HEI/SD",
+          "caption": "Общая иллюстрация страницы 25mm x 137 High Explosive-SD and HEI-T/SD. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-be741e251834c50e.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-78423916cd7f6dda.webp",
+      "cards": 4,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0427",
+          "title": "25×137 TP",
+          "caption": "Общая иллюстрация страницы 25mm x 137 TP AND TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-78423916cd7f6dda.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0428",
+          "title": "25×137 TP-RRR",
+          "caption": "Общая иллюстрация страницы 25mm x 137 TP AND TP-T: страница с отдельным исполнением TP-RRR содержит другое изображение. Отдельное исполнение на этом снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-2c3418688a6d3e6d.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0429",
+          "title": "25×137 TP-T",
+          "caption": "Общая иллюстрация страницы 25mm x 137 TP AND TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-94bc85ba4aaffa67.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0430",
+          "title": "25×137 TP-T RRR",
+          "caption": "Общая иллюстрация страницы 25mm x 137 TP AND TP-T: страница с отдельным исполнением TP-T RRR содержит другое изображение. Отдельное исполнение на этом снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-ac11abbedac9d548.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-5662384d82b942b2.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0433",
+          "title": "30×113 TP",
+          "caption": "Общая иллюстрация страницы 30 mm × 113 TP and TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-5662384d82b942b2.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0434",
+          "title": "30×113 TP-T",
+          "caption": "Общая иллюстрация страницы 30 mm × 113 TP and TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-3da5c196d6bd7c73.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-98c981a2260eb715.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0437",
+          "title": "30×173 HEI",
+          "caption": "Общая иллюстрация страницы 30 mm × 173 High Explosive Incendiary and HEI-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-98c981a2260eb715.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0438",
+          "title": "30×173 HEI-T",
+          "caption": "Общая иллюстрация страницы 30 mm × 173 High Explosive Incendiary and HEI-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-f044efcc3fda0ace.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0439",
+          "title": "30×173 HEI/SD",
+          "caption": "Общая иллюстрация страницы 30 mm × 173 High Explosive/SD and HEI-T/SD. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-d66f28c432526f69.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-2aa4e2e65ad7c879.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0447",
+          "title": "35×228 TP",
+          "caption": "Общая иллюстрация страницы 35 mm × 228 TP AND TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-2aa4e2e65ad7c879.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0448",
+          "title": "35×228 TP-T",
+          "caption": "Общая иллюстрация страницы 35 mm × 228 TP AND TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-ab232317bb3fbb57.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v154-617e51dacdc59e79.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0451",
+          "title": "40×53 HE",
+          "caption": "40×53 HE / HE-SD — общая иллюстрация совместной страницы двух вариантов. Она не подтверждает отдельное исполнение HE или HE-SD. © Nammo.",
+          "path": "images/photo-v154-617e51dacdc59e79.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0452",
+          "title": "40×53 HE-SD",
+          "caption": "40×53 HE / HE-SD — общая иллюстрация совместной страницы двух вариантов. Она не подтверждает отдельное исполнение HE или HE-SD. © Nammo.",
+          "path": "images/photo-v154-2e9392873285db7c.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-e7fd5a0d19852f18.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0453",
+          "title": "40×53 HEDP",
+          "caption": "Общая иллюстрация страницы 40mm x 53 HEDP AND HEDP-SD. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-e7fd5a0d19852f18.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0456",
+          "title": "40×53 HEDP-SD",
+          "caption": "Общая иллюстрация страницы 40mm x 53 HEDP AND HEDP-SD. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-acc69b35f5c720c5.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v153-cfc4c5d321a470b9.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0457",
+          "title": "40×53 TP",
+          "caption": "Общая иллюстрация страницы 40mm x 53 TP AND TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-cfc4c5d321a470b9.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0458",
+          "title": "40×53 TP-T",
+          "caption": "Общая иллюстрация страницы 40mm x 53 TP AND TP-T. Она представляет семейство; отдельное исполнение на снимке не установлено. © Nammo.",
+          "path": "images/photo-v153-d7fe53000cfc7b0d.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-1a6bc9b7cfc64fab.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0463",
+          "title": "105 мм M392",
+          "caption": "105 мм M392: наружный рисунок из TM 43-0001-28, PDF с. 106. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-1a6bc9b7cfc64fab.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0464",
+          "title": "105 мм M392A2",
+          "caption": "105 мм M392A2: наружный рисунок из TM 43-0001-28, PDF с. 106. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-5674cde7e4180445.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/v29-s07-page-0116.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0466",
+          "title": "105 мм M393A1",
+          "caption": "Документальная иллюстрация (не фотография): 105 мм M393A1. Источник: TM 43-0001-28 — Army Ammunition Data Sheets, физическая страница PDF 116. Показан только верхний визуальный фрагмент страницы.",
+          "path": "images/v29-s07-page-0116.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0467",
+          "title": "105 мм M393A2",
+          "caption": "Документальная иллюстрация (не фотография): 105 мм M393A2. Источник: TM 43-0001-28 — Army Ammunition Data Sheets, физическая страница PDF 116. Показан только верхний визуальный фрагмент страницы.",
+          "path": "images/v29-s07-page-0116.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-ee6d25e153fe4975.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0469",
+          "title": "105 мм M456",
+          "caption": "105 мм M456: наружный рисунок из TM 43-0001-28, PDF с. 118. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-ee6d25e153fe4975.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0470",
+          "title": "105 мм M456A1",
+          "caption": "105 мм M456A1: наружный рисунок из TM 43-0001-28, PDF с. 118. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-c8b1351a70498052.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-83bd50ce65c6335e.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0477",
+          "title": "105 мм M724",
+          "caption": "105 мм M724: наружный рисунок из TM 43-0001-28, PDF с. 132. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-83bd50ce65c6335e.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0478",
+          "title": "105 мм M724A1",
+          "caption": "105 мм M724A1: наружный рисунок из TM 43-0001-28, PDF с. 132. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-193e41467b173a73.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-b38025cb7f06eace.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0498",
+          "title": "40 мм Mk 11",
+          "caption": "40 мм Mk 11: наружный рисунок из TM 43-0001-28, PDF с. 50. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-b38025cb7f06eace.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0499",
+          "title": "40 мм Mk 2 HE-T",
+          "caption": "40 мм Mk 2 HE-T: наружный рисунок из TM 43-0001-28, PDF с. 50. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-f6b44f320022da03.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-e273b420bf9bbd2b.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0501",
+          "title": "76 мм M331A1",
+          "caption": "76 мм M331A1: наружный рисунок из TM 43-0001-28, PDF с. 70. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-e273b420bf9bbd2b.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0502",
+          "title": "76 мм M331A2",
+          "caption": "76 мм M331A2: наружный рисунок из TM 43-0001-28, PDF с. 70. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-9755b48baa3452ec.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-e20a0ddcc7738aff.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0504",
+          "title": "76 мм M340",
+          "caption": "76 мм M340: наружный рисунок из TM 43-0001-28, PDF с. 76. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-e20a0ddcc7738aff.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0505",
+          "title": "76 мм M340A1",
+          "caption": "76 мм M340A1: наружный рисунок из TM 43-0001-28, PDF с. 76. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-24fd54517fd38078.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-ac58ee6757f57173.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0508",
+          "title": "76 мм M361",
+          "caption": "76 мм M361: наружный рисунок из TM 43-0001-28, PDF с. 74. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-ac58ee6757f57173.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0509",
+          "title": "76 мм M361A1",
+          "caption": "76 мм M361A1: наружный рисунок из TM 43-0001-28, PDF с. 74. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-087e8f099667935a.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-61ccc57df07c8049.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0512",
+          "title": "90 мм M313",
+          "caption": "90 мм M313: наружный рисунок из TM 43-0001-28, PDF с. 102. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-61ccc57df07c8049.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0513",
+          "title": "90 мм M313C",
+          "caption": "90 мм M313C: наружный рисунок из TM 43-0001-28, PDF с. 102. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-3f684291ba7e7c71.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-96060e29abe55dfb.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0514",
+          "title": "90 мм M318",
+          "caption": "90 мм M318: наружная иллюстрация из TM 43-0001-28, PDF с. 80. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-96060e29abe55dfb.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0515",
+          "title": "90 мм M318A1",
+          "caption": "90 мм M318A1: наружная иллюстрация из TM 43-0001-28, PDF с. 80. Не фотография. Общий рисунок источника не подтверждает отличия отдельных модификаций. Армия США; public domain (произведение федерального правительства США). Извлечён наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-06a55cc01832fea5.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-28c2a6cd348616f2.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0518",
+          "title": "90 мм M348",
+          "caption": "90 мм M348: наружный рисунок из TM 43-0001-28, PDF с. 96. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-28c2a6cd348616f2.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0519",
+          "title": "90 мм M348A1",
+          "caption": "90 мм M348A1: наружный рисунок из TM 43-0001-28, PDF с. 96. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-242cf49f2266a871.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-a415904aecea20f8.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0520",
+          "title": "90 мм M353",
+          "caption": "90 мм M353: наружный рисунок из TM 43-0001-28, PDF с. 104. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-a415904aecea20f8.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0521",
+          "title": "90 мм M353A1",
+          "caption": "90 мм M353A1: наружный рисунок из TM 43-0001-28, PDF с. 104. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-1f206aed934e123c.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0522",
+          "title": "90 мм M353A2",
+          "caption": "90 мм M353A2: наружный рисунок из TM 43-0001-28, PDF с. 104. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-46f08dd9f69478ee.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-6278820eb2f116e5.webp",
+      "cards": 3,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0525",
+          "title": "90 мм M431",
+          "caption": "90 мм M431: наружный рисунок из TM 43-0001-28, PDF с. 98. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-6278820eb2f116e5.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0526",
+          "title": "90 мм M431A1",
+          "caption": "90 мм M431A1: наружный рисунок из TM 43-0001-28, PDF с. 98. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-3e915a948b386661.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0527",
+          "title": "90 мм M431A2",
+          "caption": "90 мм M431A2: наружный рисунок из TM 43-0001-28, PDF с. 98. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-28c45cbea4b2aa16.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/exterior-190-d1451ba97f3387e1.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "ordnance-v29-ga-0529",
+          "title": "90 мм M71",
+          "caption": "90 мм M71: наружный рисунок из TM 43-0001-28, PDF с. 94. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-d1451ba97f3387e1.webp"
+        },
+        {
+          "cardId": "ordnance-v29-ga-0530",
+          "title": "90 мм M71A1",
+          "caption": "90 мм M71A1: наружный рисунок из TM 43-0001-28, PDF с. 94. Не фотография. В источнике рисунок относится к семейству или нескольким исполнениям; он не подтверждает внешние отличия каждой модификации. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, размер уменьшен, формат WebP.",
+          "path": "images/exterior-190-1103d335afef95fc.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v206-p2-8115fdafb62a-1.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "pdf198-2-8115fdafb62a",
+          "title": "Выстрел ОГ-9В с осколочной гранатой в инертном снаряжении к гранатомету СПГ-9М",
+          "caption": "Гранатомёт СПГ-9 с выстрелами семейства ОГ-9/ПГ-9, экспозиция Тульского государственного музея оружия. Автор: Vitaly V. Kuzmin, Wikimedia Commons, CC BY-SA 4.0.",
+          "path": "images/photo-v206-p2-8115fdafb62a-1.webp"
+        },
+        {
+          "cardId": "pdf198-2-38965f7a1ce5",
+          "title": "Выстрел ОГ-9ВМ1 с осколочной гранатой к гранатомету СПГ-9М",
+          "caption": "Гранатомёт СПГ-9 с выстрелами семейства ОГ-9/ПГ-9, экспозиция Тульского государственного музея оружия. Автор: Vitaly V. Kuzmin, Wikimedia Commons, CC BY-SA 4.0.",
+          "path": "images/photo-v206-p2-38965f7a1ce5-2.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v205-p5-a923224f6a05-2.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "pdf198-5-a923224f6a05",
+          "title": "122-мм выстрел ВОФ-463М с осколочно-фугасным снарядом и полным переменным зарядом",
+          "caption": "122-мм осколочно-фугасный снаряд к гаубице образца 1938 года (финская маркировка 122 H 38, семейство ОФ-462/ВОФ-463); точная модификация по снимку не определяется. Финский музей Артиллерии (Хямеэнлинна). Автор: MKFI, Wikimedia Commons, общественное достояние.",
+          "path": "images/photo-v205-p5-a923224f6a05-2.webp"
+        },
+        {
+          "cardId": "pdf198-5-509244a92fd7",
+          "title": "122-мм выстрел ВОФ1 с осколочно-фугасным снарядом и полным зарядом",
+          "caption": "122-мм осколочно-фугасный снаряд к гаубице образца 1938 года (финская маркировка 122 H 38, семейство ОФ-462/ВОФ-463); точная модификация по снимку не определяется. Финский музей Артиллерии (Хямеэнлинна). Автор: MKFI, Wikimedia Commons, общественное достояние.",
+          "path": "images/photo-v205-p5-509244a92fd7-3.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/photo-v205-p5-f1dc79f98bee-1.webp",
+      "cards": 2,
+      "captionLayout": "one-caption",
+      "members": [
+        {
+          "cardId": "pdf198-5-f1dc79f98bee",
+          "title": "130-мм выстрел ВОФ43 с осколочно-фугасным снарядом и полным переменным зарядом",
+          "caption": "Типовой 130-мм осколочно-фугасный тротиловый снаряд к пушке М-46; точная модификация по снимку не определяется. Финский музей Артиллерии (Хямеэнлинна). Автор: MKFI, Wikimedia Commons, общественное достояние.",
+          "path": "images/photo-v205-p5-f1dc79f98bee-1.webp"
+        },
+        {
+          "cardId": "pdf198-5-ed1c3de7d02c",
+          "title": "130-мм выстрел ВОФ-482В с осколочно-фугасным снарядом и полным переменным зарядом",
+          "caption": "Типовой 130-мм осколочно-фугасный тротиловый снаряд к пушке М-46; точная модификация по снимку не определяется. Финский музей Артиллерии (Хямеэнлинна). Автор: MKFI, Wikimedia Commons, общественное достояние.",
+          "path": "images/photo-v205-p5-ed1c3de7d02c-0.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/pdf198-a3425fe2b476.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "pdf198-5-a3425fe2b476",
+          "title": "14,5-мм патрон с пулей МДЗ",
+          "caption": "14,5-мм патрон с пулей МДЗ: внешний вид по предоставленному PDF «Классификатор боеприпасов (1).pdf», PDF-стр. 170. Исходная окраска сохранена, разрешение не увеличено. Автор и лицензия отдельной иллюстрации в источнике не установлены.",
+          "path": "images/pdf198-a3425fe2b476.webp"
+        },
+        {
+          "cardId": "pdf198-5-a7b20c5ed786",
+          "title": "14,5-мм патрон с пулей МДЗМ",
+          "caption": "14,5-мм патрон с пулей МДЗМ: внешний вид по предоставленному PDF «Классификатор боеприпасов (1).pdf», PDF-стр. 170. Исходная окраска сохранена, разрешение не увеличено. Автор и лицензия отдельной иллюстрации в источнике не установлены.",
+          "path": "images/pdf198-a7b20c5ed786.webp"
+        }
+      ]
+    },
+    {
+      "path": "images/pdf198-ad9957235a80.webp",
+      "cards": 2,
+      "captionLayout": "per-card",
+      "members": [
+        {
+          "cardId": "pdf198-8-ad9957235a80",
+          "title": "FPV-дрон-камикадзе «Валчер-2 LR»",
+          "caption": "FPV-дрон-камикадзе «Валчер-2 LR»: внешний вид по предоставленному PDF «Справочник по БПЛА Украины май 2026.pdf», PDF-стр. 230. Исходная окраска сохранена, разрешение не увеличено. Автор и лицензия отдельной иллюстрации в источнике не установлены.",
+          "path": "images/pdf198-ad9957235a80.webp"
+        },
+        {
+          "cardId": "pdf198-8-40582512d42d",
+          "title": "FPV-дрон-камикадзе «Валчер-2 H»",
+          "caption": "FPV-дрон-камикадзе «Валчер-2 H»: внешний вид по предоставленному PDF «Справочник по БПЛА Украины май 2026.pdf», PDF-стр. 230. Исходная окраска сохранена, разрешение не увеличено. Автор и лицензия отдельной иллюстрации в источнике не установлены.",
+          "path": "images/pdf198-40582512d42d.webp"
+        }
+      ]
+    }
+  ]
+}

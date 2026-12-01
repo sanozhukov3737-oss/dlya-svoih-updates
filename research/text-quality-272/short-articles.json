@@ -1,0 +1,416 @@
+{
+  "generatedAt": "2026-12-01",
+  "catalogVersion": 277,
+  "note": "Bodies are shorter than the audit threshold. Expanding them needs the source text; no content was invented.",
+  "cards": [
+    {
+      "cardId": "handbookref-vofbch-2-5",
+      "title": "ВОФБЧ-2.5",
+      "characters": 255,
+      "categoryId": "uav-warheads",
+      "sources": [
+        "handbookref-vofbch-2-5-handbook"
+      ]
+    },
+    {
+      "cardId": "handbookref-moa-45-9",
+      "title": "МОА 45/9",
+      "characters": 233,
+      "categoryId": "uav-drop-munitions",
+      "sources": [
+        "handbookref-moa-45-9-handbook"
+      ]
+    },
+    {
+      "cardId": "handbookref-moa-45-13",
+      "title": "МОА 45/13",
+      "characters": 235,
+      "categoryId": "uav-drop-munitions",
+      "sources": [
+        "handbookref-moa-45-13-handbook"
+      ]
+    },
+    {
+      "cardId": "handbookref-moa-60-9",
+      "title": "МОА 60/9",
+      "characters": 233,
+      "categoryId": "uav-drop-munitions",
+      "sources": [
+        "handbookref-moa-60-9-handbook"
+      ]
+    },
+    {
+      "cardId": "handbookref-moa-60-13",
+      "title": "МОА 60/13",
+      "characters": 235,
+      "categoryId": "uav-drop-munitions",
+      "sources": [
+        "handbookref-moa-60-13-fpv-labelled-exterior-source",
+        "handbookref-moa-60-13-handbook"
+      ]
+    },
+    {
+      "cardId": "pdf198-4-fe54c2c03bd1",
+      "title": "ЭН",
+      "characters": 346,
+      "categoryId": "mine-fuzes",
+      "sources": [
+        "pdf198-4-fe54c2c03bd1-pdf198-4-23",
+        "source-reconstruction-v267-en"
+      ]
+    },
+    {
+      "cardId": "pdf198-4-ff81d9300b3f",
+      "title": "ВРМ",
+      "characters": 347,
+      "categoryId": "mine-fuzes",
+      "sources": [
+        "pdf198-4-ff81d9300b3f-pdf198-4-26",
+        "source-reconstruction-v219-su-vrm"
+      ]
+    },
+    {
+      "cardId": "pdf198-4-655e9aabb243",
+      "title": "УМП",
+      "characters": 347,
+      "categoryId": "mine-fuzes",
+      "sources": [
+        "pdf198-4-655e9aabb243-pdf198-4-61",
+        "source-reconstruction-v219-su-ump"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ofab-100-120",
+      "title": "ОФАБ-100-120",
+      "characters": 321,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-ofab-100-120-school5-9"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-zab-100-105-1959",
+      "title": "ЗАБ-100-105 обр. 1959 г.",
+      "characters": 304,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-zab-100-105-1959-school5-13"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-sab-100mn-1959",
+      "title": "САБ-100МН обр. 1959 г.",
+      "characters": 282,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-sab-100mn-1959-school5-16"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-fab-250m62",
+      "title": "ФАБ-250М62",
+      "characters": 287,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-fab-250m62-school5-25"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-lgb-250",
+      "title": "LGB-250",
+      "characters": 294,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-lgb-250-school5-37"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-fab-500ts",
+      "title": "ФАБ-500ТС",
+      "characters": 298,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-fab-500ts-school5-48"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-odab-500pm",
+      "title": "ОДАБ-500ПМ",
+      "characters": 306,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-odab-500pm-school5-56"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ofab-500u",
+      "title": "ОФАБ-500У",
+      "characters": 287,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-ofab-500u-school5-62"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-betab-500shp",
+      "title": "БетАБ-500ШП",
+      "characters": 288,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-betab-500shp-school5-68"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-kab-500l",
+      "title": "КАБ-500Л",
+      "characters": 301,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-kab-500l-school5-76"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-kab-500s-e",
+      "title": "КАБ-500С-Э",
+      "characters": 309,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-kab-500s-e-school5-78"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-kab-1500kr",
+      "title": "КАБ-1500Кр",
+      "characters": 331,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-kab-1500kr-school5-82"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-zb-500gd",
+      "title": "ЗБ-500ГД",
+      "characters": 291,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-zb-500gd-school5-161"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-zb-500shm",
+      "title": "ЗБ-500ШМ",
+      "characters": 269,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-zb-500shm-school5-168"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-s-5",
+      "title": "С-5 — авиационный реактивный снаряд",
+      "characters": 303,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-s-5-school5-171"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-s-5kpb",
+      "title": "С-5КПБ",
+      "characters": 319,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-s-5kpb-school5-176"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-s-8of",
+      "title": "С-8ОФ",
+      "characters": 278,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-s-8of-school5-178"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-s-8pm",
+      "title": "С-8ПМ",
+      "characters": 283,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-s-8pm-school5-182"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-s-8b",
+      "title": "С-8Б",
+      "characters": 277,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-s-8b-school5-188"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-s-13df",
+      "title": "С-13ДФ",
+      "characters": 276,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-s-13df-school5-199"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-b-13l1",
+      "title": "Б-13Л1",
+      "characters": 282,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-b-13l1-school5-208"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-b-8r",
+      "title": "Б-8Р",
+      "characters": 310,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-b-8r-school5-211"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ao-1sch",
+      "title": "АО-1СЧ",
+      "characters": 281,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-ao-1sch-school5-87"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-shoab-0-5m",
+      "title": "ШОАБ-0,5М",
+      "characters": 269,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-shoab-0-5m-school5-94"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ao-2-5rt",
+      "title": "АО-2,5РТ",
+      "characters": 328,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-ao-2-5rt-school5-105"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ao-2-5rtm",
+      "title": "АО-2,5РТМ",
+      "characters": 302,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-ao-2-5rtm-school5-111"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ptab-2-5m",
+      "title": "ПТАБ-2,5М",
+      "characters": 312,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-ptab-2-5m-school5-116"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ptab-2-5ko",
+      "title": "ПТАБ-2,5КО",
+      "characters": 302,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-ptab-2-5ko-school5-117"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-ofab-50ud",
+      "title": "ОФАБ-50УД",
+      "characters": 291,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-ofab-50ud-school5-134"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-zab-2-5m",
+      "title": "ЗАБ-2,5М",
+      "characters": 283,
+      "categoryId": "submunitions",
+      "sources": [
+        "pdf198-school5-zab-2-5m-school5-151"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-rbk-500u",
+      "title": "РБК-500У",
+      "characters": 302,
+      "categoryId": "air-munitions",
+      "sources": [
+        "pdf198-school5-rbk-500u-school5-133"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-m3-charge",
+      "title": "M3 — блочный подрывной заряд",
+      "characters": 348,
+      "categoryId": "charges",
+      "sources": [
+        "pdf198-school5-m3-charge-school5-1027"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-m186-charge",
+      "title": "M186 — катушечный подрывной заряд",
+      "characters": 347,
+      "categoryId": "charges",
+      "sources": [
+        "pdf198-school5-m186-charge-school5-1035"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-m37-charge",
+      "title": "M37 — комплектный подрывной заряд",
+      "characters": 346,
+      "categoryId": "charges",
+      "sources": [
+        "pdf198-school5-m37-charge-school5-1051"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-dm904-charge",
+      "title": "DM904 — подрывной заряд",
+      "characters": 349,
+      "categoryId": "charges",
+      "sources": [
+        "pdf198-school5-dm904-charge-school5-1150"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-mk138-charge",
+      "title": "MK138 — комплектный подрывной заряд",
+      "characters": 298,
+      "categoryId": "charges",
+      "sources": [
+        "pdf198-school5-mk138-charge-school5-1234"
+      ]
+    },
+    {
+      "cardId": "pdf198-school5-no14-mk1-hayrick",
+      "title": "№14 Mk1 «Хэрик» — кумулятивный заряд",
+      "characters": 320,
+      "categoryId": "charges",
+      "sources": [
+        "pdf198-school5-no14-mk1-hayrick-school5-1239"
+      ]
+    }
+  ]
+}
