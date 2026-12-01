@@ -121,8 +121,14 @@ jobs:
           reports = list(Path('app/build/outputs/androidTest-results/connected/debug').glob('TEST-*.xml'))
           assert reports, 'Android test reports are missing'
           suites = [ET.parse(path).getroot() for path in reports]
-          assert sum(int(s.attrib['tests']) for s in suites) >= 32
-          assert sum(int(s.attrib.get('failures', 0)) + int(s.attrib.get('errors', 0)) + int(s.attrib.get('skipped', 0)) for s in suites) == 0
+          tests = sum(int(s.attrib['tests']) for s in suites)
+          failures = sum(int(s.attrib.get('failures', 0)) + int(s.attrib.get('errors', 0)) for s in suites)
+          skipped = sum(int(s.attrib.get('skipped', 0)) for s in suites)
+          # Skips are expected and only from one cause: the model geometry is an optional
+          # download since 0.3.139, so tests that need it assume-skip on a fresh build.
+          assert tests >= 37, f'Only {tests} instrumentation tests ran'
+          assert failures == 0, f'{failures} instrumentation failures'
+          assert skipped <= 4, f'{skipped} skipped tests: only the four optional-geometry checks may skip'
           PY
       - name: Upload Android visual proof
         uses: actions/upload-artifact@v4
