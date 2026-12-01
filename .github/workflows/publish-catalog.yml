@@ -27,6 +27,7 @@ jobs:
       - name: Check cards, medical exceptions and reader compatibility
         run: |
           /usr/bin/python3 -m unittest discover -s tools -p 'test_catalog_android_limits.py'
+          /usr/bin/python3 -m unittest discover -s tools -p 'test_image_assets.py'
           /usr/bin/python3 -m unittest discover -s tools -p 'test_updates.py'
           /usr/bin/python3 -m unittest discover -s tools -p 'test_java_features.py'
           /usr/bin/python3 -m unittest discover -s tools -p 'test_search.py'

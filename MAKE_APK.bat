@@ -15,6 +15,15 @@ if not exist "%ANDROID_HOME%\platforms\android-36\android.jar" (
 set "SDK_FORWARD=%ANDROID_HOME:\=/%"
 >"local.properties" echo sdk.dir=%SDK_FORWARD%
 
+rem Read the application version from the Gradle file so the APK name never drifts.
+set "APPVER="
+for /f "tokens=3" %%v in ('findstr /c:"versionName = " "app\build.gradle.kts"') do set "APPVER=%%~v"
+if not defined APPVER (
+    echo Could not read versionName from app\build.gradle.kts.
+    pause
+    exit /b 1
+)
+
 if not exist "%JAVA_HOME%\bin\java.exe" if exist "D:\Programs\Android Studio\jbr\bin\java.exe" set "JAVA_HOME=D:\Programs\Android Studio\jbr"
 if not exist "%JAVA_HOME%\bin\java.exe" if exist "%ProgramFiles%\Android\Android Studio\jbr\bin\java.exe" set "JAVA_HOME=%ProgramFiles%\Android\Android Studio\jbr"
 if not exist "%JAVA_HOME%\bin\java.exe" if exist "%LOCALAPPDATA%\Programs\Android Studio\jbr\bin\java.exe" set "JAVA_HOME=%LOCALAPPDATA%\Programs\Android Studio\jbr"
@@ -47,7 +56,7 @@ if not exist "app\build\outputs\apk\debug\app-debug.apk" (
     exit /b 1
 )
 
-copy /Y "app\build\outputs\apk\debug\app-debug.apk" "DLYA_SVOIH_v0.3.125-debug.apk" >nul
+copy /Y "app\build\outputs\apk\debug\app-debug.apk" "DLYA_SVOIH_v%APPVER%-debug.apk" >nul
 if errorlevel 1 (
     echo APK COPY FAILED
     pause
@@ -56,6 +65,6 @@ if errorlevel 1 (
 
 echo.
 echo APK READY:
-echo %CD%\DLYA_SVOIH_v0.3.125-debug.apk
+echo %CD%\DLYA_SVOIH_v%APPVER%-debug.apk
 pause
 

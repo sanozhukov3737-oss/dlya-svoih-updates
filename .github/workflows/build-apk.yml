@@ -69,6 +69,7 @@ jobs:
           printf 'sdk.dir=%s\n' "$ANDROID_HOME" > local.properties
       - name: Check reader behavior and compile Android regression tests
         run: |
+          python3 -m unittest discover -s tools -p 'test_image_assets.py'
           python3 -m unittest discover -s tools -p 'test_search.py'
           python3 -m unittest discover -s tools -p 'test_offline_model.py'
           python3 -m unittest discover -s tools -p 'test_menu_images.py'
