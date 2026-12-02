@@ -1,0 +1,4609 @@
+{
+  "cards": [
+    {
+      "cardId": "demzref-m119a3-hydro-accumulator",
+      "title": "Гидроаккумулятор M119 A3 (ДЕМЗ)",
+      "bodyCharacters": 462,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-m119a3-elevation-mechanism",
+      "title": "Подъёмный механизм M119 A3 (ДЕМЗ)",
+      "bodyCharacters": 402,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-m119a3-recoil-brake",
+      "title": "Тормоз отката M119 A3 (ДЕМЗ)",
+      "bodyCharacters": 498,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-m119a3-recuperator",
+      "title": "Накатник M119 A3 (ДЕМЗ)",
+      "bodyCharacters": 495,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-kolibri",
+      "title": "Колибри — мобильная зарядная станция (ДЕМЗ)",
+      "page": 214,
+      "bodyCharacters": 456,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "demzref-track-bradley",
+      "title": "Трак Bradley (ДЕМЗ)",
+      "bodyCharacters": 562,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-track-m113",
+      "title": "Трак M113 (ДЕМЗ)",
+      "bodyCharacters": 559,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-track-m109l",
+      "title": "Трак M109L (ДЕМЗ)",
+      "bodyCharacters": 560,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-track-mtlb",
+      "title": "Трак МТ-ЛБ (ДЕМЗ)",
+      "bodyCharacters": 560,
+      "status": "absent"
+    },
+    {
+      "cardId": "demzref-track-krab",
+      "title": "Трак Krab (ДЕМЗ)",
+      "bodyCharacters": 559,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-7-4ac30084d431",
+      "title": "Бутылкомёт — историческая мортира",
+      "bodyCharacters": 500,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-7-57da81de30e6",
+      "title": "24-мм сигнальная мортира",
+      "bodyCharacters": 552,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-69ccba95640a",
+      "title": "Дрон-камикадзе «RAM II UAV»",
+      "page": 24,
+      "bodyCharacters": 578,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ac4798587b87",
+      "title": "Высокоточный барражирующий боеприпас RAM-2X",
+      "page": 25,
+      "bodyCharacters": 594,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-cdf24d5b6ef2",
+      "title": "Барражирующий боеприпас RAM-2S",
+      "page": 28,
+      "bodyCharacters": 581,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-bcf5eeacf45a",
+      "title": "Дрон-камикадзе «Эльф-К»",
+      "page": 29,
+      "bodyCharacters": 574,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-69023155d23d",
+      "title": "БПЛА «Эльф» (разведчик)",
+      "page": 30,
+      "bodyCharacters": 574,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8b66eaba9703",
+      "title": "Дрон-камикадзе «Гендальф-К»",
+      "page": 33,
+      "bodyCharacters": 578,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-dbd60c56d6eb",
+      "title": "Дрон-камикадзе «Литаган»",
+      "page": 33,
+      "bodyCharacters": 575,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-91d722b0f579",
+      "title": "Дрон-камикадзе «Хрущ»",
+      "page": 34,
+      "bodyCharacters": 572,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-799a24438cd1",
+      "title": "Дрон-камикадзе «SHULIKA-S1»",
+      "page": 37,
+      "bodyCharacters": 578,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ba462509e50b",
+      "title": "БПЛА «Shulika» (разведчик)",
+      "page": 37,
+      "bodyCharacters": 577,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b0e4c0d4d6a8",
+      "title": "Дрон-камикадзе «Safety 1»",
+      "page": 38,
+      "bodyCharacters": 576,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e780d1ada6f6",
+      "title": "БПЛА DH-1«Домаха»",
+      "page": 39,
+      "bodyCharacters": 568,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-071650016d2e",
+      "title": "БПЛА «FALCO»",
+      "page": 41,
+      "bodyCharacters": 563,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f94011bf66ea",
+      "title": "БПЛА Гермес 2-П",
+      "page": 42,
+      "bodyCharacters": 566,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-553524f5c6a1",
+      "title": "БПЛА «Сирко» (Сірко, Sirko, Sirco)",
+      "page": 43,
+      "bodyCharacters": 585,
+      "figures": 3,
+      "bullets": 2,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-57da09ccc034",
+      "title": "БПЛА «SpyGun» (Шпигун)",
+      "bodyCharacters": 573,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-ab76430fa1e7",
+      "title": "БПЛА «Бумеранг»",
+      "page": 46,
+      "bodyCharacters": 566,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3d2bc923a353",
+      "title": "БПЛА «Flirt Arrow»",
+      "page": 47,
+      "bodyCharacters": 569,
+      "figures": 15,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ae618ed09faf",
+      "title": "БПЛА «Чаклун» (Колдун) (разведчик)",
+      "page": 49,
+      "bodyCharacters": 585,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-aafc22dcfae2",
+      "title": "БПЛА «ЧАКЛУН-К» (CHAKLUN-K)",
+      "page": 50,
+      "bodyCharacters": 578,
+      "figures": 24,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8d91b822e9f7",
+      "title": "БПЛА «Щедрик» (разведчик)",
+      "page": 52,
+      "bodyCharacters": 576,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1ca268c32662",
+      "title": "Дрон-картограф «Сойка» (Soika)",
+      "page": 53,
+      "bodyCharacters": 581,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-604114430aee",
+      "title": "Дрон-картограф «Flirt Cetus»",
+      "page": 54,
+      "bodyCharacters": 579,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-bc58f9f3f840",
+      "title": "Дрон-камикадзе «Відсіч» (Отпор)",
+      "page": 55,
+      "bodyCharacters": 582,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d486c5c6fea8",
+      "title": "Дрон-камикадзе «Охотник»",
+      "page": 55,
+      "bodyCharacters": 575,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-98e60b11125e",
+      "title": "Дрон-камикадзе «Перун» (Perun)",
+      "page": 56,
+      "bodyCharacters": 581,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3cc40a192bb3",
+      "title": "БПЛА-камикадзе «Sticker»",
+      "page": 57,
+      "bodyCharacters": 575,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b5d9cef4ba3b",
+      "title": "БПЛА-камикадзе FP-1, FP-2",
+      "page": 58,
+      "bodyCharacters": 576,
+      "figures": 2,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7133b0da86d6",
+      "title": "БПЛА-камикадзе «СПИС»",
+      "page": 61,
+      "bodyCharacters": 567,
+      "figures": 19,
+      "bullets": 4,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d636c31a8467",
+      "title": "БПЛА «Гор» (GOR)",
+      "page": 61,
+      "bodyCharacters": 567,
+      "figures": 19,
+      "bullets": 4,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3ad0816a164d",
+      "title": "БПЛА «Flirt Falcon»",
+      "page": 65,
+      "bodyCharacters": 570,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-285465e23506",
+      "title": "БПЛА «Flirt Iron» (аэрофотосъёмка, разведка)",
+      "page": 66,
+      "bodyCharacters": 590,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ca8a0fad9c27",
+      "title": "БПЛА «Сыч» («Сич») (аэро-фото съёмка)",
+      "page": 66,
+      "bodyCharacters": 588,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-eb9baa370c18",
+      "title": "БПЛА «Довбуш Т10» (разведка, ударный)",
+      "page": 68,
+      "bodyCharacters": 588,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-78c6e6d00c21",
+      "title": "БПЛА «Довбуш Т-20» (разведка, ударный, наводчик)",
+      "page": 70,
+      "bodyCharacters": 599,
+      "figures": 10,
+      "bullets": 10,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b18b12a21981",
+      "title": "БПЛА-камикадзе «Котигорошко»",
+      "page": 70,
+      "bodyCharacters": 574,
+      "figures": 10,
+      "bullets": 10,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3d9d213754e6",
+      "title": "БПЛА «Stranger X30» (разведка, ударный)",
+      "page": 70,
+      "bodyCharacters": 585,
+      "figures": 10,
+      "bullets": 10,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e20cf726497c",
+      "title": "БПЛА-бомбардировщик «Backfire K1»",
+      "page": 71,
+      "bodyCharacters": 584,
+      "figures": 11,
+      "bullets": 6,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-27e02e734663",
+      "title": "Ударный БПЛА «Backfire 70»",
+      "page": 73,
+      "bodyCharacters": 577,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e1081a530b7d",
+      "title": "БПЛА-бомбардировщик «Avenger» (Авенжер, Мститель)",
+      "page": 75,
+      "bodyCharacters": 600,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f55318b7ca95",
+      "title": "БПЛА «Сокол-2» («Сокіл-2»)",
+      "page": 77,
+      "bodyCharacters": 577,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-cac6781cef57",
+      "title": "БПАК UJ-22 Airborne",
+      "page": 80,
+      "bodyCharacters": 570,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-945a68195ec9",
+      "title": "БПЛА-камикадзе UJ-31 «Злива»",
+      "page": 84,
+      "bodyCharacters": 579,
+      "figures": 1,
+      "bullets": 2,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-3e7365078180",
+      "title": "Реактивный БПЛА-мишень «UJ-23 TOPAZ»",
+      "page": 85,
+      "bodyCharacters": 587,
+      "figures": 2,
+      "bullets": 5,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-67eafc40ca01",
+      "title": "ACS-3 (Raybird-3), ACS-3M",
+      "page": 86,
+      "bodyCharacters": 576,
+      "figures": 9,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1c542bedf80c",
+      "title": "БПАК-МП-1 SPECTATOR, SPECTATOR-M, SPECTATOR-M1",
+      "page": 90,
+      "bodyCharacters": 597,
+      "figures": 1,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2b53b8adeaab",
+      "title": "БПАК А1-СМ «Фурия»",
+      "page": 93,
+      "bodyCharacters": 569,
+      "figures": 1,
+      "bullets": 8,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-94ede29a7379",
+      "title": "Барражирующий боеприпас ST-35 «Гром»",
+      "page": 97,
+      "bodyCharacters": 587,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d4e4600b7fda",
+      "title": "БПАК «Ciconia»",
+      "page": 103,
+      "bodyCharacters": 565,
+      "figures": 1,
+      "bullets": 4,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0dda0866682e",
+      "title": "БПАК «Rallus»",
+      "page": 105,
+      "bodyCharacters": 564,
+      "figures": 0,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e8c196d48eac",
+      "title": "БПАК «People’s Drone» PD-1",
+      "page": 106,
+      "bodyCharacters": 577,
+      "figures": 4,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-07018ba09109",
+      "title": "БПЛА «Sparrow»",
+      "page": 112,
+      "bodyCharacters": 565,
+      "figures": 2,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-69e68cdd767d",
+      "title": "БПЛА ANSER",
+      "page": 117,
+      "bodyCharacters": 561,
+      "figures": 6,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-11d37707b506",
+      "title": "БПЛА Columba",
+      "page": 119,
+      "bodyCharacters": 563,
+      "figures": 10,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d712d7862489",
+      "title": "БПАК Windhover",
+      "page": 120,
+      "bodyCharacters": 565,
+      "figures": 3,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5dd4c46884f0",
+      "title": "БПЛА Ardea",
+      "page": 122,
+      "bodyCharacters": 561,
+      "figures": 14,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2fb8bdb0df74",
+      "title": "Ударный БПЛА «Командор»",
+      "page": 123,
+      "bodyCharacters": 574,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-310dbd8554dc",
+      "title": "БПЛА «Катана»",
+      "page": 125,
+      "bodyCharacters": 564,
+      "figures": 1,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e212314f04e5",
+      "title": "БПЛА коптер «Око» и «Око-М»",
+      "page": 128,
+      "bodyCharacters": 578,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-6e8a7a78d90e",
+      "title": "БПЛА коптер «Химера-Н» и «Химера-Т»",
+      "page": 129,
+      "bodyCharacters": 586,
+      "figures": 2,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-60cc64fa2284",
+      "title": "Ударный БПЛА «Демон-Е»",
+      "page": 131,
+      "bodyCharacters": 573,
+      "figures": 5,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-377bcb82adda",
+      "title": "БПЛА коптер «Демон-Т»",
+      "page": 132,
+      "bodyCharacters": 572,
+      "figures": 4,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2ec438bf9187",
+      "title": "БПЛА квадрокоптер Highline-T",
+      "page": 134,
+      "bodyCharacters": 579,
+      "figures": 4,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1a6bcb6abdb8",
+      "title": "БПЛА «Химера»",
+      "page": 137,
+      "bodyCharacters": 564,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e124c1646f9d",
+      "title": "БПЛА «Большая Химера»",
+      "page": 138,
+      "bodyCharacters": 572,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7f42db0124a1",
+      "title": "БПЛА-камикадзе «Пилум»",
+      "page": 139,
+      "bodyCharacters": 573,
+      "figures": 3,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2ed76a8aae49",
+      "title": "БПАК «Страж-птица» — Watchbird",
+      "page": 140,
+      "bodyCharacters": 581,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-7da7f5a6277e",
+      "title": "Ударный БПЛА RZ-500",
+      "page": 142,
+      "bodyCharacters": 570,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d306a0d2034b",
+      "title": "БПАК «F-2M»",
+      "page": 145,
+      "bodyCharacters": 562,
+      "figures": 3,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3a1d74923290",
+      "title": "БПЛА «Рама» командно-штабной машины БТР-3КШ",
+      "page": 146,
+      "bodyCharacters": 594,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-59f2009ed9c3",
+      "title": "БПЛА «Стрепет-С»",
+      "page": 149,
+      "bodyCharacters": 567,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ee2b5b1b200d",
+      "title": "БПЛА Patriot RV 010",
+      "page": 150,
+      "bodyCharacters": 570,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c0da28751d76",
+      "title": "БПЛА «SKIF»",
+      "page": 151,
+      "bodyCharacters": 562,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-cc93378060c5",
+      "title": "БПАК Observer-S (Спектрум)",
+      "page": 154,
+      "bodyCharacters": 577,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-95623cdd75d8",
+      "title": "БПЛА Observer SM1",
+      "page": 155,
+      "bodyCharacters": 568,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d495113bbd9a",
+      "title": "БПЛА Supervisor SM 2B",
+      "page": 157,
+      "bodyCharacters": 572,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-bc527ccbf03b",
+      "title": "БПЛА Viper SM 3",
+      "page": 158,
+      "bodyCharacters": 566,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c2fb076dca9d",
+      "title": "БПЛА Microvisor SM 7",
+      "page": 159,
+      "bodyCharacters": 571,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-34e1b54563d6",
+      "title": "БПАК ASU-1 «Валькирия»",
+      "page": 160,
+      "bodyCharacters": 573,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-eed42826b7da",
+      "title": "БПЛА «Галка» (Galka)",
+      "page": 162,
+      "bodyCharacters": 571,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-702ef1c7ec25",
+      "title": "БПАК UA-БЕТА",
+      "page": 164,
+      "bodyCharacters": 563,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d25d017759e7",
+      "title": "БПАК «Хоук» («Hawk»)",
+      "page": 165,
+      "bodyCharacters": 571,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a801d0f669ff",
+      "title": "БПЛА М-6-3 «Жайвир», М-6-3 «Жаворонок»",
+      "page": 165,
+      "bodyCharacters": 589,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a42b847700bb",
+      "title": "БПЛА М-7В5 «Небесный патруль»",
+      "page": 167,
+      "bodyCharacters": 580,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-940f17d9f287",
+      "title": "БПЛА М-7Д «Небесный патруль»",
+      "page": 169,
+      "bodyCharacters": 579,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a38e067ebb76",
+      "title": "БПАК М-56 «Модуль»",
+      "page": 172,
+      "bodyCharacters": 569,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-83f7f9e0ec2d",
+      "title": "БПАК М-10-2 «Око»",
+      "page": 173,
+      "bodyCharacters": 568,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-1debba58fded",
+      "title": "БПЛА коптер НАУ ПК-08",
+      "page": 175,
+      "bodyCharacters": 572,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6facd3d6a355",
+      "title": "БПЛА коптер НАУ ПК-11",
+      "page": 176,
+      "bodyCharacters": 572,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2f56786b4a85",
+      "title": "БПЛА «Гайдамака» М-49",
+      "page": 177,
+      "bodyCharacters": 572,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-fa8d1cfda88f",
+      "title": "БПАК М-106 «Овод»",
+      "page": 178,
+      "bodyCharacters": 568,
+      "figures": 0,
+      "bullets": 1,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-6c9944279c9e",
+      "title": "БПЛА «Мара-2м»",
+      "page": 181,
+      "bodyCharacters": 565,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4c717fc7f322",
+      "title": "БПЛА «Morana»",
+      "page": 182,
+      "bodyCharacters": 564,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-b236aff3e607",
+      "title": "БПЛА «Феникс-2»",
+      "page": 185,
+      "bodyCharacters": 566,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7d0e754554c7",
+      "title": "БПЛА «Кажан-1»",
+      "page": 186,
+      "bodyCharacters": 565,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-789cfe252c65",
+      "title": "БПЛА R-100",
+      "page": 187,
+      "bodyCharacters": 561,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-10b7cfbbc294",
+      "title": "БПЛА-камикадзе RAM UAV",
+      "page": 188,
+      "bodyCharacters": 573,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ef2bfc3ecbb7",
+      "title": "БПЛА Poseidon H10 MkIII",
+      "page": 189,
+      "bodyCharacters": 574,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-572443c488aa",
+      "title": "Ударный БПЛА Punisher",
+      "page": 193,
+      "bodyCharacters": 572,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-953fe4df4de0",
+      "title": "БПЛА MiniShark (разведчик)",
+      "page": 195,
+      "bodyCharacters": 577,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5fe0dbc9603f",
+      "title": "БПАК «OBRIY» (Обрiй, Горизонт) (мишень, камикадзе)",
+      "page": 196,
+      "bodyCharacters": 601,
+      "figures": 11,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-30c8a3808146",
+      "title": "БПЛА-камикадзе «Кобра» (COBRA)",
+      "page": 197,
+      "bodyCharacters": 581,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c99c96ea5f8a",
+      "title": "БПЛА «Киевская Русь» (Kievskaya Rus)",
+      "page": 198,
+      "bodyCharacters": 587,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b56a8a69a9ad",
+      "title": "БПЛА-бомбер «Jupiter Hunter-1» (Jupiter H1)",
+      "page": 198,
+      "bodyCharacters": 594,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5181b182a243",
+      "title": "БПЛА «Jupiter Hunter-2» (Юпитер)",
+      "page": 199,
+      "bodyCharacters": 583,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7bf849794b98",
+      "title": "Ударно-разведывательный БПЛА «Jupiter Hunter-3»",
+      "page": 201,
+      "bodyCharacters": 598,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-20df3a91d069",
+      "title": "Ударно-разведывательный БПЛА «Jupiter Hunter-4»",
+      "page": 202,
+      "bodyCharacters": 598,
+      "figures": 15,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ce08e60d047f",
+      "title": "БПЛА «D80-Discovery» (миноискатель)",
+      "page": 202,
+      "bodyCharacters": 586,
+      "figures": 15,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e0cee8804537",
+      "title": "БПЛА «E-300 Enterprise» (Дрон-камикадзе/транспортный)",
+      "page": 204,
+      "bodyCharacters": 604,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f27931239ed7",
+      "title": "БПАК «SAKER SCOUT» (разведывательно-ударный)",
+      "page": 205,
+      "bodyCharacters": 595,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-075c05d46118",
+      "title": "Ударный БПЛА коптер «Валькирия»",
+      "page": 206,
+      "bodyCharacters": 582,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-cfc10e44e9c9",
+      "title": "Ударный БПЛА «LuckyStrike» (Лаки Страйк)",
+      "page": 207,
+      "bodyCharacters": 591,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1a12e6b77905",
+      "title": "FPV-дрон-камикадзе «TORO»",
+      "page": 208,
+      "bodyCharacters": 576,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-43bf6d7e4e97",
+      "title": "Fpv-дрон-камикадзе «Phoenix 03 Heavy UCAV» (Феникс)",
+      "page": 210,
+      "bodyCharacters": 602,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-91c8df31a7b1",
+      "title": "БПЛА коптер «SkyKnight 2»",
+      "page": 211,
+      "bodyCharacters": 576,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a1176640dedb",
+      "title": "FPV-дрон-камикадзе «eBosh»",
+      "page": 212,
+      "bodyCharacters": 577,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9c34d0303d28",
+      "title": "FPV-дрон-камикадзе «Пегас»",
+      "bodyCharacters": 577,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-8eb9743fe7eb",
+      "title": "FPV-дрон-камикадзе «Колибри»",
+      "bodyCharacters": 579,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-d21943acadde",
+      "title": "FPV-дрон-камикадзе «AQV-150 Scalpel Heavy»",
+      "page": 214,
+      "bodyCharacters": 593,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-74b355e691f5",
+      "title": "FPV-дрон-камикадзе «AQV 100 SCALPEL»",
+      "page": 215,
+      "bodyCharacters": 587,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-67f7673b4864",
+      "title": "FPV-дрон-камикадзе «ВЕРБА»",
+      "page": 215,
+      "bodyCharacters": 577,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a6db9ab3c571",
+      "title": "FPV-дрон-камикадзе «Falcon Avenger»",
+      "page": 216,
+      "bodyCharacters": 586,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-493f1f218898",
+      "title": "FPV-дрон-камикадзе «Оса»",
+      "page": 216,
+      "bodyCharacters": 575,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-dc14d9aca820",
+      "title": "FPV-дрон-камикадзе «Гром», «Грiм»",
+      "page": 217,
+      "bodyCharacters": 584,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6a267799e8ea",
+      "title": "FPV-дрон-камикадзе «KH-S7»",
+      "page": 217,
+      "bodyCharacters": 577,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4800e768bec4",
+      "title": "FPV-дрон «ОСА ТХ10» (камикадзе, сброс, OnLine разведка)",
+      "page": 218,
+      "bodyCharacters": 606,
+      "figures": 3,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5e8ae6db3abf",
+      "title": "Дрон-камикадзе «Бандерик-К»",
+      "page": 219,
+      "bodyCharacters": 578,
+      "figures": 20,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b4a085b85b97",
+      "title": "БПЛА-бомбардировщик «Бандерик-С»",
+      "page": 220,
+      "bodyCharacters": 583,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-769edcf2d0e3",
+      "title": "БПЛА «Бандерик» (разведка)",
+      "page": 221,
+      "bodyCharacters": 577,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-411ea6fdddbc",
+      "title": "БПЛА «Берегиня» (разведка)",
+      "page": 222,
+      "bodyCharacters": 577,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ccb372f0a4cc",
+      "title": "FPV-дрон «ОСА ТХ8» (камикадзе, бомбер)",
+      "page": 224,
+      "bodyCharacters": 589,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-af77900a8316",
+      "title": "БПЛА-камикадзе «PEREMOHA»",
+      "page": 224,
+      "bodyCharacters": 576,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-66bedcdc7d14",
+      "title": "FPV-дрон-камикадзе «Spider-1»",
+      "page": 225,
+      "bodyCharacters": 580,
+      "figures": 3,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-edfd48602913",
+      "title": "FPV-дрон-камикадзе «Spider-2»",
+      "page": 226,
+      "bodyCharacters": 580,
+      "figures": 25,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b494bf03671b",
+      "title": "FPV-дрон-бомбардировщик «ТРИ_ВОГА»",
+      "page": 227,
+      "bodyCharacters": 585,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-52e5d9fafde8",
+      "title": "FPV-дроны от компании «Черкасидронбуд»",
+      "page": 227,
+      "bodyCharacters": 584,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e5fc60318832",
+      "title": "FPV-дрон-камикадзе «Валчер-2»",
+      "page": 228,
+      "bodyCharacters": 580,
+      "figures": 1,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ad9957235a80",
+      "title": "FPV-дрон-камикадзе «Валчер-2 LR»",
+      "page": 229,
+      "bodyCharacters": 583,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-40582512d42d",
+      "title": "FPV-дрон-камикадзе «Валчер-2 H»",
+      "page": 230,
+      "bodyCharacters": 582,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-39bf6a480fe3",
+      "title": "FPV-дрон-камикадзе «Натаха»",
+      "page": 231,
+      "bodyCharacters": 578,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e93bcbd6b707",
+      "title": "FPV-дрон-камикадзе «Дикие шершни» (Wild Hornets)",
+      "page": 232,
+      "bodyCharacters": 599,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-b0bc8a720e54",
+      "title": "FPV-дрон-камикадзе «Мамонт»",
+      "page": 232,
+      "bodyCharacters": 578,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-14ea5f0fee01",
+      "title": "FPV-дрон-камикадзе «Чёрная вдова»",
+      "page": 233,
+      "bodyCharacters": 584,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-66903e2254a9",
+      "title": "Ударный БПЛА «Инквизитор» («Інквізитор»)",
+      "page": 234,
+      "bodyCharacters": 591,
+      "figures": 3,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b0cbda0bcf53",
+      "title": "Ударный БПЛА «Вампир» (Vampire)",
+      "page": 235,
+      "bodyCharacters": 582,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-df2c505993b5",
+      "title": "Ударный БПЛА «Nemesis BMH»",
+      "page": 236,
+      "bodyCharacters": 577,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c6585b9c9ab8",
+      "title": "Ударный БПЛА «Кажан Е620»",
+      "page": 238,
+      "bodyCharacters": 576,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-da661f380400",
+      "title": "Ударный БПЛА R18",
+      "page": 239,
+      "bodyCharacters": 567,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6f1a3766c03d",
+      "title": "Ударный БПЛА R34",
+      "page": 240,
+      "bodyCharacters": 567,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8e90c12ca302",
+      "title": "Ударный БПЛА «Ловец Шахедов»",
+      "page": 241,
+      "bodyCharacters": 574,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-93c5e5030867",
+      "title": "Ударный БПЛА «Малыш»",
+      "page": 241,
+      "bodyCharacters": 571,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7fe3673d22fa",
+      "title": "Ударный БПЛА «STEN-2»",
+      "page": 243,
+      "bodyCharacters": 572,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4a0a84bca600",
+      "title": "Ударный БПЛА «Гекса»",
+      "page": 243,
+      "bodyCharacters": 571,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-cb0ae5a8972a",
+      "title": "Ударный БПЛА «Лазарь»",
+      "page": 244,
+      "bodyCharacters": 572,
+      "figures": 3,
+      "bullets": 5,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7d35caf5f964",
+      "title": "Ударный БПЛА «Surpriser»",
+      "page": 244,
+      "bodyCharacters": 575,
+      "figures": 3,
+      "bullets": 5,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c09b15f40ea9",
+      "title": "Ударный БПЛА «Гетьман Сірко»",
+      "page": 245,
+      "bodyCharacters": 579,
+      "figures": 6,
+      "bullets": 2,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-25d8819d6cc6",
+      "title": "Ударный БПЛА «DORA»",
+      "page": 246,
+      "bodyCharacters": 570,
+      "figures": 2,
+      "bullets": 4,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-608de34ac1cf",
+      "title": "Ударный БПЛА «Перун»",
+      "page": 246,
+      "bodyCharacters": 571,
+      "figures": 2,
+      "bullets": 4,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4839bbf3dca2",
+      "title": "Ударный БПЛА «Ласточка»",
+      "page": 247,
+      "bodyCharacters": 569,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-69417991a0eb",
+      "title": "Ударный БПЛА «Большой Бандерик»",
+      "page": 247,
+      "bodyCharacters": 582,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0df0c9ba70f6",
+      "title": "Ударный БПЛА «Shoolika mk6» (Шулика)",
+      "page": 248,
+      "bodyCharacters": 587,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7a80c20537ff",
+      "title": "Ударный БПЛА «X8-Lite»",
+      "page": 249,
+      "bodyCharacters": 573,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-205753134047",
+      "title": "Ударный БПЛА «HARD-8 MF»",
+      "page": 250,
+      "bodyCharacters": 575,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-cddadb9778bb",
+      "title": "Ударный БПЛА «CARGO – MC 30»",
+      "page": 250,
+      "bodyCharacters": 579,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2cfa3351d02b",
+      "title": "Ударный БПЛА «CARGO – MC 15»",
+      "page": 251,
+      "bodyCharacters": 579,
+      "figures": 18,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3d349afb688a",
+      "title": "Ударные БПЛА «Heavy Shot»",
+      "page": 252,
+      "bodyCharacters": 576,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1b9aa798c7a6",
+      "title": "Ударный БПЛА Pegasus Arms 25",
+      "page": 253,
+      "bodyCharacters": 579,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9a4c96f91364",
+      "title": "БПЛА «Шмавик»",
+      "page": 254,
+      "bodyCharacters": 564,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-1f783f95b8c5",
+      "title": "БПЛА WarDog",
+      "page": 256,
+      "bodyCharacters": 562,
+      "figures": 0,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e82b6a5bc9f4",
+      "title": "БПЛА Leleka LR (Long Range)",
+      "page": 257,
+      "bodyCharacters": 578,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e0035f5421f7",
+      "title": "Ударный БПЛА «Булава» (Mace)",
+      "page": 258,
+      "bodyCharacters": 579,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-081f2426a6d3",
+      "title": "FPV-дрон-камикадзе «Shrike»",
+      "page": 261,
+      "bodyCharacters": 578,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-087b5c56b32a",
+      "title": "FPV-дрон-камикадзе «Spider-3»",
+      "page": 263,
+      "bodyCharacters": 580,
+      "figures": 19,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-003ff2e63df5",
+      "title": "Дроны-камикадзе Grey Widow 1",
+      "page": 263,
+      "bodyCharacters": 579,
+      "figures": 19,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b706dbd2dd5c",
+      "title": "Украинский реактивный БПЛА Interceptor 2.0",
+      "page": 265,
+      "bodyCharacters": 593,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-bbbe911a97eb",
+      "title": "Дрон-ракета/drone missile дальнего действия «Паляниця»",
+      "page": 268,
+      "bodyCharacters": 600,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-4ed68a2bcf8f",
+      "title": "Дрон-ракета «Пекло»",
+      "page": 269,
+      "bodyCharacters": 570,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f8edefc04414",
+      "title": "Реактивный БПЛА украинского производства типа «летающее крыло»",
+      "page": 272,
+      "bodyCharacters": 613,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-0ae066846aec",
+      "title": "Беспилотный авиационный комплекс «Чекач»",
+      "bodyCharacters": 591,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-53a0b2c2de88",
+      "title": "Тактический многоцелевой дрон Jupiter-H1",
+      "page": 276,
+      "bodyCharacters": 591,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-262c38857f8b",
+      "title": "FPV-дрон-перехватчик «Sting»",
+      "page": 277,
+      "bodyCharacters": 579,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-aae925336ceb",
+      "title": "Авианесущий беспилотный авиационный комплекс «BRAVERY-M»",
+      "page": 279,
+      "bodyCharacters": 607,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-cfd6258b1772",
+      "title": "Беспилотный авиационный комплекс «BRAVERY-R»",
+      "page": 283,
+      "bodyCharacters": 595,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5924b0e47575",
+      "title": "Беспилотник-перехватчик Destinus Hornet («Шершень»)",
+      "page": 285,
+      "bodyCharacters": 602,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-77c70744c025",
+      "title": "Ударный дрон-камикадзе Anubis, «Анубис»",
+      "page": 287,
+      "bodyCharacters": 590,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-62d43e9ea4e2",
+      "title": "Тактический ударный дрон малого радиуса Seth-X",
+      "page": 289,
+      "bodyCharacters": 597,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-07d210e670d7",
+      "title": "Ударный беспилотник-камикадзе UAS SETH",
+      "page": 291,
+      "bodyCharacters": 589,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-c65ea80defa5",
+      "title": "БПЛА-имитатор цели «Distractor»",
+      "page": 292,
+      "bodyCharacters": 582,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-d886a0be1ec0",
+      "title": "БПАК «КСЕНІЯ» компании «Вiтруган» (WeTrueGun)",
+      "page": 295,
+      "bodyCharacters": 596,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-3d8e8f944c48",
+      "title": "БПЛА «Гупало»",
+      "page": 297,
+      "bodyCharacters": 564,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6308c9c6cadc",
+      "title": "БПЛА-ракета «Трембита»",
+      "page": 298,
+      "bodyCharacters": 573,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-4eb4a83321d3",
+      "title": "Барражирующий боеприпас самолётного типа «Darts» (Дартс)",
+      "page": 301,
+      "bodyCharacters": 607,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-6657be9cb531",
+      "title": "Барражирующий боеприпас Stick M12 (Стик М12)",
+      "page": 303,
+      "bodyCharacters": 595,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8c56cb8897a2",
+      "title": "FPV-дрон на оптоволокне «Громило-10»",
+      "page": 306,
+      "bodyCharacters": 587,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4f7bc16b9e0d",
+      "title": "Ударный БПЛА-камикадзе «Оса»",
+      "page": 307,
+      "bodyCharacters": 579,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-351538665e69",
+      "title": "Реактивный ударный БПЛА-камикадзе украинского",
+      "page": 308,
+      "bodyCharacters": 596,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-ae90fca11638",
+      "title": "Ударный FPV-дрон «Fuerte»",
+      "page": 309,
+      "bodyCharacters": 576,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-51653f7a82e5",
+      "title": "БПЛА-камикадзе «Мрия 4.5.0»",
+      "page": 310,
+      "bodyCharacters": 578,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-a43560badd79",
+      "title": "Барражирующий боеприпас самолётного типа «Desert Dart»",
+      "page": 312,
+      "bodyCharacters": 605,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-692bf658ba66",
+      "title": "Ударный БПЛА «Гадюка»",
+      "page": 313,
+      "bodyCharacters": 572,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-a28d9231a95f",
+      "title": "FPV-дроны U13 и U15",
+      "page": 314,
+      "bodyCharacters": 570,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-84c4a241e29b",
+      "title": "БПЛА «БПЛА-Н» (Hero)",
+      "page": 315,
+      "bodyCharacters": 571,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8983b87e3d49",
+      "title": "Дрон-перехватчик «Besomar 3310» «Besomar 3210»",
+      "page": 318,
+      "bodyCharacters": 597,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5964032b9ab4",
+      "title": "Дрон-перехватчик «Зигзаг» (Zigzag) от Sky Defenders",
+      "page": 319,
+      "bodyCharacters": 602,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-eb9e0b8c737e",
+      "title": "БПЛА-перехватчик «Ватра»",
+      "page": 321,
+      "bodyCharacters": 575,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-baeb82b786c2",
+      "title": "FPV-дрон-перехватчик «Перевертень»",
+      "page": 321,
+      "bodyCharacters": 585,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-042dd9a3e358",
+      "title": "БПЛА X (перехватчик, ударный)",
+      "page": 322,
+      "bodyCharacters": 580,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f1fccd17bbac",
+      "title": "Дрон-перехватчик БПЛА BLADE",
+      "page": 323,
+      "bodyCharacters": 578,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-7a0e639d7ed3",
+      "title": "БПЛА-перехватчик «SHULIKA KUPOL MOD 2» (Шулiка купол мод",
+      "page": 324,
+      "bodyCharacters": 607,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-df1db5059080",
+      "title": "БПЛА «Перехватчик» (Interceptor)",
+      "page": 324,
+      "bodyCharacters": 583,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-75af79ed6007",
+      "title": "Дрон-перехватчик «Техно Тарас» (Тарас-П)",
+      "page": 326,
+      "bodyCharacters": 591,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4d33bd7a9c1e",
+      "title": "БПЛА-перехватчик «Chief-1»",
+      "page": 327,
+      "bodyCharacters": 577,
+      "figures": 2,
+      "bullets": 0,
+      "status": "thin"
+    },
+    {
+      "cardId": "pdf198-8-52fc650dbe0d",
+      "title": "Комплект перехвата дронов VARTA DroneHunter",
+      "page": 328,
+      "bodyCharacters": 594,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b7129e0c7dd4",
+      "title": "Дрон-носитель и два FPV-перехватчика от компании Justifier",
+      "bodyCharacters": 609,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-31e227e87cf5",
+      "title": "Дрон-перехватчик STRILA",
+      "page": 331,
+      "bodyCharacters": 574,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-9ce5e2811db5",
+      "title": "Дрон-перехватчик BUREWIY",
+      "page": 333,
+      "bodyCharacters": 575,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-407bdf81695d",
+      "title": "Дрон-перехватчик ODIN Win Hit",
+      "page": 335,
+      "bodyCharacters": 580,
+      "figures": 6,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-da2f6ec37d05",
+      "title": "БПЛА-перехватчик AngryCat",
+      "page": 338,
+      "bodyCharacters": 576,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-71ae64265b67",
+      "title": "Дрон-перехватчик Хижак Shooter (Khyzhak Shooter)",
+      "page": 339,
+      "bodyCharacters": 599,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-764d417d2da5",
+      "title": "FPV-дроны Хижак REBOFF",
+      "page": 340,
+      "bodyCharacters": 573,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-23bc848d0d62",
+      "title": "Реактивный БПЛА-перехватчик Mongoose",
+      "page": 341,
+      "bodyCharacters": 587,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-841587de34d8",
+      "title": "БПЛА-перехватчик «Багнет» (Bagnet, Штык)",
+      "page": 343,
+      "bodyCharacters": 591,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-cefe3011794a",
+      "title": "FPV-дроны перехватчики «Фотон»",
+      "bodyCharacters": 581,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-03aa2a640eef",
+      "title": "БПЛА-перехватчик «Вихор» (Vyhor, Вихрь)",
+      "page": 346,
+      "bodyCharacters": 590,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-73b1d17c33b6",
+      "title": "БПЛА-перехватчик OCTOPUS (Октопус, Осьминог)",
+      "page": 347,
+      "bodyCharacters": 595,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c208ec8404a5",
+      "title": "Дрон-перехватчик Hunter",
+      "page": 350,
+      "bodyCharacters": 574,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d305c1330dbf",
+      "title": "Дрон-перехватчик РIКI (Riki, Рики)",
+      "page": 351,
+      "bodyCharacters": 585,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-a092da23bb8e",
+      "title": "БПЛА-истребитель FA v1",
+      "page": 352,
+      "bodyCharacters": 573,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b40446e3a017",
+      "title": "Реактивный БПЛА EVEREST (перехватчик, камикадзе)",
+      "page": 353,
+      "bodyCharacters": 599,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7f917e459f95",
+      "title": "FPV-дрон-перехватчик P1-Sun",
+      "page": 353,
+      "bodyCharacters": 578,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-34bef30cac76",
+      "title": "Дрон-перехватчик «Генерал Черешня Bullet»",
+      "bodyCharacters": 592,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-f2b175a6691e",
+      "title": "FPV-дрон-перехватчик «Генерал Черешня AIR PRO»",
+      "page": 356,
+      "bodyCharacters": 597,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-39061147b3e7",
+      "title": "Дрон-перехватчик «Салют»",
+      "page": 358,
+      "bodyCharacters": 575,
+      "figures": 3,
+      "bullets": 0,
+      "status": "thin"
+    },
+    {
+      "cardId": "pdf198-8-4d34050c6bbe",
+      "title": "Дрон-перехватчик F7 LITAVR",
+      "page": 360,
+      "bodyCharacters": 577,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1dd9e98df40c",
+      "title": "БПЛА-перехватчик «Ярий М1»",
+      "page": 361,
+      "bodyCharacters": 577,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-00b3f9c59806",
+      "title": "Дрон-перехватчик SEEDIS",
+      "page": 362,
+      "bodyCharacters": 574,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9474b4c3722c",
+      "title": "Дрон-перехватчик «Шторм»",
+      "page": 364,
+      "bodyCharacters": 575,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e3a548edf202",
+      "title": "БПЛА-перехватчик SOKYRA",
+      "page": 366,
+      "bodyCharacters": 574,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ea8b95ef3615",
+      "title": "Дрон-перехватчик «Зеров-8» (Zerov-8)",
+      "page": 367,
+      "bodyCharacters": 587,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-98ce04e25b5f",
+      "title": "БПЛА-перехватчик DELETEr (Делітер)",
+      "page": 369,
+      "bodyCharacters": 585,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c1ac1875dae3",
+      "title": "Дрон-перехватчик Air Baby",
+      "page": 370,
+      "bodyCharacters": 576,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-020adb0456bf",
+      "title": "Дрон-перехватчик JEDI Shahed Hunter",
+      "page": 371,
+      "bodyCharacters": 586,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-6e5e09bd5066",
+      "title": "Дрон-перехватчик OSIRIS UEB-1",
+      "page": 372,
+      "bodyCharacters": 580,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8f89693c8330",
+      "title": "Дрон-перехватчик D1L-Duck",
+      "page": 374,
+      "bodyCharacters": 576,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-c2478f72a4dc",
+      "title": "FPV-дрон «Гицель»",
+      "page": 375,
+      "bodyCharacters": 568,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-29d22ed95e6e",
+      "title": "Дрон-камикадзе «Локи» (LOKI)",
+      "page": 376,
+      "bodyCharacters": 579,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-a9d772f46b46",
+      "title": "Ударный БПЛА REX",
+      "page": 377,
+      "bodyCharacters": 567,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d6d216889fc8",
+      "title": "Малогабаритный разведывательный БПЛА «Пацюк» («Крыса»)",
+      "page": 379,
+      "bodyCharacters": 605,
+      "figures": 1,
+      "bullets": 0,
+      "status": "thin"
+    },
+    {
+      "cardId": "pdf198-8-4979e3656a2a",
+      "title": "FPV-камикадзе на оптоволокне «Громило Оптик»",
+      "page": 380,
+      "bodyCharacters": 595,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-40662d7261c2",
+      "title": "Тактический дрон Linza 3.0",
+      "page": 381,
+      "bodyCharacters": 577,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-92fd904d563c",
+      "title": "FPV-дрон «Кошмарик»",
+      "page": 383,
+      "bodyCharacters": 570,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-f2a9938dd672",
+      "title": "БПЛА «Аргус» типа VTOL",
+      "page": 384,
+      "bodyCharacters": 573,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-c74c0b9eea5f",
+      "title": "Ударный беспилотник-камикадзе «Batyar S»",
+      "page": 385,
+      "bodyCharacters": 591,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-5e5fae582f2c",
+      "title": "БПЛА-бомбардировщик «Pugach» (Пугач)",
+      "page": 386,
+      "bodyCharacters": 587,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-75c786620458",
+      "title": "Дрон-камикадзе «Вий»",
+      "page": 387,
+      "bodyCharacters": 571,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-d35e394763a2",
+      "title": "БПЛА «Шкіпер» (Шкипер, Skipper)",
+      "page": 388,
+      "bodyCharacters": 582,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8c2e896c06f4",
+      "title": "БПЛА «Файтер»",
+      "page": 391,
+      "bodyCharacters": 564,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2fe0bca197a3",
+      "title": "Дрон-камикадзе «Бабай»",
+      "page": 392,
+      "bodyCharacters": 573,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e0376f193101",
+      "title": "Разведывательный беспилотник «Raider-1»",
+      "page": 393,
+      "bodyCharacters": 590,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-ad0acef5341a",
+      "title": "БПЛА-разведчик «Бабка»",
+      "page": 395,
+      "bodyCharacters": 573,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b515f03ddbd3",
+      "title": "БПЛА-камикадзе Stick M12",
+      "page": 397,
+      "bodyCharacters": 575,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b473cbf9d26a",
+      "title": "БПЛА-разведчик ZANZARA",
+      "page": 397,
+      "bodyCharacters": 573,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-142b26d63692",
+      "title": "БПЛА-камикадзе «Блискавка»",
+      "page": 398,
+      "bodyCharacters": 577,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-8ac9dbbd6e58",
+      "title": "Дрон-камикадзе VB140 Flamingo",
+      "page": 399,
+      "bodyCharacters": 580,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1c934a2159d9",
+      "title": "Дрон-бомбардировщик В-1",
+      "page": 401,
+      "bodyCharacters": 574,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-0ece08fe0034",
+      "title": "Дрон-камикадзе «Вирiй М7»",
+      "page": 401,
+      "bodyCharacters": 571,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-7a8362b7a91b",
+      "title": "БПЛА «POP Fly» (камикадзе, разведчик)",
+      "page": 403,
+      "bodyCharacters": 588,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-3fe5b1e36754",
+      "title": "Разведывательный БПЛА «Сокiл» (Сокол, SOKIL)",
+      "page": 404,
+      "bodyCharacters": 595,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-00212abd0e83",
+      "title": "БПЛА «Блiц» (Blitz, Блиц, перехватчик, ударный, разведчик)",
+      "page": 405,
+      "bodyCharacters": 609,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0a2391b43ee9",
+      "title": "Двухфюзеляжный БПЛА BLITZ-2 (Блiц, Блиц)",
+      "page": 406,
+      "bodyCharacters": 591,
+      "figures": 7,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9ea6623003d0",
+      "title": "Дрон-камикадзе «Жук»",
+      "page": 407,
+      "bodyCharacters": 571,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b0dd27d25200",
+      "title": "Ударный БПЛА «Шугай» (Shugai)",
+      "page": 408,
+      "bodyCharacters": 580,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-fd789476af67",
+      "title": "Дрон-камикадзе «Hunter Killer 3»",
+      "page": 409,
+      "bodyCharacters": 583,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d92485694c60",
+      "title": "Разведывательный дрон MERCURY",
+      "page": 410,
+      "bodyCharacters": 580,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-9ec652d59919",
+      "title": "FPV-дрон UB60D",
+      "page": 411,
+      "bodyCharacters": 565,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c619f9addb72",
+      "title": "Дрон лазерного целеуказания R-34-T",
+      "page": 413,
+      "bodyCharacters": 585,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-58945cf3eede",
+      "title": "FPV-дрон MAX 15",
+      "page": 413,
+      "bodyCharacters": 566,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-260e9e4f3015",
+      "title": "FPV-дрон-камикадзе «УД-10»",
+      "page": 414,
+      "bodyCharacters": 577,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e00f2d305ca3",
+      "title": "БПЛА Cetus-X",
+      "page": 417,
+      "bodyCharacters": 563,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f6d6407db9ce",
+      "title": "Дрон-платформа ВМ-24",
+      "page": 418,
+      "bodyCharacters": 571,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c98a50eb346d",
+      "title": "БПЛА «Павук Допхіна»",
+      "page": 419,
+      "bodyCharacters": 566,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3b8b8345e52b",
+      "title": "Ударный дрон-камикадзе D-4 «Батон» (Baton)",
+      "bodyCharacters": 593,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-db06d07e8ac9",
+      "title": "Разведывательный БПЛА SKYSCOUT",
+      "page": 421,
+      "bodyCharacters": 581,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5cdd8e5efca7",
+      "title": "БПЛА-перехватчик «GAARPIA» (Гарпiя 1.5)",
+      "page": 422,
+      "bodyCharacters": 590,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c0eb15175fd0",
+      "title": "БПЛА-камикадзе Rakatan",
+      "page": 423,
+      "bodyCharacters": 573,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-71a08fdc0318",
+      "title": "FPV-камикадзе SEEMKA FPV",
+      "page": 423,
+      "bodyCharacters": 575,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-6630f5034c01",
+      "title": "Ударный БПЛА ARES P800",
+      "page": 425,
+      "bodyCharacters": 573,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d39fbf35bade",
+      "title": "Многофункциональный БПЛА «ТОР ДВС»",
+      "page": 426,
+      "bodyCharacters": 585,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c727d2607a52",
+      "title": "Дрон-матка Thor Operator («ТОР Оператор»)",
+      "page": 427,
+      "bodyCharacters": 592,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-de6845038879",
+      "title": "Разведывательно-ударный БПЛА «Надiя» (Надежда)",
+      "page": 428,
+      "bodyCharacters": 597,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-04f4dd601681",
+      "title": "Дрон-камикадзе KROOK 1",
+      "page": 429,
+      "bodyCharacters": 573,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-f7ff7311eb9f",
+      "title": "Беспилотник-камикадзе UB120W",
+      "page": 430,
+      "bodyCharacters": 579,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3def5a3a6b73",
+      "title": "БПЛА ARES P1000 (камикадзе, разведчик, транспортный)",
+      "page": 431,
+      "bodyCharacters": 603,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-94820eaa3d5c",
+      "title": "БПЛА-бомбардировщик ARES A1",
+      "page": 432,
+      "bodyCharacters": 578,
+      "figures": 18,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9a54ce2a4e9f",
+      "title": "БПЛА-бомбардировщик MAGURA UA",
+      "page": 433,
+      "bodyCharacters": 580,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-355f54bd0a33",
+      "title": "БПЛА-камикадзе «Бебрадрон»",
+      "page": 435,
+      "bodyCharacters": 577,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b8753ede05d2",
+      "title": "Дрон-камикадзе «Hunter Killer 10»",
+      "page": 437,
+      "bodyCharacters": 584,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-9032e890ae09",
+      "title": "БПЛА «Сіромаха» (Сиромаха)",
+      "page": 438,
+      "bodyCharacters": 577,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f3c0458abd60",
+      "title": "Оптоволоконный дрон-камикадзе BABABOOM-15 OPTIC",
+      "page": 438,
+      "bodyCharacters": 598,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-177ebadd90e3",
+      "title": "Оптоволоконные дроны-камикадзе «Верба» (Verba)",
+      "page": 439,
+      "bodyCharacters": 597,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b7f629cf9974",
+      "title": "FPV-дрон-камикадзе Vector 13",
+      "page": 440,
+      "bodyCharacters": 579,
+      "figures": 15,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4a466867f7b6",
+      "title": "Оптоволоконный FPV-дрон-камикадзе STRUM 10-400.N",
+      "page": 441,
+      "bodyCharacters": 599,
+      "figures": 15,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-750540818141",
+      "title": "Оптоволоконные дроны-камикадзе ODIN",
+      "page": 442,
+      "bodyCharacters": 586,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ffb5bee08a08",
+      "title": "Оптоволоконные дроны-камикадзе «Бешкет»",
+      "page": 443,
+      "bodyCharacters": 590,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-57c7a6bad682",
+      "title": "Оптоволоконные FPV-дроны-камикадзе ENTERPRISE",
+      "page": 443,
+      "bodyCharacters": 596,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e7b3829ea561",
+      "title": "Дрон-камикадзе «Степовий вітер» (Stepovyi Viter, степной ветер)",
+      "page": 444,
+      "bodyCharacters": 614,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-409abbefe7c9",
+      "title": "FPV-дрон Лупиніс-10 (Lupynis-10)",
+      "page": 446,
+      "bodyCharacters": 583,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b01ef71f829b",
+      "title": "Многофункциональный БПЛА Baton «DRAKON»",
+      "page": 446,
+      "bodyCharacters": 590,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-37750272e470",
+      "title": "БПЛА-перехватчик Destinus Hornet Block2",
+      "page": 448,
+      "bodyCharacters": 590,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-f6d37cf68b2c",
+      "title": "17-дюймовый дрон-ретранслятор от TAF Industries",
+      "page": 449,
+      "bodyCharacters": 598,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d940225da7c8",
+      "title": "Оптоволоконные дроны-камикадзе Пташка",
+      "page": 450,
+      "bodyCharacters": 588,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c0e25ed6249f",
+      "title": "Барражирующий боеприпас SkyPatrol",
+      "page": 453,
+      "bodyCharacters": 579,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-16c1cf8b9451",
+      "title": "Ударный дрон AeroPhantom PD15",
+      "page": 454,
+      "bodyCharacters": 575,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-43c3ddedc56c",
+      "title": "FPV-дрон-камикадзе PD10KA",
+      "page": 454,
+      "bodyCharacters": 571,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9acc44c42c8d",
+      "title": "БПЛА-камикадзе «Буча»",
+      "page": 455,
+      "bodyCharacters": 572,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-5b0ce119cfd8",
+      "title": "Разведывательно-ударный дрон SHADOX",
+      "page": 456,
+      "bodyCharacters": 586,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-de6d06aa6882",
+      "title": "Дрон-ретранслятор «Рекрут»",
+      "page": 458,
+      "bodyCharacters": 577,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-335b891c3303",
+      "title": "БПЛА «Парадокс»",
+      "page": 459,
+      "bodyCharacters": 561,
+      "figures": 2,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-53929f3c11f2",
+      "title": "Ударный БПЛА «Гара»",
+      "page": 460,
+      "bodyCharacters": 570,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-87278cd53b56",
+      "title": "FPV-дрон «Королева шершней»",
+      "page": 461,
+      "bodyCharacters": 573,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-73f2ee14d28d",
+      "title": "18-дюймовый FPV-дрон от компании Ptashka Drones",
+      "page": 463,
+      "bodyCharacters": 598,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-60eb58d677e9",
+      "title": "FPV-дрон Лупиніс-10-ТФЛ-1 (Lupynis-10-TFL-1)",
+      "page": 464,
+      "bodyCharacters": 595,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-9aaa59d340b6",
+      "title": "БПЛА-миноискатель «Спинер» (ранее ST1)",
+      "page": 465,
+      "bodyCharacters": 589,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e00891ac9a49",
+      "title": "Бесшумный дрон «Hornet DE-2» («Марсианин-2»)",
+      "bodyCharacters": 595,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-cebea878531a",
+      "title": "Барражирующий боеприпас Flycat",
+      "page": 468,
+      "bodyCharacters": 581,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-fc99fceabfc5",
+      "title": "Ударный БПЛА DXLM («Костыль»)",
+      "page": 469,
+      "bodyCharacters": 580,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2df616362d8b",
+      "title": "Ударный БПЛА-камикадзе «Степной ветер»",
+      "page": 470,
+      "bodyCharacters": 589,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4b7745695684",
+      "title": "БПЛА «Хаба»",
+      "page": 471,
+      "bodyCharacters": 562,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e1761633b698",
+      "title": "Боевые дроны ВОРОН-10 и БОМБЕР-15",
+      "page": 472,
+      "bodyCharacters": 584,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-050a66221105",
+      "title": "Сверхтяжёлая платформа «Аюдаг-6»",
+      "bodyCharacters": 578,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-4417c7f8390c",
+      "title": "Многоцелевой БПЛА-носитель «Вересень»",
+      "page": 474,
+      "bodyCharacters": 588,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4319656f98a7",
+      "title": "Многоцелевой беспилотник Saker Hunter",
+      "page": 475,
+      "bodyCharacters": 588,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7919b838bbe0",
+      "title": "Зенитный БПЛА «Швідун»",
+      "page": 476,
+      "bodyCharacters": 568,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-916f973dc5b1",
+      "title": "Разведывательный БПЛА Sky Devil",
+      "page": 478,
+      "bodyCharacters": 582,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-8767e452efb5",
+      "title": "Дрон-перехватчик Terra A1",
+      "page": 478,
+      "bodyCharacters": 576,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-fd6e2b09bd66",
+      "title": "Дрон-перехватчик Terra A2",
+      "page": 480,
+      "bodyCharacters": 576,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-4c3b41ea4ab2",
+      "title": "Тяжелый ударный FPV-дрона MINOTAUR (Минотавр)",
+      "page": 480,
+      "bodyCharacters": 596,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-519ca64288ca",
+      "title": "Разведывательный БПЛА «Зум 3.0»",
+      "page": 481,
+      "bodyCharacters": 582,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ff1595cf595d",
+      "title": "Ударный беспилотник-камикадзе самолётного типа «Хмаринка»",
+      "page": 482,
+      "bodyCharacters": 608,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-b9461b837488",
+      "title": "Ударный БПЛА-бомбардировщик самолётного типа «ПТАХ»",
+      "page": 484,
+      "bodyCharacters": 602,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-905fdaf7d025",
+      "title": "FPV-дрон «Чупакабра 13» с ретранслятором",
+      "page": 485,
+      "bodyCharacters": 591,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-ac6ab2cd5e44",
+      "title": "Боевые БПЛА Feloni (Felon 1.0 и FelonX)",
+      "page": 486,
+      "bodyCharacters": 586,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-ec6ff764a974",
+      "title": "БпАК RQ-11B Raven",
+      "page": 488,
+      "bodyCharacters": 564,
+      "figures": 1,
+      "bullets": 1,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-8a6239cbf79a",
+      "title": "БПЛА RQ-20 Puma",
+      "page": 489,
+      "bodyCharacters": 562,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-2fca4ee39959",
+      "title": "Разведывательный БПЛА Quantix Recon",
+      "page": 492,
+      "bodyCharacters": 582,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-686e362b9fb6",
+      "title": "БПЛА ScanEagle",
+      "page": 493,
+      "bodyCharacters": 561,
+      "figures": 9,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-bf94f333aec1",
+      "title": "Барражирующие боеприпасы Switchblade 300 и 600",
+      "page": 493,
+      "bodyCharacters": 593,
+      "figures": 9,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c56657c47493",
+      "title": "БПЛА-камикадзе «Phoenix Ghost»",
+      "page": 496,
+      "bodyCharacters": 577,
+      "figures": 7,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4562f43d916b",
+      "title": "БПЛА «ALTIUS 600M» И «ALTIUS 700M»",
+      "page": 497,
+      "bodyCharacters": 581,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-3a5da3550d9b",
+      "title": "БПЛА «Jump-20 UAS»",
+      "page": 499,
+      "bodyCharacters": 565,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-745af366384b",
+      "title": "Октокоптер «CyberLux K8 UAS»",
+      "page": 502,
+      "bodyCharacters": 575,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b405724b5507",
+      "title": "Квадрокоптер «Golden Eagle» (США)",
+      "page": 502,
+      "bodyCharacters": 580,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b364a7ff8053",
+      "title": "Квадрокоптер «Teal 2» (США)",
+      "page": 504,
+      "bodyCharacters": 574,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-f565601daa9e",
+      "title": "Квадрокоптер «Skydio X2» (США)",
+      "page": 506,
+      "bodyCharacters": 577,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-15efa16e88d4",
+      "title": "Трикоптер Edge 130 Blue",
+      "page": 507,
+      "bodyCharacters": 565,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e6886034ef85",
+      "title": "БПЛА Skydio X10D",
+      "page": 510,
+      "bodyCharacters": 563,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-2c75538b891d",
+      "title": "БПЛА Shield AI MQ-35A V-BAT",
+      "page": 513,
+      "bodyCharacters": 574,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-8f955c2f4fa8",
+      "title": "Реактивный БПЛА RAZOR P100",
+      "page": 517,
+      "bodyCharacters": 573,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-b04692435bfe",
+      "title": "Беспилотник-перехватчик Hitchhiker",
+      "page": 519,
+      "bodyCharacters": 581,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-5ee7e444dc51",
+      "title": "Электрический беспилотный вертолёт AeroVironment VAPOR 55 MX",
+      "page": 521,
+      "bodyCharacters": 607,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-cd87cb6df95d",
+      "title": "Автономный перехватчик БПЛА SkyDefense CobraJet",
+      "page": 524,
+      "bodyCharacters": 594,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-5d5a78f884af",
+      "title": "БПЛА-камикадзе «Outlaw G2»",
+      "page": 526,
+      "bodyCharacters": 573,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-17fd4833c4c3",
+      "title": "Гексакоптер Fortem DroneHunter F700",
+      "page": 527,
+      "bodyCharacters": 582,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-2b64e77f4202",
+      "title": "Система перехвата БПЛА Merops, дрон-перехватчик AS3 Surveyor",
+      "page": 529,
+      "bodyCharacters": 607,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-93c503a9414b",
+      "title": "Дрон-камикадзе Red Dragon",
+      "page": 531,
+      "bodyCharacters": 572,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-410518c976c2",
+      "title": "Транспортный БПЛА Lifter-Lite",
+      "page": 532,
+      "bodyCharacters": 576,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-884d91db335d",
+      "title": "БПЛА XP-4",
+      "page": 533,
+      "bodyCharacters": 556,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-cecaa8720b91",
+      "title": "БПЛА-перехватчик Anvil-M",
+      "page": 534,
+      "bodyCharacters": 571,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-62ad6f22e11e",
+      "title": "БПЛА-камикадзе Bolt-M",
+      "page": 536,
+      "bodyCharacters": 568,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-21200fa96d2e",
+      "title": "БПЛА с водородным двигателем Z1-H2D250",
+      "page": 538,
+      "bodyCharacters": 585,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c5a05c8f24ff",
+      "title": "Многоразовый БПЛА-перехватчика Coyote Block 3",
+      "page": 538,
+      "bodyCharacters": 592,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a192872f6eb5",
+      "title": "БПЛА Fly Eye",
+      "page": 540,
+      "bodyCharacters": 562,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ffff2d70d7d1",
+      "title": "Проект ударно-разведывательного беспилотного комплекса «Сокол» (Украина / Польша)",
+      "page": 542,
+      "bodyCharacters": 626,
+      "figures": 3,
+      "bullets": 6,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-180858c00e54",
+      "title": "Управляемый боеприпас-БПЛА Warmate 1",
+      "page": 544,
+      "bodyCharacters": 586,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-740358ccb7d2",
+      "title": "Гибридный дрон HUUVER",
+      "page": 547,
+      "bodyCharacters": 571,
+      "figures": 1,
+      "bullets": 6,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-adbc71654c38",
+      "title": "БПЛА X-FRONTER",
+      "page": 548,
+      "bodyCharacters": 564,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b9afffb0b927",
+      "title": "Беспилотник-перехватчик K-Crusher",
+      "page": 550,
+      "bodyCharacters": 583,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-48e0cac6452d",
+      "title": "БПЛА Polaris",
+      "page": 552,
+      "bodyCharacters": 562,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-745fe55a5dd4",
+      "title": "Беспилотная платформа для противодействия БПЛА Iryda Plus",
+      "page": 553,
+      "bodyCharacters": 607,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-83fc1f00b6f5",
+      "title": "БПЛА Mugin-5 Pro",
+      "page": 555,
+      "bodyCharacters": 565,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-923846223034",
+      "title": "FPV-дроны компании iFlight (Китай)",
+      "page": 556,
+      "bodyCharacters": 578,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d5df324b4ff6",
+      "title": "FPV квадрокоптер Diatone Roma F7 (Китай)",
+      "page": 556,
+      "bodyCharacters": 589,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c297b6a19e14",
+      "title": "Разведывательные БПЛА Vector",
+      "page": 557,
+      "bodyCharacters": 580,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-49a76aa95b9d",
+      "title": "БПЛА Aladin",
+      "page": 559,
+      "bodyCharacters": 563,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-caf10680b743",
+      "title": "БПЛА Songbird",
+      "page": 560,
+      "bodyCharacters": 565,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0fd2c5082dde",
+      "title": "БПЛА «Luna NG»",
+      "page": 561,
+      "bodyCharacters": 566,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-ee71fcf0e588",
+      "title": "БПЛА Trinity",
+      "page": 563,
+      "bodyCharacters": 564,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-33b76e71215b",
+      "title": "БПЛА Twister",
+      "page": 563,
+      "bodyCharacters": 564,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-30a39e5d9eeb",
+      "title": "FPV-дрон Maus",
+      "page": 564,
+      "bodyCharacters": 565,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c2a79988bda6",
+      "title": "Ударный беспилотник HX-2",
+      "page": 565,
+      "bodyCharacters": 576,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-8915a1b4c644",
+      "title": "Дрон-камикадзе AQ 100 Bayonet («HF-1»)",
+      "page": 568,
+      "bodyCharacters": 590,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-ebdd730d2fe1",
+      "title": "БПЛА-перехватчик TYTAN Interceptor METIS",
+      "page": 570,
+      "bodyCharacters": 592,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-212a5be01172",
+      "title": "Разведывательный БПЛА Reliant",
+      "page": 573,
+      "bodyCharacters": 581,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e9e0c42326c2",
+      "title": "Зенитный дрон-перехватчик Cicada",
+      "page": 575,
+      "bodyCharacters": 584,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-5fb7d6068516",
+      "title": "БПЛА-камикадзе Virtus",
+      "page": 578,
+      "bodyCharacters": 573,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-70ff494b45e0",
+      "title": "Дрон-перехватчик Jager («Охотник»)",
+      "page": 580,
+      "bodyCharacters": 586,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-cee1e42a614c",
+      "title": "Барражирующий БПЛА-камикадзе FV-014",
+      "page": 582,
+      "bodyCharacters": 585,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0f42b977562b",
+      "title": "БПЛА «Bayraktar Mini» (Турция, самолётного типа)",
+      "page": 582,
+      "bodyCharacters": 598,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-554db6b4a4fd",
+      "title": "БПЛА «RQ-35 Heidrun»",
+      "page": 584,
+      "bodyCharacters": 569,
+      "figures": 18,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-825172f0b012",
+      "title": "БПЛА «Astero ISR»",
+      "page": 585,
+      "bodyCharacters": 575,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4414fc69929b",
+      "title": "Октокоптер «Malloy Aeronautics T150» (TRV-150)",
+      "page": 585,
+      "bodyCharacters": 604,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b774cb62b1e0",
+      "title": "БПЛА «Meggitt BTT-3 Banshee»",
+      "page": 587,
+      "bodyCharacters": 586,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-2bfdf91d89cb",
+      "title": "Беспилотник-камикадзе дальнего радиуса действия Banshee Jet 80",
+      "page": 588,
+      "bodyCharacters": 620,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-299ed7baef9b",
+      "title": "БПЛА ULTRA",
+      "page": 591,
+      "bodyCharacters": 568,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-3420066cf8c6",
+      "title": "Дрон-перехватчик Interceptor MR",
+      "page": 592,
+      "bodyCharacters": 589,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0452d5480359",
+      "title": "БПЛА-перехватчик AeroStrike",
+      "page": 593,
+      "bodyCharacters": 585,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-b75cfa24d2a6",
+      "title": "Автономные дроны-перехватчики линейки Raptor",
+      "page": 595,
+      "bodyCharacters": 602,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-4b418882217e",
+      "title": "Дрон-перехватчик Raptor XL",
+      "page": 597,
+      "bodyCharacters": 584,
+      "figures": 1,
+      "bullets": 0,
+      "status": "thin"
+    },
+    {
+      "cardId": "pdf198-8-557567365bfb",
+      "title": "Дрон-перехватчик Skyhammer",
+      "page": 598,
+      "bodyCharacters": 584,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-2f927c9fabf1",
+      "title": "Микробеспилотник PD-100 Black Hornet Nano",
+      "page": 599,
+      "bodyCharacters": 593,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7fcd1dd883d9",
+      "title": "БПЛА «DeltaQuad Pro VTOL»",
+      "page": 601,
+      "bodyCharacters": 579,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-503af34dbe70",
+      "title": "БПЛА «Tekever AR3»",
+      "page": 602,
+      "bodyCharacters": 572,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8c984b4bd180",
+      "title": "БПЛА TEKEVER ARX",
+      "page": 604,
+      "bodyCharacters": 570,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6b9a719a3251",
+      "title": "БПЛА «Penguin C MK-2»",
+      "page": 607,
+      "bodyCharacters": 391,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-92f38cde44a4",
+      "title": "БПЛА-бомбардировщик/разведчик BEAK",
+      "page": 608,
+      "bodyCharacters": 404,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1db7bdf198d3",
+      "title": "Трикоптер «Atlas Pro»",
+      "page": 610,
+      "bodyCharacters": 391,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-96e76484951d",
+      "title": "БПЛА Hornet XR",
+      "page": 612,
+      "bodyCharacters": 384,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0cb7fb4960b1",
+      "title": "Разведывательный ISTAR-дрон FORECASTER и ударный одноразовый БПЛА AVENGER 5",
+      "page": 614,
+      "bodyCharacters": 445,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-21c6cba16dbd",
+      "title": "Ударный БПЛА X-WING",
+      "page": 615,
+      "bodyCharacters": 389,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-7ac337bf0b5c",
+      "title": "БПЛА «CW-40D»",
+      "page": 616,
+      "bodyCharacters": 561,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c10ba0d1357e",
+      "title": "БПЛА «EOS C VTOL»",
+      "page": 617,
+      "bodyCharacters": 568,
+      "figures": 27,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-44341794d3d5",
+      "title": "БПЛА Stream C",
+      "page": 618,
+      "bodyCharacters": 564,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-30735bf7b129",
+      "title": "Октокоптер «Revolver 860»",
+      "page": 621,
+      "bodyCharacters": 576,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6aea8767928b",
+      "title": "БПЛА «H10 Poseidon VTOL UAS»",
+      "page": 622,
+      "bodyCharacters": 576,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-4e44b6c61ddc",
+      "title": "Corvo Precision Payload Delivery System (PPDS)",
+      "page": 623,
+      "bodyCharacters": 599,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e03fbdb530e3",
+      "title": "Трикоптер «Cerberus GHL»",
+      "page": 625,
+      "bodyCharacters": 577,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6262e4827c9c",
+      "title": "БПЛА «Primoco One 150»",
+      "page": 626,
+      "bodyCharacters": 571,
+      "figures": 14,
+      "bullets": 1,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-69df8cdc7aa4",
+      "title": "Автономные БПЛА-перехватчики компании TRL Drones",
+      "page": 627,
+      "bodyCharacters": 597,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f758db87f6cb",
+      "title": "Дрон-перехватчик JWI-4000",
+      "page": 628,
+      "bodyCharacters": 574,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-a364dbd694e5",
+      "title": "Дрон-перехватчик ARCZ RAM-1",
+      "page": 630,
+      "bodyCharacters": 576,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-58bb20e965c6",
+      "title": "Ударные беспилотники семейства MTS",
+      "page": 631,
+      "bodyCharacters": 583,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-9ef6a4446ee2",
+      "title": "FPV-ударный Jan Žižka («Ян Жижка»)",
+      "page": 632,
+      "bodyCharacters": 583,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d716b59401e3",
+      "title": "БПЛА «KS-1»",
+      "page": 633,
+      "bodyCharacters": 563,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-0286798087b3",
+      "title": "Ударный беспилотник SAMJET",
+      "page": 634,
+      "bodyCharacters": 578,
+      "figures": 16,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8d4851a5c917",
+      "title": "Aeronautics Group Trojan",
+      "page": 636,
+      "bodyCharacters": 575,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-3865b1f37d4e",
+      "title": "Разведывательный БПЛА Orbiter-5",
+      "page": 637,
+      "bodyCharacters": 582,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9bcfca822658",
+      "title": "Многофункциональный БПЛА Sentinel G3",
+      "page": 638,
+      "bodyCharacters": 587,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-c17c4ec56e3f",
+      "title": "Реактивный БПЛА Veloce 330",
+      "page": 640,
+      "bodyCharacters": 577,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-6ec1bb918849",
+      "title": "БПЛА Delair DT26",
+      "page": 642,
+      "bodyCharacters": 567,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-492d1b9ad934",
+      "title": "БПЛА Delair UX11",
+      "page": 643,
+      "bodyCharacters": 567,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-265db23be9bf",
+      "title": "Дрон-камикадзе MV-25 OSKAR",
+      "page": 643,
+      "bodyCharacters": 577,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1f57132cd971",
+      "title": "Дрон-перехватчик X-Wing Interceptor",
+      "page": 645,
+      "bodyCharacters": 586,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-f76dd84d4338",
+      "title": "Дрон-камикадзе Akeron RCH 170",
+      "page": 646,
+      "bodyCharacters": 580,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-4fad2f6ff394",
+      "title": "Ударный дрон-ракета One Way Effector",
+      "page": 648,
+      "bodyCharacters": 587,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-7c9e90cc0eb3",
+      "title": "Дрон-перехватчик дрон GOBI",
+      "page": 649,
+      "bodyCharacters": 577,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-b49efd924697",
+      "title": "Система автономных дронов ПВО DWS-1 («стена дронов»)",
+      "page": 651,
+      "bodyCharacters": 603,
+      "figures": 3,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-706d922e2b55",
+      "title": "БПЛА Chorus",
+      "page": 652,
+      "bodyCharacters": 557,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-0e78f375c7e3",
+      "title": "Дрон-перехватчик Falconet",
+      "page": 655,
+      "bodyCharacters": 575,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-a28668163bf1",
+      "title": "Ударный дрон Steel Eagle ER",
+      "bodyCharacters": 580,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-8-d0424bd13656",
+      "title": "БПЛА Papydrone-800",
+      "page": 659,
+      "bodyCharacters": 578,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-249f6880bc55",
+      "title": "БПЛА-перехватчик KAiDEN",
+      "page": 659,
+      "bodyCharacters": 583,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-689b4367a50a",
+      "title": "БПЛА-перехватчик KREUGER100",
+      "page": 661,
+      "bodyCharacters": 577,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-163aa577f79b",
+      "title": "Ударный БПЛА FB3 Cargo Drone",
+      "page": 664,
+      "bodyCharacters": 578,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-107244ecec7f",
+      "title": "Дрон-камикадзе Q-SLAM-40",
+      "page": 666,
+      "bodyCharacters": 575,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-9df2bbfcc539",
+      "title": "БПЛА Cuda",
+      "page": 668,
+      "bodyCharacters": 560,
+      "figures": 0,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e3630e6a4999",
+      "title": "Ударный БПЛА Sirin",
+      "page": 669,
+      "bodyCharacters": 569,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8d9b572dacef",
+      "title": "БПЛА Ан-Бк-1 «Горлица-1» HORLYTSYA",
+      "page": 671,
+      "bodyCharacters": 585,
+      "figures": 9,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-aece5ca2970b",
+      "title": "БПЛА «Горлица-2»",
+      "page": 672,
+      "bodyCharacters": 567,
+      "figures": 8,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-77f3357c9684",
+      "title": "БПЛА-камикадзе дальнего действия UJ-26 «Бобёр» (Beaver)",
+      "page": 675,
+      "bodyCharacters": 606,
+      "figures": 3,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e10c71a41be5",
+      "title": "БПЛА-камикадзе дальнего действия «Рубака» (XaKi АК-1000)",
+      "page": 679,
+      "bodyCharacters": 607,
+      "figures": 3,
+      "bullets": 4,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-359daa9be240",
+      "title": "БПЛА-камикадзе дальнего действия «Hunter Killer 20» (XaKi-20)",
+      "page": 681,
+      "bodyCharacters": 612,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-b14e604895f8",
+      "title": "БПЛА-камикадзе дальнего действия RZ-100 «Морок» (Мрак)",
+      "page": 683,
+      "bodyCharacters": 605,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-1b149030858b",
+      "title": "БПЛА-камикадзе дальнего действия А-22 «Летучая лисица»",
+      "page": 684,
+      "bodyCharacters": 600,
+      "figures": 14,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-9eaf792fbe69",
+      "title": "БПЛА-камикадзе дальнего действия «AQ-400 Scythe»",
+      "page": 686,
+      "bodyCharacters": 599,
+      "figures": 11,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ab3ec582c218",
+      "title": "БПЛА-камикадзе дальнего действия Ан-196 «Лютый»",
+      "page": 689,
+      "bodyCharacters": 593,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-32d925f508bc",
+      "title": "БПЛА-камикадзе дальнего действия «Чаклун-В»",
+      "page": 692,
+      "bodyCharacters": 589,
+      "figures": 2,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-134ae672a0e1",
+      "title": "Ударно-разведывательный тяжелый гибридный дрон Jupiter H-3",
+      "page": 694,
+      "bodyCharacters": 609,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-37574925da4a",
+      "title": "БПЛА «Lord»",
+      "page": 695,
+      "bodyCharacters": 562,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-320dfdbf384b",
+      "title": "Ракета-дрон «Рута» (Ruta)",
+      "page": 698,
+      "bodyCharacters": 576,
+      "figures": 5,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d559ae952fe1",
+      "title": "Ракета-дрон «Барс»",
+      "page": 702,
+      "bodyCharacters": 569,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ff18f5fb6b4a",
+      "title": "БПЛА-камикадзе дальнего действия «Зозуля»",
+      "page": 703,
+      "bodyCharacters": 592,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0a60b3826ca6",
+      "title": "Дрон-камикадзе Artemis ALM-20",
+      "page": 704,
+      "bodyCharacters": 580,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-08d385df7ce3",
+      "title": "Дрон-камикадзе дальнего действия R15",
+      "page": 705,
+      "bodyCharacters": 587,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-8def17bc9b06",
+      "title": "Оперативно-тактический БПЛА-камикадзе «Горгона» (Gorgon)",
+      "page": 705,
+      "bodyCharacters": 607,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-90ae85ff08cb",
+      "title": "Ударный БПЛА-камикадзе Disruptor (Group 3)",
+      "page": 707,
+      "bodyCharacters": 589,
+      "figures": 10,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-c38b50f5e8d7",
+      "title": "Ударный БПЛА-камикадзе Atlas (Group 3)",
+      "page": 708,
+      "bodyCharacters": 585,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6f02361b44f0",
+      "title": "Ударный БПЛА-камикадзе «Dagger»",
+      "page": 709,
+      "bodyCharacters": 578,
+      "figures": 2,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-88e17a1c7ba1",
+      "title": "Дальнобойный ударный БПЛА-камикадзе AGM-188A «Rusty Dagger»",
+      "page": 710,
+      "bodyCharacters": 606,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-41e050fdd227",
+      "title": "Беспилотная ударная система «LUCAS» FLM-136",
+      "page": 713,
+      "bodyCharacters": 590,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-a8dcaddb8760",
+      "title": "Реактивный БПЛА X-BAT",
+      "page": 714,
+      "bodyCharacters": 568,
+      "figures": 9,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-50d094cd4423",
+      "title": "Тяжёлый грузовой беспилотник DropShip",
+      "page": 715,
+      "bodyCharacters": 584,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-0817d6a3dc32",
+      "title": "БПЛА «Bayraktar Akinci»",
+      "page": 718,
+      "bodyCharacters": 573,
+      "figures": 22,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-803f1468ea39",
+      "title": "БПЛА «Bayraktar Kızılelma»",
+      "page": 719,
+      "bodyCharacters": 576,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-8018fd55a911",
+      "title": "Барражирующий боеприпас YIHA-III",
+      "page": 721,
+      "bodyCharacters": 582,
+      "figures": 7,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e55734344f7a",
+      "title": "БПЛА ANKA III",
+      "page": 722,
+      "bodyCharacters": 563,
+      "figures": 1,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-e50b6092d4a0",
+      "title": "Тяжёлый БПЛА AKSUNGUR",
+      "page": 724,
+      "bodyCharacters": 571,
+      "figures": 13,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-e5f218def6da",
+      "title": "Барражирующий боеприпас K2 Kamikaze",
+      "page": 725,
+      "bodyCharacters": 585,
+      "figures": 6,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-183472194aef",
+      "title": "БПЛА оптико-электронной и радиолокационной разведки EADS Harfang MALE UAS",
+      "page": 726,
+      "bodyCharacters": 624,
+      "figures": 2,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-83a3e59c5d54",
+      "title": "Дальнобойный ударно-разведывательный БПЛА Basilic",
+      "page": 728,
+      "bodyCharacters": 600,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-ff9dfbd3cf79",
+      "title": "БПЛА AAROK",
+      "page": 729,
+      "bodyCharacters": 561,
+      "figures": 8,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-dd8b19838c57",
+      "title": "Ударный БПЛА Rodeur 330",
+      "page": 731,
+      "bodyCharacters": 574,
+      "figures": 12,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-d0274474ddd0",
+      "title": "БПЛА PLargonia",
+      "page": 732,
+      "bodyCharacters": 564,
+      "figures": 3,
+      "bullets": 0,
+      "status": "prose"
+    },
+    {
+      "cardId": "pdf198-8-de7f0e0dde67",
+      "title": "Ударный БПЛА TigerShark",
+      "page": 733,
+      "bodyCharacters": 581,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-6de6e35f1aa8",
+      "title": "Макет Стелс-БПЛА ACE ONE",
+      "page": 735,
+      "bodyCharacters": 582,
+      "figures": 0,
+      "bullets": 3,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-8-0fcac804c1b3",
+      "title": "БПЛА стратегической разведки Bussard",
+      "page": 738,
+      "bodyCharacters": 588,
+      "figures": 3,
+      "bullets": 9,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-school5-fury",
+      "title": "FURY",
+      "bodyCharacters": 465,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-ghost-hunter",
+      "title": "Ghost Hunter",
+      "bodyCharacters": 473,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-shukach",
+      "title": "Шукач",
+      "bodyCharacters": 466,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-shulika-k1",
+      "title": "Shulika-K1",
+      "bodyCharacters": 471,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-sirko-2",
+      "title": "Sirko 2",
+      "bodyCharacters": 468,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-skif-uav",
+      "title": "Скиф — БПЛА",
+      "bodyCharacters": 472,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-wiman-2",
+      "title": "Wiman 2",
+      "bodyCharacters": 468,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-bsh-20",
+      "title": "БШ-20",
+      "bodyCharacters": 466,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-pryvid-c1",
+      "title": "Привид С1",
+      "bodyCharacters": 470,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-puma-le",
+      "title": "Puma LE",
+      "bodyCharacters": 468,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-skynetua",
+      "title": "SkynetUA",
+      "bodyCharacters": 469,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-ua-beta",
+      "title": "UA-BETA",
+      "bodyCharacters": 468,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-leleka-100-eft",
+      "title": "Leleka-100 (EFT)",
+      "page": 366,
+      "bodyCharacters": 477,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-school5-fdg33",
+      "title": "FDG33",
+      "bodyCharacters": 466,
+      "status": "absent"
+    },
+    {
+      "cardId": "pdf198-school5-leleka-100-vtol",
+      "title": "Leleka-100 (VTOL)",
+      "page": 366,
+      "bodyCharacters": 478,
+      "figures": 4,
+      "bullets": 0,
+      "status": "figures"
+    },
+    {
+      "cardId": "pdf198-school5-poseidon-h6",
+      "title": "Poseidon H6",
+      "bodyCharacters": 472,
+      "status": "absent"
+    }
+  ],
+  "counts": {
+    "absent": 36,
+    "figures": 349,
+    "prose": 134,
+    "thin": 4
+  }
+}
