@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "catalogVersion": 277,
+  "catalogVersion": 278,
   "note": "Bodies are shorter than the audit threshold. Expanding them needs the source text; no content was invented.",
   "cards": [
     {
@@ -80,15 +80,6 @@
       ]
     },
     {
-      "cardId": "pdf198-school5-ofab-100-120",
-      "title": "ОФАБ-100-120",
-      "characters": 321,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-ofab-100-120-school5-9"
-      ]
-    },
-    {
       "cardId": "pdf198-school5-zab-100-105-1959",
       "title": "ЗАБ-100-105 обр. 1959 г.",
       "characters": 304,
@@ -125,51 +116,6 @@
       ]
     },
     {
-      "cardId": "pdf198-school5-fab-500ts",
-      "title": "ФАБ-500ТС",
-      "characters": 298,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-fab-500ts-school5-48"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-odab-500pm",
-      "title": "ОДАБ-500ПМ",
-      "characters": 306,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-odab-500pm-school5-56"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-ofab-500u",
-      "title": "ОФАБ-500У",
-      "characters": 287,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-ofab-500u-school5-62"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-betab-500shp",
-      "title": "БетАБ-500ШП",
-      "characters": 288,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-betab-500shp-school5-68"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-kab-500l",
-      "title": "КАБ-500Л",
-      "characters": 301,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-kab-500l-school5-76"
-      ]
-    },
-    {
       "cardId": "pdf198-school5-kab-500s-e",
       "title": "КАБ-500С-Э",
       "characters": 309,
@@ -188,33 +134,6 @@
       ]
     },
     {
-      "cardId": "pdf198-school5-zb-500gd",
-      "title": "ЗБ-500ГД",
-      "characters": 291,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-zb-500gd-school5-161"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-zb-500shm",
-      "title": "ЗБ-500ШМ",
-      "characters": 269,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-zb-500shm-school5-168"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-s-5",
-      "title": "С-5 — авиационный реактивный снаряд",
-      "characters": 303,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-s-5-school5-171"
-      ]
-    },
-    {
       "cardId": "pdf198-school5-s-5kpb",
       "title": "С-5КПБ",
       "characters": 319,
@@ -230,15 +149,6 @@
       "categoryId": "air-munitions",
       "sources": [
         "pdf198-school5-s-8of-school5-178"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-s-8pm",
-      "title": "С-8ПМ",
-      "characters": 283,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-s-8pm-school5-182"
       ]
     },
     {

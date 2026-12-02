@@ -81,7 +81,13 @@ class ReleaseV043Test(unittest.TestCase):
                              f"PackagedDatabaseTest expects a stale {label} count")
 
     def test_release_request_matches_the_build(self):
-        """build-apk.yml reads content/releases/app-<versionName>.json before publishing."""
+        """build-apk.yml reads content/releases/app-<versionName>.json before publishing.
+
+        The request describes the catalog bundled with that app release, so a later
+        catalog-only update legitimately moves content/catalog.json past it: the request may
+        name an older catalog, but never a newer one, and when it names the current catalog
+        its card and image counts must agree with it.
+        """
         version_name, version_code = gradle_version()
         request_path = ROOT / f"content/releases/app-{version_name}.json"
         self.assertTrue(request_path.is_file(),
@@ -90,10 +96,12 @@ class ReleaseV043Test(unittest.TestCase):
         self.assertEqual(version_name, request["versionName"])
         self.assertEqual(version_code, request["versionCode"])
         catalog = json.loads((ROOT / "content/catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(catalog["contentVersion"], request["contentVersion"])
-        self.assertEqual(len(catalog["cards"]), request["cards"])
-        self.assertEqual(sum(len(card["images"]) for card in catalog["cards"]),
-                         request["images"])
+        self.assertLessEqual(request["contentVersion"], catalog["contentVersion"],
+                             "release request names a catalog newer than the sources")
+        if request["contentVersion"] == catalog["contentVersion"]:
+            self.assertEqual(len(catalog["cards"]), request["cards"])
+            self.assertEqual(sum(len(card["images"]) for card in catalog["cards"]),
+                             request["images"])
         self.assertTrue(request["changes"].strip())
         self.assertLessEqual(request["minAppCode"], version_code)
 
