@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "catalogVersion": 278,
+  "catalogVersion": 279,
   "note": "Bodies are shorter than the audit threshold. Expanding them needs the source text; no content was invented.",
   "cards": [
     {
@@ -89,24 +89,6 @@
       ]
     },
     {
-      "cardId": "pdf198-school5-sab-100mn-1959",
-      "title": "САБ-100МН обр. 1959 г.",
-      "characters": 282,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-sab-100mn-1959-school5-16"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-fab-250m62",
-      "title": "ФАБ-250М62",
-      "characters": 287,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-fab-250m62-school5-25"
-      ]
-    },
-    {
       "cardId": "pdf198-school5-lgb-250",
       "title": "LGB-250",
       "characters": 294,
@@ -122,15 +104,6 @@
       "categoryId": "air-munitions",
       "sources": [
         "pdf198-school5-kab-500s-e-school5-78"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-kab-1500kr",
-      "title": "КАБ-1500Кр",
-      "characters": 331,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-kab-1500kr-school5-82"
       ]
     },
     {
@@ -176,15 +149,6 @@
       "categoryId": "air-munitions",
       "sources": [
         "pdf198-school5-b-13l1-school5-208"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-b-8r",
-      "title": "Б-8Р",
-      "characters": 310,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-b-8r-school5-211"
       ]
     },
     {
@@ -257,15 +221,6 @@
       "categoryId": "submunitions",
       "sources": [
         "pdf198-school5-zab-2-5m-school5-151"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-rbk-500u",
-      "title": "РБК-500У",
-      "characters": 302,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-rbk-500u-school5-133"
       ]
     },
     {
