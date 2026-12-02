@@ -25,8 +25,12 @@ TTX = re.compile(r'ТТХ\s*:?|Тактико[\s\-–]+технические\s+
 # Longest unit first: «км/ч» must win over «км», otherwise a speed reads as a distance.
 UNIT = (r'раз/с|км/ч|м/с²|м/с|Вт·ч|мА·ч|А·ч|кг/с|МГц|ГГц|мкм|мм|см|км|м²|кг|г|т|ч|мин|с|'
         r'м|Вт|В|А|балл|дБ|Гц|°C|°|%|га|шт')
-NUMBER = r'(?:до\s+)?\d+(?:[.,]\d+)?(?:\s*[-–—]\s*\d+(?:[.,]\d+)?)?'
-PAIR = re.compile(r'([А-ЯЁ][А-Яа-яёa-z\s\-–,()/]{2,45}?)\s+(' + NUMBER + r')\s*(' + UNIT + r')\b')
+NUMBER = (r'(?:до|около|порядка|более|не более|~|≈)?\s*'
+          r'\d+(?:[.,]\d+)?(?:\s*[-–—]\s*\d+(?:[.,]\d+)?)?')
+# «длина — около 1,45 м» and «Масса боевой части 1,5-2 кг» are both pairs.
+PAIR = re.compile(r'([А-ЯЁ][А-Яа-яёa-z\s\-–,()/]{2,45}?)\s*(?:[—–:-]\s*)?(' + NUMBER +
+                  r')\s*(' + UNIT + r')\b')
+QUALIFIER = re.compile(r'\s+(?:до|около|порядка|более|не более|~|≈)$')
 TERMINATOR = re.compile(r'(Технические характеристики|Тактико|Характеристики|Наводится|Запуск|'
                         r'Состав|Стоимость|Особенност|Применение|Вооружение|Боевое|Комплект)')
 
@@ -50,6 +54,26 @@ def find_page(pages, key):
             continue
         return index + 1
     return None
+
+
+def inline_block(page_text, key, other_keys):
+    """No «ТТХ» label: the figures sit in the describing prose itself.
+
+    «Размах крыльев 1740 мм, длина фюзеляжа 630 мм. Крейсерская скорость полёта 80 км/ч.»
+    A pair still needs a parameter name before a number with a unit, so prose alone does not
+    produce rows — only sentences that carry measurements do.
+    """
+    start = page_text.find(key)
+    if start < 0:
+        return None
+    limit = len(page_text)
+    for other in other_keys:
+        if other == key:
+            continue
+        position = page_text.find(other, start + len(key))
+        if 0 <= position < limit:
+            limit = position
+    return page_text[start:limit]
 
 
 def block_for(page_text, key, other_keys):
@@ -82,6 +106,11 @@ def pairs(text):
     for match in PAIR.finditer(text):
         name = re.sub(r'\s+', ' ', match.group(1)).strip(' -,–')
         value = (match.group(2) + ' ' + match.group(3)).replace('  ', ' ')
+        # «длина — около 1,45 м»: the qualifier belongs with the figure, not the name
+        qualifier = QUALIFIER.search(name)
+        if qualifier:
+            value = qualifier.group(0).strip() + ' ' + value
+            name = QUALIFIER.sub('', name)
         value = re.sub(r'(\d)\.(\d)', r'\1,\2', value)
         if len(name) < 3 or name.lower().startswith('и '):
             continue
@@ -126,6 +155,8 @@ def main():
             print(f'   {name:44s} {value}')
         return 0
 
+    all_keys = [card_key(c['title']) for c in catalog['cards']]
+    all_keys = [k for k in all_keys if len(k) >= 3]
     results, missing = [], []
     for card in catalog['cards']:
         if card['section'] != 'SVO' or '## Характеристики' in card['body']:
@@ -135,9 +166,11 @@ def main():
         if page is None:
             missing.append(card['id'])
             continue
-        others = [card_key(c['title']) for c in catalog['cards']
-                  if find_page(pages, card_key(c['title'])) == page]
-        text = block_for(pages[page - 1], key, others)
+        # The designation often sits at the bottom of a page and its figures on the next one,
+        # so the block is read across the page break.
+        window = pages[page - 1] + ' ' + (pages[page] if page < len(pages) else '')
+        others = [k for k in all_keys if k != key]
+        text = block_for(window, key, others) or inline_block(window, key, others)
         rows = pairs(text) if text else []
         if len(rows) >= 3:
             results.append({'cardId': card['id'], 'title': card['title'], 'page': page,
