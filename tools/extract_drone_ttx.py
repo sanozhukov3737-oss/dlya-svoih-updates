@@ -20,16 +20,52 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PDF = ROOT / 'build/sources/pdf/school/Справочник по БПЛА Украины май 2026.pdf'
 CATALOG = ROOT / 'content/catalog.json'
+# Two filled fields already make a useful table; one row is not worth a section.
+MIN_ROWS = 2
 
 TTX = re.compile(r'ТТХ\s*:?|Тактико[\s\-–]+технические\s+характеристики', re.I)
 # Longest unit first: «км/ч» must win over «км», otherwise a speed reads as a distance.
-UNIT = (r'раз/с|км/ч|м/с²|м/с|Вт·ч|мА·ч|А·ч|кг/с|МГц|ГГц|мкм|мм|см|км|м²|кг|г|т|ч|мин|с|'
-        r'м|Вт|В|А|балл|дБ|Гц|°C|°|%|га|шт')
+# Longest form first, and inflected forms spelled out: «минут» must match before «мин»
+# does, otherwise the word boundary after «мин» fails on «минут».
+UNIT = (r'раз/с|км/ч|м/с²|м/с|Вт·ч|мА·ч|А·ч|кг/с|МГц|ГГц|мкм|минут\w*|секунд\w*|часов|'
+        r'суток|сут|мм|см|км|м²|кг|г|т|ч|мин|с|м|Вт|В|А|балл|дБ|Гц|°C|°|%|га|шт')
 NUMBER = (r'(?:до|около|порядка|более|не более|~|≈)?\s*'
           r'\d+(?:[.,]\d+)?(?:\s*[-–—]\s*\d+(?:[.,]\d+)?)?')
 # «длина — около 1,45 м» and «Масса боевой части 1,5-2 кг» are both pairs.
-PAIR = re.compile(r'([А-ЯЁ][А-Яа-яёa-z\s\-–,()/]{2,45}?)\s*(?:[—–:-]\s*)?(' + NUMBER +
-                  r')\s*(' + UNIT + r')\b')
+# The name is captured loosely and validated in valid_name(): a lowercase name is accepted
+# only when it carries one of the parameter words the reference uses in bullet lines.
+# Stems harvested from the reference itself: every parameter that appears before a figure.
+NAME_WORDS = ('длина', 'ширина', 'высота', 'размах', 'масса', 'вес', 'скорость', 'дальность',
+              'радиус', 'продолжительность', 'длительность', 'время', 'потолок', 'точность',
+              'грузоподъёмность', 'грузоподъемность', 'нагрузк', 'боекомплект', 'запас',
+              'мощность', 'частота', 'ёмкость', 'емкость', 'аккумулятор', 'взлётн', 'взлетн',
+              'посадочн', 'полезн', 'стартова', 'круизн', 'маршрут', 'видеосвяз', 'подъём',
+              'подъем', 'сваливан')
+# A phrase starting with these is a qualifier («с нагрузкой 5 кг»), not a parameter name.
+PREPOSITIONS = ('с ', 'со ', 'при ', 'на ', 'в ', 'во ', 'по ', 'не ', 'без ', 'от ', 'до ')
+# Two passes: the strict one keeps the name inside one phrase, the loose one adds lowercase
+# bullet lines. Running both and merging by position covers both without one swallowing the
+# other's text.
+PAIR_STRICT = re.compile(r'([А-ЯЁ][А-Яа-яёa-z\s\-–,()/]{2,44}?)\s*(?:[—–:-]\s*)?(' +
+                         NUMBER + r')\s*(' + UNIT + r')\b')
+PAIR_LOOSE = re.compile(r'([а-яё][а-яё\s\-–,]{2,24}?)\s*(?:[—–:-]\s*)?(' + NUMBER +
+                        r')\s*(' + UNIT + r')\b')
+
+
+def valid_name(name):
+    """A name must actually name a measurable parameter.
+
+    Capitalisation alone is not enough: prose like «Рядом находится четыре дрона других типов»
+    also starts with a capital and would become a table row. Requiring one of the parameter
+    words keeps the rows meaningful and drops sentences.
+    """
+    if len(name) < 3 or len(name.split()) > 5:
+        return False
+    low = name.lower()
+    if low.startswith(PREPOSITIONS):
+        return False
+    return any(word in low for word in NAME_WORDS)
+
 QUALIFIER = re.compile(r'\s+(?:до|около|порядка|более|не более|~|≈)$')
 TERMINATOR = re.compile(r'(Технические характеристики|Тактико|Характеристики|Наводится|Запуск|'
                         r'Состав|Стоимость|Особенност|Применение|Вооружение|Боевое|Комплект)')
@@ -103,7 +139,9 @@ def block_for(page_text, key, other_keys):
 
 def pairs(text):
     rows = []
-    for match in PAIR.finditer(text):
+    matches = [(m.start(), m) for m in PAIR_STRICT.finditer(text)]
+    matches += [(m.start(), m) for m in PAIR_LOOSE.finditer(text)]
+    for _, match in sorted(matches, key=lambda item: item[0]):
         name = re.sub(r'\s+', ' ', match.group(1)).strip(' -,–')
         value = (match.group(2) + ' ' + match.group(3)).replace('  ', ' ')
         # «длина — около 1,45 м»: the qualifier belongs with the figure, not the name
@@ -112,16 +150,31 @@ def pairs(text):
             value = qualifier.group(0).strip() + ' ' + value
             name = QUALIFIER.sub('', name)
         value = re.sub(r'(\d)\.(\d)', r'\1,\2', value)
-        if len(name) < 3 or name.lower().startswith('и '):
+        if not valid_name(name):
             continue
         rows.append((name, value))
-    # one row per parameter name, first occurrence wins
-    seen, unique = set(), []
+    # The same figure often appears twice under slightly different names
+    # («Скорость полёта 80 км/ч» and «Крейсерская скорость полёта 80 км/ч»). Keep one row:
+    # first by parameter name, then by an already-seen value whose name is contained in the
+    # longer one.
+    seen, seen_values, unique = set(), [], []
+
+    def flat(text):
+        return re.sub(r'[^а-яёa-z0-9]', '', text.lower())
+
     for name, value in rows:
-        key = name.lower()
-        if key in seen:
+        key = flat(name)
+        if not key or key in seen:
+            continue
+        redundant = False
+        for other_key, other_value in seen_values:
+            if other_value == value and (other_key in key or key in other_key):
+                redundant = True
+                break
+        if redundant:
             continue
         seen.add(key)
+        seen_values.append((key, value))
         unique.append((name, value))
     return unique
 
@@ -172,7 +225,7 @@ def main():
         others = [k for k in all_keys if k != key]
         text = block_for(window, key, others) or inline_block(window, key, others)
         rows = pairs(text) if text else []
-        if len(rows) >= 3:
+        if len(rows) >= MIN_ROWS:
             results.append({'cardId': card['id'], 'title': card['title'], 'page': page,
                             'bodyCharacters': len(card['body']), 'facts': rows})
         else:
