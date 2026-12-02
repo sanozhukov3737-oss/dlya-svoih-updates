@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "catalogVersion": 279,
+  "catalogVersion": 280,
   "note": "Bodies are shorter than the audit threshold. Expanding them needs the source text; no content was invented.",
   "cards": [
     {
@@ -161,15 +161,6 @@
       ]
     },
     {
-      "cardId": "pdf198-school5-shoab-0-5m",
-      "title": "ШОАБ-0,5М",
-      "characters": 269,
-      "categoryId": "submunitions",
-      "sources": [
-        "pdf198-school5-shoab-0-5m-school5-94"
-      ]
-    },
-    {
       "cardId": "pdf198-school5-ao-2-5rt",
       "title": "АО-2,5РТ",
       "characters": 328,
@@ -188,30 +179,12 @@
       ]
     },
     {
-      "cardId": "pdf198-school5-ptab-2-5m",
-      "title": "ПТАБ-2,5М",
-      "characters": 312,
-      "categoryId": "submunitions",
-      "sources": [
-        "pdf198-school5-ptab-2-5m-school5-116"
-      ]
-    },
-    {
       "cardId": "pdf198-school5-ptab-2-5ko",
       "title": "ПТАБ-2,5КО",
       "characters": 302,
       "categoryId": "submunitions",
       "sources": [
         "pdf198-school5-ptab-2-5ko-school5-117"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-ofab-50ud",
-      "title": "ОФАБ-50УД",
-      "characters": 291,
-      "categoryId": "submunitions",
-      "sources": [
-        "pdf198-school5-ofab-50ud-school5-134"
       ]
     },
     {
