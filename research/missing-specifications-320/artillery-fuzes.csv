@@ -1,26 +1,5 @@
 ﻿cardId,section,category,title,bodyChars,contentStatus,sourceGrade,sources,hasUrl,firstUrl
-ordnance-v27-9e246m,AMMUNITION,artillery-fuzes,9Э246М,684,source_only,A,ordnance-v27-9e246m-pdf198-5-181; ordnance-v27-9e246m-source-0; photo-v153-5a765774350283df-source; reference-v175-9e246m-ordnance-v27-9e246m,True,https://www.gichd.org/publications-resources/publications-and-reports/explosive-ordnance-guide-for-ukraine-third-edition/
 ordnance-v27-9e272,AMMUNITION,artillery-fuzes,9Э272,723,source_only,A,ordnance-v27-9e272-source-0; photo-v153-4c4cbf7a2cec69b2-source; reference-v175-9e272-ordnance-v27-9e272,True,https://www.gichd.org/publications-resources/publications-and-reports/explosive-ordnance-guide-for-ukraine-third-edition/
-pdf198-5-010e10afaf3c,AMMUNITION,artillery-fuzes,Взрыватель 3ВТ-18,360,source_only,B,pdf198-5-010e10afaf3c-pdf198-5-193,False,
-pdf198-5-06396a51cbe3,AMMUNITION,artillery-fuzes,Взрыватель ВС-6,358,source_only,B,pdf198-5-06396a51cbe3-pdf198-5-185; source-reconstruction-v227-vs6,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/08/%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%81%D0%B0%D0%BF%D1%91%D1%80%D0%B0-%D0%BC%D0%B8%D0%BD%D1%91%D1%80%D0%B0.pdf
-pdf198-5-10e41fa1c0ad,AMMUNITION,artillery-fuzes,Взрыватель ВП-9,358,source_only,B,pdf198-5-10e41fa1c0ad-pdf198-5-188; source-reconstruction-v256-vp9,False,
-pdf198-5-1181e80670b4,AMMUNITION,artillery-fuzes,Взрыватель 9Э92,358,source_only,B,pdf198-5-1181e80670b4-pdf198-5-197,False,
-pdf198-5-1c883bb15505,AMMUNITION,artillery-fuzes,Взрыватель ВС-2,358,source_only,B,pdf198-5-1c883bb15505-pdf198-5-184,False,
-pdf198-5-225c70a5974e,AMMUNITION,artillery-fuzes,Взрыватель АР-6,358,source_only,B,pdf198-5-225c70a5974e-pdf198-5-203; source-reconstruction-v257-ar6,False,
-pdf198-5-25473c24caf1,AMMUNITION,artillery-fuzes,Взрыватель ДБТ,357,source_only,B,pdf198-5-25473c24caf1-pdf198-5-182,False,
-pdf198-5-3b10055d017e,AMMUNITION,artillery-fuzes,Взрыватель 9Э256,359,source_only,B,pdf198-5-3b10055d017e-pdf198-5-196,False,
-pdf198-5-5a1a64640b80,AMMUNITION,artillery-fuzes,Взрыватель МРВ-У,359,source_only,B,pdf198-5-5a1a64640b80-pdf198-5-180; source-reconstruction-v257-mrvu,False,
-pdf198-5-656c4d06332b,AMMUNITION,artillery-fuzes,Взрыватель М-17,358,source_only,B,pdf198-5-656c4d06332b-pdf198-5-179,False,
-pdf198-5-6e67c6232eba,AMMUNITION,artillery-fuzes,Взрыватель В-429Е,360,source_only,B,pdf198-5-6e67c6232eba-pdf198-5-175; source-reconstruction-v227-v429e,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/08/%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%81%D0%B0%D0%BF%D1%91%D1%80%D0%B0-%D0%BC%D0%B8%D0%BD%D1%91%D1%80%D0%B0.pdf
-pdf198-5-71d988d7facd,AMMUNITION,artillery-fuzes,Взрыватель 7В20,358,source_only,B,pdf198-5-71d988d7facd-pdf198-5-189; source-reconstruction-v240-7v20,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/08/%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%81%D0%B0%D0%BF%D1%91%D1%80%D0%B0-%D0%BC%D0%B8%D0%BD%D1%91%D1%80%D0%B0.pdf
-pdf198-5-73d5c3fa30f1,AMMUNITION,artillery-fuzes,Взрыватель 9Э94,358,source_only,B,pdf198-5-73d5c3fa30f1-pdf198-5-198; source-reconstruction-v264-9e94,False,
-pdf198-5-83e1da4508ad,AMMUNITION,artillery-fuzes,Взрыватель 9Э239,359,source_only,B,pdf198-5-83e1da4508ad-pdf198-5-192,False,
-pdf198-5-93f54888c0dc,AMMUNITION,artillery-fuzes,Взрыватель АР-27,359,source_only,B,pdf198-5-93f54888c0dc-pdf198-5-204; source-reconstruction-v239-ar27,True,https://ukr.bulletpicker.com/pdf/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE%20%D1%81%D0%BB%D1%83%D0%B6%D0%B1%D1%8B%20%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D0%B2%D0%B7%D1%80%D1%8B%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%90%D0%A0-27%20%281974%29.pdf
-pdf198-5-9f57772da9c7,AMMUNITION,artillery-fuzes,Взрыватель В-429В,360,source_only,B,pdf198-5-9f57772da9c7-pdf198-5-174; source-reconstruction-v258-v429v,False,
-pdf198-5-bcd911c7be34,AMMUNITION,artillery-fuzes,Взрыватель В-90,358,source_only,B,pdf198-5-bcd911c7be34-pdf198-5-199; source-reconstruction-v227-v90,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/08/%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%81%D0%B0%D0%BF%D1%91%D1%80%D0%B0-%D0%BC%D0%B8%D0%BD%D1%91%D1%80%D0%B0.pdf
-pdf198-5-ca9d02dffde2,AMMUNITION,artillery-fuzes,Взрыватель 3ВТ-25,360,source_only,B,pdf198-5-ca9d02dffde2-pdf198-5-194,False,
-pdf198-5-cd14cddf7af3,AMMUNITION,artillery-fuzes,Взрыватель 9Э234,359,source_only,B,pdf198-5-cd14cddf7af3-pdf198-5-195,False,
-pdf198-5-d6df904f1ce4,AMMUNITION,artillery-fuzes,Взрыватель 9Э243,359,source_only,B,pdf198-5-d6df904f1ce4-pdf198-5-191; source-reconstruction-v269-e243,False,
 pdf198-7-014d7d3c39d5,AMMUNITION,artillery-fuzes,Wgr.Z.T.,678,source_only,B,pdf198-7-014d7d3c39d5-pdf198-7-192; search199-f94c74dd883554b91d49-src,True,https://bulletpicker.com/pdf/TM-9-1985-3.pdf
 pdf198-7-084c0c77412d,AMMUNITION,artillery-fuzes,А-20 — взрыватель ШВАК,510,source_only,B,pdf198-7-084c0c77412d-pdf198-7-160; source-reconstruction-v257-a20,False,
 pdf198-7-08755c7c0f0e,AMMUNITION,artillery-fuzes,Kpf.Z.46,830,source_only,B,pdf198-7-08755c7c0f0e-pdf198-7-171; source-reconstruction-v215-de-kpfz46,True,https://xn--80aaxgqbdi.xn--p1ai/publ/1/17-1-0-191
