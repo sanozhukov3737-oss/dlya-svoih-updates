@@ -29,8 +29,6 @@ handbookref-bko-an-1500,AMMUNITION,uav-drop-munitions,БКО АН-1500,739,sourc
 handbookref-bko-an-1500m,AMMUNITION,uav-drop-munitions,БКО АН-1500М,710,source_only,B,handbookref-bko-an-1500m-handbook,False,
 handbookref-bko-an-500,AMMUNITION,uav-drop-munitions,БКО АН-500,718,source_only,B,handbookref-bko-an-500-handbook,False,
 handbookref-bko-an-500m,AMMUNITION,uav-drop-munitions,БКО АН-500М,763,source_only,B,handbookref-bko-an-500m-handbook,False,
-handbookref-bnpp-40,AMMUNITION,uav-drop-munitions,БНПП-40,822,source_only,B,handbookref-bnpp-40-handbook; handbookref-bnpp-40-review197-nasv,True,https://asv.mil.gov.ua/sites/default/files/2025-03/1-zbirnyk-tez_2024_.pdf#page=241
-handbookref-bnpp-40m,AMMUNITION,uav-drop-munitions,БНПП-40М,827,source_only,B,handbookref-bnpp-40m-handbook; handbookref-bnpp-40m-review197-nasv,True,https://asv.mil.gov.ua/sites/default/files/2025-03/1-zbirnyk-tez_2024_.pdf#page=241
 handbookref-bo-0-5,AMMUNITION,uav-drop-munitions,"БО-0,5",668,source_only,B,handbookref-bo-0-5-handbook,False,
 handbookref-bot-1600,AMMUNITION,uav-drop-munitions,БОТ-1600,435,source_only,B,handbookref-bot-1600-handbook,False,
 handbookref-bpbpla-bts-2500,AMMUNITION,uav-drop-munitions,БПБПЛА-БЦ-2500,913,source_only,B,handbookref-bpbpla-bts-2500-handbook; handbookref-bpbpla-bts-2500-review197-innateks,True,https://lb.ua/society/2023/10/13/578815_kozhen_viznaie_shcho_poli_boyu_zavzhdi.html
@@ -152,5 +150,3 @@ uavref-ibm-02,AMMUNITION,uav-drop-munitions,"ИБМ-0,2",399,source_only,B,uavre
 uavref-ibm-05,AMMUNITION,uav-drop-munitions,"ИБМ-0,5",396,source_only,B,uavref-ibm-05-catalog; uavref-ibm-05-demz-country,True,https://kam.lt/en/ukraines-demz-defence-industry-company-agreed-to-build-an-ammunition-factory-in-lithuania-creating-up-to-450-jobs/
 uavref-ibm-1,AMMUNITION,uav-drop-munitions,ИБМ-1,394,source_only,B,uavref-ibm-1-catalog; uavref-ibm-1-demz-country,True,https://kam.lt/en/ukraines-demz-defence-industry-company-agreed-to-build-an-ammunition-factory-in-lithuania-creating-up-to-450-jobs/
 uavref-ibm-3,AMMUNITION,uav-drop-munitions,ИБМ-3,455,source_only,B,demz2026-ibm-3; uavref-ibm-3-catalog; uavref-ibm-3-demz-country,True,https://kam.lt/en/ukraines-demz-defence-industry-company-agreed-to-build-an-ammunition-factory-in-lithuania-creating-up-to-450-jobs/
-uavref-ofsp-17,AMMUNITION,uav-drop-munitions,"ОФСП-1,7",883,source_only,B,uavref-ofsp-17-g7; uavref-ofsp-17-review197-ofsp2022; uavref-ofsp-17-review197-ofsp2024,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/04/%D0%91%D0%9F%D0%9B%D0%90_1-2.pdf
-uavref-ofsp-25,AMMUNITION,uav-drop-munitions,"ОФСП-2,5",885,source_only,B,uavref-ofsp-25-g7; uavref-ofsp-25-review197-ofsp2022; uavref-ofsp-25-review197-ofsp2024,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/04/%D0%91%D0%9F%D0%9B%D0%90_1-2.pdf
