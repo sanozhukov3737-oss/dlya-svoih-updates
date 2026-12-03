@@ -121,6 +121,9 @@ def main():
     parser.add_argument('--report', type=Path,
                         default=ROOT / 'research/charges-expansion-293/ttx.json')
     parser.add_argument('--limit', type=int, default=6)
+    parser.add_argument('--category', default='charges,grenades',
+                        help='comma-separated categoryId list')
+    parser.add_argument('--out', type=Path)
     args = parser.parse_args()
 
     import pymupdf
@@ -130,9 +133,9 @@ def main():
         texts[name] = [doc[i].get_text() for i in range(doc.page_count)]
 
     catalog = json.loads(CATALOG.read_text(encoding='utf-8'))
+    categories = tuple(args.category.split(','))
     targets = [c for c in catalog['cards']
-               if '## Характеристики' not in c['body']
-               and c['categoryId'] in ('charges', 'grenades')]
+               if '## Характеристики' not in c['body'] and c['categoryId'] in categories]
 
     extracted, missing = [], []
     for card in targets:

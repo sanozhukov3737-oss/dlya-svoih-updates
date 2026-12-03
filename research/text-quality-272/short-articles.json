@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "catalogVersion": 299,
+  "catalogVersion": 300,
   "note": "Bodies are shorter than the audit threshold. Expanding them needs the source text; no content was invented.",
   "cards": [
     {
@@ -52,7 +52,7 @@
     {
       "cardId": "pdf198-school5-b-13l1",
       "title": "Б-13Л1",
-      "characters": 282,
+      "characters": 281,
       "categoryId": "air-munitions",
       "sources": [
         "pdf198-school5-b-13l1-school5-208"
