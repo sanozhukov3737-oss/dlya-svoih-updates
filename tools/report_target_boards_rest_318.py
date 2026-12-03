@@ -15,7 +15,7 @@ like a match and is not one":
 * many atlas entries are explicitly unidentified samples («НЛО 21», «Плата с. 54 — вариант В1»),
   for which no maker's page can exist.
 
-The report goes to research/target-boards-rest-316/ as Markdown and CSV.
+The report goes to research/target-boards-rest-318/ as Markdown and CSV.
 """
 import csv
 import io
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'research/target-boards-rest-316'
+OUT = ROOT / 'research/target-boards-rest-318'
 BOM = 'utf-8-sig'
 NLCH = chr(10)
 
@@ -74,9 +74,10 @@ def main():
         groups.setdefault(row['reason'], []).append(row)
     lines = ['# Платы и датчики: карточки без «Характеристик» — почему', '',
              'Всего в группе `target-sensors-boards` без таблицы: ' + str(len(rows)) + '.',
-             'Четыре карточки закрыты в каталоге 316: Суслік R7, FCAT v1.0, Бахмут v2 и '
-             'Маріуполь v2.1 — по таблицам характеристик на страницах продавца с тем же '
-             'обозначением.', '',
+             'Девять карточек закрыты в каталогах 316—318: Суслік R7, FCAT v1.0, Бахмут v2, '
+             'Маріуполь v2.1, ORK V4, E.Zhuk 3.0, Херсон v1, DSS K2, а в партии 318 — Verba '
+             'FPV, VTG SPARK, 3-П, F-tronic Standart и T202ADV. Числа взяты со страниц',
+             'продавца, названных тем же обозначением, что и подпись в атласе.', '',
              '## Почему остальные не заполнены', '',
              'Источник этих карточек — пользовательский визуальный атлас, страницы которого '
              'нет в репозитории, а большинство образцов подписано строкой, нанесённой на '
@@ -97,7 +98,7 @@ def main():
     print('карточек без таблицы:', len(rows))
     for why, items in sorted(groups.items(), key=lambda pair: -len(pair[1])):
         print('  %3d  %s' % (len(items), why[:88]))
-    print(NLCH + 'отчёт: research/target-boards-rest-316/README.md и rest.csv')
+    print(NLCH + 'отчёт: research/target-boards-rest-318/README.md и rest.csv')
     return 0
 
 
