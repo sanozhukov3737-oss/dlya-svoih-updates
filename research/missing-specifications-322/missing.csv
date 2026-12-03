@@ -12,12 +12,6 @@ pdf198-7-8ef5443c0408,AMMUNITION,air-munitions,ФАБ 50М9 1941 3-01248 1,499,s
 pdf198-7-99207cd87aeb,AMMUNITION,air-munitions,ФАБ 50М7 1935,489,source_only,B,pdf198-7-99207cd87aeb-pdf198-7-73,False,
 pdf198-7-a00681a8193d,AMMUNITION,air-munitions,SC 10,663,source_only,B,pdf198-7-a00681a8193d-pdf198-7-97; source-reconstruction-v255-sc10,True,https://www.lexpev.nl/fuzesandigniters/germany/sc10dw.html
 pdf198-7-c752e9e51884,AMMUNITION,air-munitions,ФАБ 50М4 1934,489,source_only,B,pdf198-7-c752e9e51884-pdf198-7-69,False,
-pdf198-school5-lgb-250,AMMUNITION,air-munitions,LGB-250,619,source_only,B,pdf198-school5-lgb-250-school5-37,False,
-pdf198-school5-s-13df,AMMUNITION,air-munitions,С-13ДФ,916,source_only,B,pdf198-school5-s-13df-school5-199,False,
-pdf198-school5-s-5kpb,AMMUNITION,air-munitions,С-5КПБ,826,source_only,B,pdf198-school5-s-5kpb-school5-176,False,
-pdf198-school5-s-8b,AMMUNITION,air-munitions,С-8Б,949,source_only,B,pdf198-school5-s-8b-school5-188,False,
-pdf198-school5-s-8of,AMMUNITION,air-munitions,С-8ОФ,1013,source_only,B,pdf198-school5-s-8of-school5-178,False,
-pdf198-school5-zab-100-105-1959,AMMUNITION,air-munitions,ЗАБ-100-105 обр. 1959 г.,702,source_only,B,pdf198-school5-zab-100-105-1959-school5-13,False,
 pptx-v166-bo-82-3,AMMUNITION,air-munitions,БО-82.3,589,source_only,B,handbookref-existing-pptx-v166-bo-82-3; pptx-v166-02d797b74626c025-source,False,
 pptx-v166-kb-70,AMMUNITION,air-munitions,КБ-70,559,source_only,B,pptx-v166-c30ec1d0c89c24aa-source,False,
 pptx-v166-kb-80,AMMUNITION,air-munitions,КБ-80,544,source_only,B,pptx-v166-754830fc6aeed476-source,False,
@@ -36,53 +30,20 @@ pdf198-7-c08477c56f98,AMMUNITION,artillery-fuzes,No.69 — британский 
 ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno,AMMUNITION,audit-candidates,КРАБ-М,649,candidate,B,ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno-recheck-pass35; ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno-recheck-pass38; ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno-ru-recheck-pass40; ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno-source-pass29; ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno-source-v144-kb-krab-separate,True,https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html
 ordnance-v27-prm-2m-oboznachenie-ne-podtverzhdeno,AMMUNITION,audit-candidates,ПРМ-2М,631,candidate,B,ordnance-v27-prm-2m-oboznachenie-ne-podtverzhdeno-recheck-pass35; ordnance-v27-prm-2m-oboznachenie-ne-podtverzhdeno-recheck-pass37; ordnance-v27-prm-2m-oboznachenie-ne-podtverzhdeno-ru-recheck-pass40; ordnance-v27-prm-2m-oboznachenie-ne-podtverzhdeno-source-pass29; ordnance-v27-prm-2m-oboznachenie-ne-podtverzhdeno-source-v144-prm-separate; source-reconstruction-v262-prm2m,True,https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html
 ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno,AMMUNITION,audit-candidates,УДМ-3,619,candidate,B,ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno-recheck-pass35; ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno-recheck-pass37; ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno-ru-recheck-pass40; ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno-source-pass29,True,https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html
-equipment-v175-arena-5,AMMUNITION,blasting-machines,Арена-5 — конденсаторная батарейная подрывная машинка,1106,reviewed,A,source-v175-arena-5,True,https://xn--80aaa6amhjw6a9e.xn--p1ai/arena-5/
-equipment-v175-arena-5-iii,AMMUNITION,blasting-machines,Арена-5 III — конденсаторная батарейная подрывная машинка,1073,reviewed,A,source-v175-arena-5-iii,True,https://xn--80aaa6amhjw6a9e.xn--p1ai/arena-5-3/
-equipment-v175-arena-5m,AMMUNITION,blasting-machines,Арена-5М — малогабаритная батарейная подрывная машинка,1050,reviewed,A,source-v175-arena-5m,True,https://xn--80aaa6amhjw6a9e.xn--p1ai/arena-5m/
-ordnance-v29-ga-0543,AMMUNITION,cannon-ammunition,30×113 mm B KNDS family,1683,source_only,A,ordnance-v29-ga-0543-filling-v165; ordnance-v29-ga-0543-source-s24; ordnance-v29-ga-0543-source-v200-knds; photo-v153-ca4dbe7bc5a7db0d-source,True,https://knds.com/en/products/ammunition/30x113-mm-b
-ordnance-v29-ga-0546,AMMUNITION,cannon-ammunition,40 mm CTA family,2180,source_only,A,ordnance-v29-ga-0546-reference-v167; ordnance-v29-ga-0546-source-s24; ordnance-v29-ga-0546-source-v200-knds; photo-v161-5afe81f7cc134c1d-source,True,https://knds.com/en/products/ammunition/40-mm-cta
-ordnance-v29-ga-0547,AMMUNITION,cannon-ammunition,76 mm L62 naval family,2310,source_only,A,ordnance-v29-ga-0547-filling-v165; ordnance-v29-ga-0547-source-s24; ordnance-v29-ga-0547-source-v200-knds; photo-v153-7a721f0dff47bbe8-source,True,https://knds.com/en/products/ammunition/76-mm-l62-naval
-pdf198-5-006e7629a514,AMMUNITION,cannon-ammunition,130-мм выстрел ВБР-482 с бронебойно-трассирующим снарядом и полным переменным зарядом,515,source_only,B,pdf198-5-006e7629a514-pdf198-5-76; source-reconstruction-v262-vbr482,False,
-pdf198-5-40ed43c38a7c,AMMUNITION,cannon-ammunition,122-мм выстрел ВОФ-471Г с осколочно-фугасным снарядом и переменным зарядом N 1,508,source_only,B,pdf198-5-40ed43c38a7c-pdf198-5-62,False,
-pdf198-5-70f55ebb6d67,AMMUNITION,cannon-ammunition,122-мм выстрел ВОФ29 с осколочно-фугасным снарядом повышенного могущества и полным переменным зарядом,531,source_only,B,pdf198-5-70f55ebb6d67-pdf198-5-56; source-reconstruction-v225-vof29,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/08/%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC-%D1%81%D0%B0%D0%BF%D1%91%D1%80%D0%B0-%D0%BC%D0%B8%D0%BD%D1%91%D1%80%D0%B0.pdf
-pdf198-5-d205bf1a8e2b,AMMUNITION,cannon-ammunition,115-мм выстрел УБМ9 с бронебойным подкалиберным снарядом повышенной бронепробиваемости с сердечником,530,source_only,B,pdf198-5-d205bf1a8e2b-pdf198-5-45; source-reconstruction-v235-ubm9,True,https://btvt.narod.ru/4/t62weapon.htm
-pdf198-5-ea35721cbc47,AMMUNITION,cannon-ammunition,122-мм выстрел ВБК6М с кумулятивным оперенным снарядом,484,source_only,B,pdf198-5-ea35721cbc47-pdf198-5-65,False,
-pdf198-7-29e3e187a9e7,AMMUNITION,cannon-ammunition,37-мм снаряд APC M51B1,743,source_only,B,pdf198-7-29e3e187a9e7-pdf198-7-107; source-ao-v208-us-apc-m51,True,https://archive.org/details/TM9-1904
-pdf198-7-41b873ff6e07,AMMUNITION,cannon-ammunition,37-мм снаряд БР-167П,564,source_only,B,pdf198-7-41b873ff6e07-pdf198-7-113; source-reconstruction-v262-br167p,False,
-pdf198-7-50b19625ebc7,AMMUNITION,cannon-ammunition,"3,7 cm Spr.Gr.Patr.40",686,source_only,B,pdf198-7-50b19625ebc7-pdf198-7-101; source-ao-v208-de-sprgr40,True,https://archive.org/details/TM9-1985-3
-pdf198-7-526eeb59849c,AMMUNITION,cannon-ammunition,"3,7 cm Pzgr.",677,source_only,B,pdf198-7-526eeb59849c-pdf198-7-102; search199-c715d185a488a391fa0e-src,True,https://bulletpicker.com/pdf/TM-9-1985-3.pdf
-pdf198-7-609899898578,AMMUNITION,cannon-ammunition,45-мм снаряд БР-243П,564,source_only,B,pdf198-7-609899898578-pdf198-7-114; source-reconstruction-v262-br243p,False,
-pdf198-7-628a634f32c3,AMMUNITION,cannon-ammunition,5 cm Sprgr.38,678,source_only,B,pdf198-7-628a634f32c3-pdf198-7-106; source-reconstruction-v262-sprgr38,False,
-pdf198-7-66f83231acac,AMMUNITION,cannon-ammunition,"76,2-мм снаряд БР-354П",568,source_only,B,pdf198-7-66f83231acac-pdf198-7-116; search199-89a398c56d19ecdae41d-licenseurl; search199-89a398c56d19ecdae41d-src,True,https://creativecommons.org/licenses/by-sa/3.0/
-pdf198-7-689077aa1d46,AMMUNITION,cannon-ammunition,85-мм снаряд БР-365П,564,source_only,B,pdf198-7-689077aa1d46-pdf198-7-117; source-reconstruction-v261-br365p,False,
-pdf198-7-794d5ea50d38,AMMUNITION,cannon-ammunition,57-мм снаряд БР-271,563,source_only,B,pdf198-7-794d5ea50d38-pdf198-7-105; source-reconstruction-v262-br271,False,
-pdf198-7-8f59c8c41e9f,AMMUNITION,cannon-ammunition,"3,7 cm Pzgr.18",679,source_only,B,pdf198-7-8f59c8c41e9f-pdf198-7-103; pdf198-7-8f59c8c41e9f-pdf198-7-104; source-ao-v208-de-pzgr18,True,https://archive.org/details/TM9-1985-3
-pdf198-7-aa42e781bb0d,AMMUNITION,cannon-ammunition,20×99R ШВАК — учебно-практический трассирующий патрон,536,source_only,B,pdf198-7-aa42e781bb0d-pdf198-7-119; source-reconstruction-v263-shvak-pt,False,
-pdf198-7-aab46443f33f,AMMUNITION,cannon-ammunition,20×99R ШВАК — осколочно-зажигательный снаряд,527,source_only,B,pdf198-7-aab46443f33f-pdf198-7-112; source-reconstruction-v261-shvak-hei,False,
-pdf198-7-c33a2014ca99,AMMUNITION,cannon-ammunition,20×99R ШВАК — бронебойно-зажигательный патрон,528,source_only,B,pdf198-7-c33a2014ca99-pdf198-7-118; source-reconstruction-v263-shvak-bz,False,
-pdf198-7-ca1e4b6fd25a,AMMUNITION,cannon-ammunition,57-мм снаряд БР-271П,564,source_only,B,pdf198-7-ca1e4b6fd25a-pdf198-7-115; source-reconstruction-v263-br271p,False,
-pdf198-7-f0bed8f6b923,AMMUNITION,cannon-ammunition,"3,7 cm Spr.Gr.Patr.18 — 37×263B",696,source_only,B,pdf198-7-f0bed8f6b923-pdf198-7-100; pdf198-7-f0bed8f6b923-pdf198-7-99; search199-19297108ee97c5ee8373-src,True,https://bulletpicker.com/pdf/TM-9-1985-3.pdf
 pdf198-school5-dm12b1-charge,AMMUNITION,charges,DM12B1 — подрывная шашка,383,source_only,B,pdf198-school5-dm12b1-charge-school5-1097,False,
 pdf198-school5-dm21a1-charge,AMMUNITION,charges,DM21A1 — подрывная шашка,400,source_only,B,pdf198-school5-dm21a1-charge-school5-1098,False,
 pdf198-school5-dm29-cutting-charge,AMMUNITION,charges,DM29 — режущий кумулятивный заряд,370,source_only,B,pdf198-school5-dm29-cutting-charge-school5-1107,False,
-pdf198-school5-dm31-charge,AMMUNITION,charges,DM31 — подрывной заряд,1246,source_only,B,pdf198-school5-dm31-charge-school5-1148,False,
 pdf198-school5-dm32-charge,AMMUNITION,charges,DM32 — подрывной заряд,354,source_only,B,pdf198-school5-dm32-charge-school5-1100,False,
 pdf198-school5-dm35-cutting-charge,AMMUNITION,charges,DM35 — режущий кумулятивный заряд,369,source_only,B,pdf198-school5-dm35-cutting-charge-school5-1115,False,
 pdf198-school5-dm42-charge,AMMUNITION,charges,DM42 — подрывной заряд,361,source_only,B,pdf198-school5-dm42-charge-school5-1101,False,
 pdf198-school5-dm51-charge,AMMUNITION,charges,DM51 — удлинённый заряд,410,source_only,B,pdf198-school5-dm51-charge-school5-1102,False,
 pdf198-school5-dm61-charge,AMMUNITION,charges,DM61 — удлинённый заряд,392,source_only,B,pdf198-school5-dm61-charge-school5-1105,False,
-pdf198-school5-dm904-charge,AMMUNITION,charges,DM904 — подрывной заряд,1021,source_only,B,pdf198-school5-dm904-charge-school5-1150,False,
 pdf198-school5-dm914-charge,AMMUNITION,charges,DM914 — подрывной заряд,357,source_only,B,pdf198-school5-dm914-charge-school5-1152,False,
 pdf198-school5-m1-military-dynamite,AMMUNITION,charges,M1 Military Dynamite — патрон,390,source_only,B,pdf198-school5-m1-military-dynamite-school5-1042,False,
 pdf198-school5-m183-charge,AMMUNITION,charges,M183 — комплектный подрывной заряд,360,source_only,B,pdf198-school5-m183-charge-school5-1048,False,
-pdf198-school5-m186-charge,AMMUNITION,charges,M186 — катушечный подрывной заряд,1109,source_only,B,pdf198-school5-m186-charge-school5-1035,False,
 pdf198-school5-m1a2-bangalore,AMMUNITION,charges,M1A2 — комплект «Бангалорская торпеда»,380,source_only,B,pdf198-school5-m1a2-bangalore-school5-1053,False,
 pdf198-school5-m2-charge,AMMUNITION,charges,M2 — блочный подрывной заряд,376,source_only,B,pdf198-school5-m2-charge-school5-1025,False,
-pdf198-school5-m3-charge,AMMUNITION,charges,M3 — блочный подрывной заряд,939,source_only,B,pdf198-school5-m3-charge-school5-1027,False,
-pdf198-school5-m37-charge,AMMUNITION,charges,M37 — комплектный подрывной заряд,1365,source_only,B,pdf198-school5-m37-charge-school5-1051,False,
 pdf198-school5-m46-shaped-charge,AMMUNITION,charges,m/46 — кумулятивный заряд,397,source_only,B,pdf198-school5-m46-shaped-charge-school5-1198,False,
-pdf198-school5-mk138-charge,AMMUNITION,charges,MK138 — комплектный подрывной заряд,945,source_only,B,pdf198-school5-mk138-charge-school5-1234,False,
-pdf198-school5-no14-mk1-hayrick,AMMUNITION,charges,№14 Mk1 «Хэрик» — кумулятивный заряд,1139,source_only,B,pdf198-school5-no14-mk1-hayrick-school5-1239,False,
 pdf198-school5-pain-pss-82,AMMUNITION,charges,PAIN 3-PSS-82 — подрывная шашка,371,source_only,B,pdf198-school5-pain-pss-82-school5-1162,False,
 pdf198-school5-pe4-charge,AMMUNITION,charges,P.E.4 — заряд в маркированной обёртке,372,source_only,B,pdf198-school5-pe4-charge-school5-1228,False,
 pdf198-school5-peto-id50-500,AMMUNITION,charges,PETO 500 g ID50 — подрывная шашка,364,source_only,B,pdf198-school5-peto-id50-500-school5-1160,False,
@@ -150,9 +111,6 @@ pdf198-4-cc912d8de19e,AMMUNITION,ignition-tubes,ЗТП-Т,371,source_only,B,pdf1
 demzref-mpem1,AMMUNITION,mine-fuzes,МПЕМ-1,491,source_only,B,demz2026-mpem1,False,
 demzref-mvch62d,AMMUNITION,mine-fuzes,МВЧ-62Д,505,source_only,B,demz2026-mvch62d,False,
 pdf198-4-00a79e947c55,AMMUNITION,mine-fuzes,Взрыватель ВУР-67,389,source_only,B,pdf198-4-00a79e947c55-pdf198-4-43; source-reconstruction-v257-vur67,False,
-pdf198-4-655e9aabb243,AMMUNITION,mine-fuzes,УМП,1438,source_only,B,pdf198-4-655e9aabb243-pdf198-4-61; source-reconstruction-v219-su-ump,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/12/Katalog_Sredstva_inzhenernogo_vooruzhenia_Kniga_1.pdf
-pdf198-4-fe54c2c03bd1,AMMUNITION,mine-fuzes,ЭН,1063,source_only,B,pdf198-4-fe54c2c03bd1-pdf198-4-23; source-reconstruction-v267-en,False,
-pdf198-4-ff81d9300b3f,AMMUNITION,mine-fuzes,ВРМ,1528,source_only,B,pdf198-4-ff81d9300b3f-pdf198-4-26; source-reconstruction-v219-su-vrm,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/12/Katalog_Sredstva_inzhenernogo_vooruzhenia_Kniga_1.pdf
 pdf198-7-1bbc18656887,AMMUNITION,mine-fuzes,B.Z.24 / B.Z.39 / Nb.B.Z.38,697,source_only,B,pdf198-7-1bbc18656887-pdf198-7-196; search199-2bd93057336161f9ff46-src,True,https://stephentaylorhistorian.com/wp-content/uploads/2020/02/catalogofenemyordnancemateriel.pdf
 pdf198-7-1e67a2145b85,AMMUNITION,mine-fuzes,КД-8А / КД-8М — учебные исполнения,522,source_only,B,pdf198-7-1e67a2145b85-pdf198-7-203; source-reconstruction-v263-kd8,False,
 pdf198-7-6a26985a8906,AMMUNITION,mine-fuzes,Chemischer Zeitzünder,691,source_only,B,pdf198-7-6a26985a8906-pdf198-7-201; source-photo-v206-p7-6a26985a8906-5,True,https://commons.wikimedia.org/wiki/File:Chemischer.Bleistift.Zeitzuender.jpg
@@ -331,8 +289,6 @@ pdf198-7-6cfc14f4123e,AMMUNITION,small-arms-ammunition,"БЗ — историч�
 pdf198-7-b21233d7b443,AMMUNITION,small-arms-ammunition,"7,62×25 ТТ — исторические патроны",507,source_only,B,pdf198-7-b21233d7b443-pdf198-7-126; search199-55572bccc9ad328eddf3-licenseurl; search199-55572bccc9ad328eddf3-src,True,https://creativecommons.org/publicdomain/mark/1.0/
 pdf198-7-ebcc8c6ca3fc,AMMUNITION,small-arms-ammunition,8-мм зажигательная пуля Ph (Франция),570,source_only,B,pdf198-7-ebcc8c6ca3fc-pdf198-7-131,False,
 pdf198-school4-sd1,AMMUNITION,submunitions,SD-1 — исторический суббоеприпас,443,source_only,B,pdf198-school4-sd1-school4-258,False,
-pdf198-school5-ao-1sch,AMMUNITION,submunitions,АО-1СЧ,689,source_only,B,pdf198-school5-ao-1sch-school5-87,False,
-pdf198-school5-ao-2-5rt,AMMUNITION,submunitions,"АО-2,5РТ",771,source_only,B,pdf198-school5-ao-2-5rt-school5-105,False,
 atlas-10mo,AMMUNITION,target-sensors-boards,10МО и 10МО-ЗД,972,source_only,legacy,source-atlas-10mo,False,
 atlas-1k20,AMMUNITION,target-sensors-boards,1К20,867,source_only,legacy,source-atlas-1k20,False,
 atlas-3k15,AMMUNITION,target-sensors-boards,3К15,896,source_only,legacy,source-atlas-3k15,False,
@@ -570,7 +526,6 @@ handbookref-zb-1200m,AMMUNITION,uav-drop-munitions,ЗБ-1200М,744,source_only,B
 handbookref-zb-1500,AMMUNITION,uav-drop-munitions,ЗБ-1500,685,source_only,B,handbookref-zb-1500-handbook,False,
 handbookref-zb-2000,AMMUNITION,uav-drop-munitions,ЗБ-2000,676,source_only,B,handbookref-zb-2000-handbook,False,
 handbookref-zb-2500,AMMUNITION,uav-drop-munitions,ЗБ-2500,691,source_only,B,handbookref-zb-2500-handbook,False,
-handbookref-zb-500,AMMUNITION,uav-drop-munitions,ЗБ-500,1107,source_only,B,handbookref-zb-500-handbook,False,
 handbookref-zb-700,AMMUNITION,uav-drop-munitions,ЗБ-700,701,source_only,B,handbookref-zb-700-handbook,False,
 handbookref-zb-700m,AMMUNITION,uav-drop-munitions,ЗБ-700М,725,source_only,B,handbookref-zb-700m-handbook,False,
 uavref-ibm-02,AMMUNITION,uav-drop-munitions,"ИБМ-0,2",399,source_only,B,uavref-ibm-02-catalog; uavref-ibm-02-demz-country,True,https://kam.lt/en/ukraines-demz-defence-industry-company-agreed-to-build-an-ammunition-factory-in-lithuania-creating-up-to-450-jobs/
