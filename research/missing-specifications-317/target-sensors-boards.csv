@@ -20,9 +20,7 @@ atlas-dak,AMMUNITION,target-sensors-boards,ДАК — неоднозначная
 atlas-darts,AMMUNITION,target-sensors-boards,ДАРТС / Чека 2.06 — подпись и маркировка,594,source_only,legacy,source-atlas-darts,False,
 atlas-dim,AMMUNITION,target-sensors-boards,DIM-01A,589,source_only,legacy,source-atlas-dim,False,
 atlas-doorlock,AMMUNITION,target-sensors-boards,DOORLOCK — версия 2.0 по подписи атласа,924,source_only,legacy,source-atlas-doorlock,False,
-atlas-dss,AMMUNITION,target-sensors-boards,DSS K2,876,source_only,legacy,source-atlas-dss,False,
 atlas-epbm,AMMUNITION,target-sensors-boards,ЕПБМ — версии исполнения,1259,source_only,legacy,source-atlas-epbm,False,
-atlas-ezhuk,AMMUNITION,target-sensors-boards,E.Zhuk — версия 3.0 по подписи атласа,903,source_only,legacy,source-atlas-ezhuk,False,
 atlas-fcat135,AMMUNITION,target-sensors-boards,FCAT 135 v1 — версия по подписи атласа,922,source_only,legacy,source-atlas-fcat135,False,
 atlas-firestarter,AMMUNITION,target-sensors-boards,FIRESTARTER — варианты маркировки,1151,source_only,legacy,source-atlas-firestarter,False,
 atlas-flash,AMMUNITION,target-sensors-boards,"Flash — версии 2.3, 3.1, 3.2, 3.6",1000,source_only,legacy,source-atlas-flash,False,
@@ -32,14 +30,12 @@ atlas-hiliaka,AMMUNITION,target-sensors-boards,Хиляка — версия v3.
 atlas-hx1,AMMUNITION,target-sensors-boards,HX-1,890,source_only,legacy,source-atlas-hx1,False,
 atlas-icarus,AMMUNITION,target-sensors-boards,ICARUS / ІКАР,962,source_only,legacy,source-atlas-icarus,False,
 atlas-iv001,AMMUNITION,target-sensors-boards,ИВ 001 — подпись атласа,924,source_only,legacy,source-atlas-iv001,False,
-atlas-kherson,AMMUNITION,target-sensors-boards,Херсон v1 — версия по подписи атласа,898,source_only,legacy,source-atlas-kherson,False,
 atlas-kraplia,AMMUNITION,target-sensors-boards,Крапля / Крапля-2,1013,source_only,legacy,source-atlas-kraplia,False,
 atlas-krkn,AMMUNITION,target-sensors-boards,KRKN,926,source_only,legacy,source-atlas-krkn,False,
 atlas-mishka,AMMUNITION,target-sensors-boards,Мишка / Мішка — название в справочнике Muninn,977,source_only,legacy,source-atlas-mishka; source-atlas-mishka-muninn,True,https://muninn-uxo.com/dovidnyk/item/mishka/
 atlas-mov,AMMUNITION,target-sensors-boards,MOV — версия V4.1,803,source_only,legacy,source-atlas-mov,False,
 atlas-mpu,AMMUNITION,target-sensors-boards,МПУ — подпись атласа,986,source_only,legacy,source-atlas-mpu,False,
 atlas-oko,AMMUNITION,target-sensors-boards,"ОКО — M1, M3, M4",1083,source_only,legacy,source-atlas-oko,False,
-atlas-ork,AMMUNITION,target-sensors-boards,ORK — версии V1–V4,1074,source_only,legacy,source-atlas-ork,False,
 atlas-peterpan,AMMUNITION,target-sensors-boards,"PeterPan — версии 5, 7 и 9.1",909,source_only,legacy,source-atlas-peterpan,False,
 atlas-piu,AMMUNITION,target-sensors-boards,ПИУ-1 и ПИУ-1М,1297,source_only,legacy,source-atlas-piu; source-atlas-piu-muninn,True,https://muninn-uxo.com/dovidnyk/item/pyu-1pyu-1m-plata-initsiatsiyi-universalna/
 atlas-piu-pvo,AMMUNITION,target-sensors-boards,ПИУ-ПВО / ПИМ-ПВО — подпись и маркировка,862,source_only,legacy,source-atlas-pim-pvo-muninn; source-atlas-piu-pvo,True,https://muninn-uxo.com/dovidnyk/item/pim-ppo-pym-pvo/
