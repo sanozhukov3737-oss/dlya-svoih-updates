@@ -3,7 +3,7 @@
 
 catalog 303 shipped with 1067 cards that had no «Характеристики» section. Two batches then
 filled nine of them from sources the cards already cited, so the list has to be recounted. This
-script writes research/missing-specifications-313/ with the same columns and the same grouping
+script writes research/missing-specifications-314/ with the same columns and the same grouping
 as the 303 package, plus a README that records what was closed and by which source.
 """
 import csv
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / 'content/catalog.json'
-OUT = ROOT / 'research/missing-specifications-313'
+OUT = ROOT / 'research/missing-specifications-314'
 BOM = 'utf-8-sig'
 COLUMNS = ['cardId', 'section', 'category', 'title', 'bodyChars', 'contentStatus',
            'sourceGrade', 'sources', 'hasUrl', 'firstUrl']
@@ -79,8 +79,8 @@ def main():
     print('без характеристик', len(rows), '(было 1067)')
     print('групп', len(groups))
     print('закрыто в 304—305:', len(CLOSED))
-    lines = ['# Карточки без раздела «Характеристики» — состояние после каталога 313', '',
-             'Было 1067 (каталог 303). Закрыто 168 карточек в 304—313, осталось '
+    lines = ['# Карточки без раздела «Характеристики» — состояние после каталога 314', '',
+             'Было 1067 (каталог 303). Закрыто 192 карточки в 304—314, осталось '
              + str(len(rows)) + '.', '',
              '## Что закрыто в 304—305 и по какому источнику', '']
     for card_id, note in CLOSED.items():
