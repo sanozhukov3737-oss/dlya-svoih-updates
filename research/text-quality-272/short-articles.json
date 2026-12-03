@@ -1,62 +1,6 @@
 {
   "generatedAt": "2026-12-01",
-  "catalogVersion": 302,
+  "catalogVersion": 303,
   "note": "Bodies are shorter than the audit threshold. Expanding them needs the source text; no content was invented.",
-  "cards": [
-    {
-      "cardId": "handbookref-vofbch-2-5",
-      "title": "ВОФБЧ-2.5",
-      "characters": 255,
-      "categoryId": "uav-warheads",
-      "sources": [
-        "handbookref-vofbch-2-5-handbook"
-      ]
-    },
-    {
-      "cardId": "handbookref-moa-45-9",
-      "title": "МОА 45/9",
-      "characters": 233,
-      "categoryId": "uav-drop-munitions",
-      "sources": [
-        "handbookref-moa-45-9-handbook"
-      ]
-    },
-    {
-      "cardId": "handbookref-moa-45-13",
-      "title": "МОА 45/13",
-      "characters": 235,
-      "categoryId": "uav-drop-munitions",
-      "sources": [
-        "handbookref-moa-45-13-handbook"
-      ]
-    },
-    {
-      "cardId": "handbookref-moa-60-9",
-      "title": "МОА 60/9",
-      "characters": 233,
-      "categoryId": "uav-drop-munitions",
-      "sources": [
-        "handbookref-moa-60-9-handbook"
-      ]
-    },
-    {
-      "cardId": "handbookref-moa-60-13",
-      "title": "МОА 60/13",
-      "characters": 235,
-      "categoryId": "uav-drop-munitions",
-      "sources": [
-        "handbookref-moa-60-13-fpv-labelled-exterior-source",
-        "handbookref-moa-60-13-handbook"
-      ]
-    },
-    {
-      "cardId": "pdf198-school5-b-13l1",
-      "title": "Б-13Л1",
-      "characters": 281,
-      "categoryId": "air-munitions",
-      "sources": [
-        "pdf198-school5-b-13l1-school5-208"
-      ]
-    }
-  ]
+  "cards": []
 }
