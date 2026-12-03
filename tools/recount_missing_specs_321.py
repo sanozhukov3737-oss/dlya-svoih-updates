@@ -3,7 +3,7 @@
 
 catalog 303 shipped with 1067 cards that had no «Характеристики» section. Two batches then
 filled nine of them from sources the cards already cited, so the list has to be recounted. This
-script writes research/missing-specifications-320/ with the same columns and the same grouping
+script writes research/missing-specifications-321/ with the same columns and the same grouping
 as the 303 package, plus a README that records what was closed and by which source.
 """
 import csv
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / 'content/catalog.json'
-OUT = ROOT / 'research/missing-specifications-320'
+OUT = ROOT / 'research/missing-specifications-321'
 BOM = 'utf-8-sig'
 COLUMNS = ['cardId', 'section', 'category', 'title', 'bodyChars', 'contentStatus',
            'sourceGrade', 'sources', 'hasUrl', 'firstUrl']
@@ -79,8 +79,8 @@ def main():
     print('без характеристик', len(rows), '(было 1067)')
     print('групп', len(groups))
     print('закрыто в 304—305:', len(CLOSED))
-    lines = ['# Карточки без раздела «Характеристики» — состояние после каталога 320', '',
-             'Было 1067 (каталог 303). Закрыто 230 карточек в 304—320, осталось '
+    lines = ['# Карточки без раздела «Характеристики» — состояние после каталога 321', '',
+             'Было 1067 (каталог 303). Закрыто 262 карточки в 304—321, осталось '
              + str(len(rows)) + '.', '',
              '## Что закрыто в 304—305 и по какому источнику', '']
     for card_id, note in CLOSED.items():
@@ -104,7 +104,12 @@ def main():
               'Две карточки `grenades` — РГД-5Е и РГО-Ф1-Д — опираются только на каталог ДЕМЗ;',
               'этого файла нет ни в репозитории, ни у владельца проекта, поэтому обе остаются',
               'без раздела «Характеристики»: переносить на них данные базовых РГД-5 и Ф-1',
-              'нельзя, это другие исполнения.', '']
+              'нельзя, это другие исполнения.', '',
+              'Группа `artillery-fuzes` (55 карточек) закрыта почти вся: 21 карточка в',
+              'каталоге 320 по «Классификатору боеприпасов» и ещё 32 в каталоге 321 по листам',
+              '«Сборки Евгения Кравченко». Осталось две: 9Э272 опирается на GICHD, чей файл не',
+              'разобран, и карточка «No.69», у которой лист 161 источника на самом деле',
+              'описывает немецкий Z69 — переименование карточки требует решения владельца.', '']
     lines += ['Числа взяты из самого каталога; ни одна карточка не получила',
               'характеристик, которых нет в её источниках.', '',
               '## Почему БПЛА так не закрыть', '',
