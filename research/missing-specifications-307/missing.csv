@@ -179,7 +179,6 @@ pdf198-7-de8ca9e0f0b6,AMMUNITION,grenade-fuzes,BR-24/22 — бельгийски
 demzref-rgd5e,AMMUNITION,grenades,РГД-5Е,508,source_only,B,demz2026-rgd5e,False,
 demzref-rgo-f1-d,AMMUNITION,grenades,РГО-Ф1-Д,483,source_only,B,demz2026-rgo-f1-d,False,
 ordnance-v27-vog-25m-polevaya-aviatsionnaya-peredelka,AMMUNITION,grenades,ВОГ-25М — полевая авиационная переделка,754,source_only,A,ordnance-v27-vog-25m-polevaya-aviatsionnaya-peredelka-source-0; photo-v153-3d14ab17d1369f58-source,True,https://www.gichd.org/publications-resources/publications-and-reports/explosive-ordnance-guide-for-ukraine-third-edition/
-pdf198-1-2655c9aa0fb3,AMMUNITION,grenades,ВОГ-25П,366,source_only,B,pdf198-1-2655c9aa0fb3-pdf198-1-1,False,
 pdf198-3-57d6853cdd15,AMMUNITION,grenades,M72 (Бельгия),628,source_only,B,pdf198-3-57d6853cdd15-pdf198-3-3,False,
 pdf198-3-596321cdcd1e,AMMUNITION,grenades,GHO-2,621,source_only,B,pdf198-3-596321cdcd1e-pdf198-3-15,False,
 pdf198-3-799660b8f4c2,AMMUNITION,grenades,F1 (Австралия),631,source_only,B,pdf198-3-799660b8f4c2-pdf198-3-2,False,
@@ -189,46 +188,13 @@ pdf198-3-b50891b9a788,AMMUNITION,grenades,BR-M75,630,source_only,B,pdf198-3-b508
 pdf198-3-bd3d0fb59bf4,AMMUNITION,grenades,GHD-1,621,source_only,B,pdf198-3-bd3d0fb59bf4-pdf198-3-12,False,
 pdf198-3-dc908614efb8,AMMUNITION,grenades,Håndgranat M/54,628,source_only,B,pdf198-3-dc908614efb8-pdf198-3-4,False,
 pdf198-3-f8e2441edc1d,AMMUNITION,grenades,GHO-1,621,source_only,B,pdf198-3-f8e2441edc1d-pdf198-3-14; pdf198-3-f8e2441edc1d-school3-11-p1-f0,False,
-pdf198-7-01d11624a21b,AMMUNITION,grenades,Ружейная граната Мгеброва,491,source_only,B,pdf198-7-01d11624a21b-pdf198-7-45; source-reconstruction-v261-mgebrov,False,
 pdf198-7-0cd9bcf0b218,AMMUNITION,grenades,Термитная граната Рдултовского обр. 1914 г.,509,source_only,B,pdf198-7-0cd9bcf0b218-pdf198-7-30; source-reconstruction-v261-rdultovsky,False,
-pdf198-7-1311a7594a28,AMMUNITION,grenades,M1932 — финская универсальная граната,686,source_only,B,pdf198-7-1311a7594a28-pdf198-7-6; source-ao-v209-fi-m32-grenade,True,https://www.jaegerplatoon.net/GRENADES2.htm
 pdf198-7-1fc9387e7f88,AMMUNITION,grenades,РГУ-38 Дьяконова,482,source_only,B,pdf198-7-1fc9387e7f88-pdf198-7-28; source-reconstruction-v223-07-rgu38,True,https://www.lexpev.nl/grenades/soviet-russia/rgu-38.html
-pdf198-7-233d56c6ca31,AMMUNITION,grenades,Gewehr-Sprenggranate,668,source_only,B,pdf198-7-233d56c6ca31-pdf198-7-38; search199-f58b50f775631ee87c10-licenseurl; search199-f58b50f775631ee87c10-src,True,https://creativecommons.org/publicdomain/mark/1.0/
-pdf198-7-24c64848b7ea,AMMUNITION,grenades,ВПГС-41,473,source_only,B,pdf198-7-24c64848b7ea-pdf198-7-41; source-reconstruction-v255-vpgs41,True,https://www.imfdb.org/wiki/VPGS-41
-pdf198-7-32690c5f2e93,AMMUNITION,grenades,Z-23,650,source_only,B,pdf198-7-32690c5f2e93-pdf198-7-21; source-reconstruction-v261-z23,False,
-pdf198-7-326ef791fe67,AMMUNITION,grenades,RG-34 / M34,659,source_only,B,pdf198-7-326ef791fe67-pdf198-7-11; source-reconstruction-v254-rg34,True,https://ordnance.info/?product=rg-34
 pdf198-7-36b03f7f8aac,AMMUNITION,grenades,Wurfgranatpatrone 326 LP — вариант 2,684,source_only,B,pdf198-7-36b03f7f8aac-pdf198-7-49; source-reconstruction-v261-wurf326v2,False,
-pdf198-7-3766fdb6fa42,AMMUNITION,grenades,Stielhandgranate 43,667,source_only,B,pdf198-7-3766fdb6fa42-pdf198-7-12; search199-d8284d26019eb15da998-licenseurl; search199-d8284d26019eb15da998-src,True,https://creativecommons.org/licenses/by-sa/4.0/
-pdf198-7-44dc84431582,AMMUNITION,grenades,Eihandgranate 39,482,source_only,B,pdf198-7-44dc84431582-pdf198-7-4; search199-f5e5e513b2041c9a5734-src,True,"https://commons.wikimedia.org/wiki/File:Eihandgranate_39,_Musée_de_la_Bataille_des_Ardennes.JPG"
-pdf198-7-453ba1f1652b,AMMUNITION,grenades,РПГ-41,472,source_only,B,pdf198-7-453ba1f1652b-pdf198-7-19; source-reconstruction-v255-rpg41,True,https://blokadamus.ru/2024/08/12/ленинградку-ворошиловский-килог/
-pdf198-7-5b5e7b472212,AMMUNITION,grenades,ВКГ-41,472,source_only,B,pdf198-7-5b5e7b472212-pdf198-7-47; source-reconstruction-v268-vkg41,False,
-pdf198-7-5e83d9ab7d17,AMMUNITION,grenades,Шомпольная граната к 8-линейному гранатомёту обр. 1914 г.,523,source_only,B,pdf198-7-5e83d9ab7d17-pdf198-7-43; source-reconstruction-v262-rshg1914,False,
 pdf198-7-69a5249f4173,AMMUNITION,grenades,РГУ — историческая граната ударного действия,510,source_only,B,pdf198-7-69a5249f4173-pdf198-7-17; source-reconstruction-v262-rgu,False,
-pdf198-7-6a20522d2ef6,AMMUNITION,grenades,РГД-33,472,source_only,B,pdf198-7-6a20522d2ef6-pdf198-7-27; search199-a06cca4490fc9a521a98-licenseurl; search199-a06cca4490fc9a521a98-src; search199-c2958d0ad48bf02992b7-licenseurl; search199-c2958d0ad48bf02992b7-src,True,https://creativecommons.org/publicdomain/mark/1.0/
-pdf198-7-6abca64f1178,AMMUNITION,grenades,Практическая граната к мортирке Дьяконова,507,source_only,B,pdf198-7-6abca64f1178-pdf198-7-34; source-reconstruction-v261-dyakonov-practice,False,
-pdf198-7-6fad599b4e1a,AMMUNITION,grenades,Grosse Gewehr-Panzergranate,675,source_only,B,pdf198-7-6fad599b4e1a-pdf198-7-44; search199-3195d770945a2d23ec68-licenseurl; search199-3195d770945a2d23ec68-src,True,https://creativecommons.org/publicdomain/mark/1.0/
 pdf198-7-72d7ebb77f68,AMMUNITION,grenades,РГУ-39,472,source_only,B,pdf198-7-72d7ebb77f68-pdf198-7-16; source-reconstruction-v261-rgu39,False,
-pdf198-7-780caa4a776c,AMMUNITION,grenades,Ружейная граната Дьяконова,492,source_only,B,pdf198-7-780caa4a776c-pdf198-7-33; source-photo-v201-p7-780caa4a776c-10,True,https://commons.wikimedia.org/wiki/File:Rifle_grenade_launcher_Mosin-Nagant_2.JPG
-pdf198-7-8655eec0ab78,AMMUNITION,grenades,Wurfgranatpatrone 326 LP,672,source_only,B,pdf198-7-8655eec0ab78-pdf198-7-50; source-ao-v208-de-wurf326,True,https://archive.org/details/TME-30-4511945
-pdf198-7-913e49920f33,AMMUNITION,grenades,Ружейная граната Чиликина — Кравцова обр. 1916 г.,515,source_only,B,pdf198-7-913e49920f33-pdf198-7-40; source-reconstruction-v261-chilikin,False,
-pdf198-7-a1e311f42298,AMMUNITION,grenades,РПГ-40,472,source_only,B,pdf198-7-a1e311f42298-pdf198-7-29; search199-6c14d686296516e33c42-licenseurl; search199-6c14d686296516e33c42-src,True,https://creativecommons.org/licenses/by-sa/4.0/
 pdf198-7-a6911a4f9c01,AMMUNITION,grenades,Экспериментальная граната Воронина,500,source_only,B,pdf198-7-a6911a4f9c01-pdf198-7-8; source-reconstruction-v261-voronin,False,
-pdf198-7-ac0757a19470,AMMUNITION,grenades,Haft-H3,655,source_only,B,pdf198-7-ac0757a19470-pdf198-7-23; search199-4c85eda0cd8b81a32a44-licenseurl; search199-4c85eda0cd8b81a32a44-src,True,https://creativecommons.org/licenses/by-sa/3.0/
-pdf198-7-b615089c4d4a,AMMUNITION,grenades,57-Г-73 (экспериментальная граната),501,source_only,B,pdf198-7-b615089c4d4a-pdf198-7-7; source-reconstruction-v261-g57,False,
 pdf198-7-bea9c7011f3e,AMMUNITION,grenades,РГУ-40 (разработка НИИ-6),491,source_only,B,pdf198-7-bea9c7011f3e-pdf198-7-13; source-reconstruction-v261-rgu40,False,
-pdf198-7-c034d6b21b0a,AMMUNITION,grenades,Сферическая граната к 8-линейному гранатомёту обр. 1914 г.,524,source_only,B,pdf198-7-c034d6b21b0a-pdf198-7-42; source-reconstruction-v261-spherical1914,False,
-pdf198-7-c23b45f8ab93,AMMUNITION,grenades,Nebelhandgranate 39 — вариант с Bz.E.39,687,source_only,B,pdf198-7-c23b45f8ab93-pdf198-7-26; source-photo-v201-p7-c23b45f8ab93-7; source-photo-v201-p7-c23b45f8ab93-8; source-photo-v201-p7-c23b45f8ab93-9,True,"https://commons.wikimedia.org/wiki/File:H._Dv._211-2,_Nebelhandgranate_39.png"
-pdf198-7-cab7be380fc5,AMMUNITION,grenades,Stielhandgranate 24,667,source_only,B,pdf198-7-cab7be380fc5-pdf198-7-9; search199-7b9889d2e83639db505f-licenseurl; search199-7b9889d2e83639db505f-src,True,https://creativecommons.org/licenses/by-sa/2.0/
-pdf198-7-d2b98c78defd,AMMUNITION,grenades,Дневная сигнальная граната Дьяконова,502,source_only,B,pdf198-7-d2b98c78defd-pdf198-7-35; source-reconstruction-v261-dyakonov-day,False,
-pdf198-7-d59422753d9a,AMMUNITION,grenades,"Haft-H3,5 (UB) — практическое исполнение",688,source_only,B,pdf198-7-d59422753d9a-pdf198-7-22; source-reconstruction-v268-haft35,False,
-pdf198-7-e06f74d0ccf5,AMMUNITION,grenades,РПГ-41ВК — «Ворошиловский килограмм»,502,source_only,B,pdf198-7-e06f74d0ccf5-pdf198-7-20; source-reconstruction-v255-rpg41vk,True,https://blokadamus.ru/2024/08/12/ленинградку-ворошиловский-килог/
-pdf198-7-e66b7b480cc4,AMMUNITION,grenades,РГ-41,471,source_only,B,pdf198-7-e66b7b480cc4-pdf198-7-14; search199-49750c954904332b0789-licenseurl; search199-49750c954904332b0789-src,True,https://creativecommons.org/publicdomain/mark/1.0/
-pdf198-7-eab1a3bf289c,AMMUNITION,grenades,Ночная сигнальная граната Дьяконова,501,source_only,B,pdf198-7-eab1a3bf289c-pdf198-7-36; source-reconstruction-v261-dyakonov-night,False,
-pdf198-7-eca193c7c285,AMMUNITION,grenades,Ружейная граната Карнаухова — Павловского — Сегаля,516,source_only,B,pdf198-7-eca193c7c285-pdf198-7-39; source-reconstruction-v270-karnauhova,False,
-pdf198-7-f24ce8db4d5f,AMMUNITION,grenades,Gewehr-Panzergranate,668,source_only,B,pdf198-7-f24ce8db4d5f-pdf198-7-37; search199-3f808752c306f858d726-licenseurl; search199-3f808752c306f858d726-src,True,https://creativecommons.org/publicdomain/mark/1.0/
-pdf198-7-f606440d1ed5,AMMUNITION,grenades,Цилиндрическая ружейная граната обр. 1915 г.,510,source_only,B,pdf198-7-f606440d1ed5-pdf198-7-46; source-reconstruction-v263-rg1915,False,
-pdf198-7-f7119ceca112,AMMUNITION,grenades,РГ-42,471,source_only,B,pdf198-7-f7119ceca112-pdf198-7-15; search199-78df62e3f657d3f3de89-licenseurl; search199-78df62e3f657d3f3de89-src,True,https://creativecommons.org/publicdomain/zero/1.0/
-pdf198-7-f8b8ebea56df,AMMUNITION,grenades,Nebelhandgranate 39,667,source_only,B,pdf198-7-f8b8ebea56df-pdf198-7-10; search199-b277a57904dfca21efa8-licenseurl; search199-b277a57904dfca21efa8-src,True,https://creativecommons.org/licenses/by-sa/2.0/
 pdf198-7-f9079e07f315,AMMUNITION,grenades,РОГ-43,472,source_only,B,pdf198-7-f9079e07f315-pdf198-7-18; source-reconstruction-v255-rpg43,True,https://ordnance.info/?product=rpg-43
 eng-pdf-v7-101,AMMUNITION,ied,Пряник,918,source_only,legacy,eng-pdf-v7-101-school5-289; reference-v7-100-minley,False,
 eng-pdf-v7-102,AMMUNITION,ied,Эклер,898,source_only,legacy,reference-v7-101-minley,False,

@@ -3,7 +3,7 @@
 
 catalog 303 shipped with 1067 cards that had no «Характеристики» section. Two batches then
 filled nine of them from sources the cards already cited, so the list has to be recounted. This
-script writes research/missing-specifications-306/ with the same columns and the same grouping
+script writes research/missing-specifications-307/ with the same columns and the same grouping
 as the 303 package, plus a README that records what was closed and by which source.
 """
 import csv
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / 'content/catalog.json'
-OUT = ROOT / 'research/missing-specifications-306'
+OUT = ROOT / 'research/missing-specifications-307'
 BOM = 'utf-8-sig'
 COLUMNS = ['cardId', 'section', 'category', 'title', 'bodyChars', 'contentStatus',
            'sourceGrade', 'sources', 'hasUrl', 'firstUrl']
@@ -79,8 +79,9 @@ def main():
     print('без характеристик', len(rows), '(было 1067)')
     print('групп', len(groups))
     print('закрыто в 304—305:', len(CLOSED))
-    lines = ['# Карточки без раздела «Характеристики» — состояние после каталога 306', '',
-             'Было 1067 (каталог 303). Закрыто 40 карточек, осталось ' + str(len(rows)) + '.', '',
+    lines = ['# Карточки без раздела «Характеристики» — состояние после каталога 307', '',
+             'Было 1067 (каталог 303). Закрыто 75 карточек в 304—307, осталось '
+             + str(len(rows)) + '.', '',
              '## Что закрыто в 304—305 и по какому источнику', '']
     for card_id, note in CLOSED.items():
         lines.append('- `' + card_id + '` — ' + note)
@@ -92,7 +93,13 @@ def main():
         lines.append('| `' + part + '` | ' + str(count) + ' | ' + str(with_url) + ' |')
     lines += ['', 'Ещё 31 карточка закрыта в каталоге 306 по «Классификатору боеприпасов»,',
               '«Информационно-справочному материалу 2025» и «Гранатомётам РФ»; отчёт о разборе —',
-              'в `research/classifier-306/review.md`.', '']
+              'в `research/classifier-306/review.md`.', '',
+              'Ещё 34 карточки группы `grenades` закрыты в каталоге 307: 33 по страницам',
+              '«Сборки Евгения Кравченко», одна по листу «ВОГ-25П для школы». Числа переписаны',
+              'с указанных в карточках страниц. Восемь карточек-прототипов остались без',
+              'характеристик: на их листах только чертёж и нумерация деталей, цифр нет.', '',
+              'Девять карточек `grenades` опираются на «Иностранные гранаты в зоне сво.pdf»,',
+              'две — на каталог ДЕМЗ; этих файлов в репозитории нет, поэтому они не заполнялись.', '']
     lines += ['Числа взяты из самого каталога; ни одна карточка не получила',
               'характеристик, которых нет в её источниках.', '',
               '## Почему БПЛА так не закрыть', '',

@@ -1,0 +1,21 @@
+﻿cardId,section,category,title,bodyChars,contentStatus,sourceGrade,sources,hasUrl,firstUrl
+demzref-rgd5e,AMMUNITION,grenades,РГД-5Е,508,source_only,B,demz2026-rgd5e,False,
+demzref-rgo-f1-d,AMMUNITION,grenades,РГО-Ф1-Д,483,source_only,B,demz2026-rgo-f1-d,False,
+ordnance-v27-vog-25m-polevaya-aviatsionnaya-peredelka,AMMUNITION,grenades,ВОГ-25М — полевая авиационная переделка,754,source_only,A,ordnance-v27-vog-25m-polevaya-aviatsionnaya-peredelka-source-0; photo-v153-3d14ab17d1369f58-source,True,https://www.gichd.org/publications-resources/publications-and-reports/explosive-ordnance-guide-for-ukraine-third-edition/
+pdf198-3-57d6853cdd15,AMMUNITION,grenades,M72 (Бельгия),628,source_only,B,pdf198-3-57d6853cdd15-pdf198-3-3,False,
+pdf198-3-596321cdcd1e,AMMUNITION,grenades,GHO-2,621,source_only,B,pdf198-3-596321cdcd1e-pdf198-3-15,False,
+pdf198-3-799660b8f4c2,AMMUNITION,grenades,F1 (Австралия),631,source_only,B,pdf198-3-799660b8f4c2-pdf198-3-2,False,
+pdf198-3-994dfdc4f0a5,AMMUNITION,grenades,M50 (Финляндия),632,source_only,B,pdf198-3-994dfdc4f0a5-pdf198-3-7,False,
+pdf198-3-aad3b0a0593b,AMMUNITION,grenades,GHD-2,621,source_only,B,pdf198-3-aad3b0a0593b-pdf198-3-13,False,
+pdf198-3-b50891b9a788,AMMUNITION,grenades,BR-M75,630,source_only,B,pdf198-3-b50891b9a788-pdf198-3-11,False,
+pdf198-3-bd3d0fb59bf4,AMMUNITION,grenades,GHD-1,621,source_only,B,pdf198-3-bd3d0fb59bf4-pdf198-3-12,False,
+pdf198-3-dc908614efb8,AMMUNITION,grenades,Håndgranat M/54,628,source_only,B,pdf198-3-dc908614efb8-pdf198-3-4,False,
+pdf198-3-f8e2441edc1d,AMMUNITION,grenades,GHO-1,621,source_only,B,pdf198-3-f8e2441edc1d-pdf198-3-14; pdf198-3-f8e2441edc1d-school3-11-p1-f0,False,
+pdf198-7-0cd9bcf0b218,AMMUNITION,grenades,Термитная граната Рдултовского обр. 1914 г.,509,source_only,B,pdf198-7-0cd9bcf0b218-pdf198-7-30; source-reconstruction-v261-rdultovsky,False,
+pdf198-7-1fc9387e7f88,AMMUNITION,grenades,РГУ-38 Дьяконова,482,source_only,B,pdf198-7-1fc9387e7f88-pdf198-7-28; source-reconstruction-v223-07-rgu38,True,https://www.lexpev.nl/grenades/soviet-russia/rgu-38.html
+pdf198-7-36b03f7f8aac,AMMUNITION,grenades,Wurfgranatpatrone 326 LP — вариант 2,684,source_only,B,pdf198-7-36b03f7f8aac-pdf198-7-49; source-reconstruction-v261-wurf326v2,False,
+pdf198-7-69a5249f4173,AMMUNITION,grenades,РГУ — историческая граната ударного действия,510,source_only,B,pdf198-7-69a5249f4173-pdf198-7-17; source-reconstruction-v262-rgu,False,
+pdf198-7-72d7ebb77f68,AMMUNITION,grenades,РГУ-39,472,source_only,B,pdf198-7-72d7ebb77f68-pdf198-7-16; source-reconstruction-v261-rgu39,False,
+pdf198-7-a6911a4f9c01,AMMUNITION,grenades,Экспериментальная граната Воронина,500,source_only,B,pdf198-7-a6911a4f9c01-pdf198-7-8; source-reconstruction-v261-voronin,False,
+pdf198-7-bea9c7011f3e,AMMUNITION,grenades,РГУ-40 (разработка НИИ-6),491,source_only,B,pdf198-7-bea9c7011f3e-pdf198-7-13; source-reconstruction-v261-rgu40,False,
+pdf198-7-f9079e07f315,AMMUNITION,grenades,РОГ-43,472,source_only,B,pdf198-7-f9079e07f315-pdf198-7-18; source-reconstruction-v255-rpg43,True,https://ordnance.info/?product=rpg-43
