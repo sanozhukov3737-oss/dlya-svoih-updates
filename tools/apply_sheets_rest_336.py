@@ -565,11 +565,12 @@ def main():
         raise RuntimeError('В карточке %s неожиданный заголовок: %s' % (RENAME, renamed['title']))
     renamed['title'] = NEW_TITLE
     renamed['summary'] = NEW_SUMMARY
-    if OLD_LEAD not in renamed['body']:
+    if OLD_LEAD in renamed['body']:
+        renamed['body'] = renamed['body'].replace(OLD_LEAD, NEW_LEAD, 1)
+    elif NEW_LEAD not in renamed['body']:
         raise RuntimeError('В карточке %s нет ожидаемой первой строки описания' % RENAME)
-    renamed['body'] = renamed['body'].replace(OLD_LEAD, NEW_LEAD, 1)
-    renamed['tags'] = [NEW_TITLE] + [tag for tag in renamed['tags']
-                                     if tag not in (OLD_TITLE,)]
+    renamed['tags'] = list(dict.fromkeys(
+        [NEW_TITLE] + [tag for tag in renamed['tags'] if tag != OLD_TITLE]))
     renamed['thumbnailPath'] = None
     dropped = [image for image in renamed['images'] if image['id'] in DROP_IMAGES]
     renamed['images'] = [image for image in renamed['images']
