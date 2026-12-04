@@ -1,0 +1,15 @@
+﻿cardId,section,category,title,bodyChars,contentStatus,sourceGrade,sources,hasUrl,firstUrl
+demzref-mpem1,AMMUNITION,mine-fuzes,МПЕМ-1,491,source_only,B,demz2026-mpem1,False,
+demzref-mvch62d,AMMUNITION,mine-fuzes,МВЧ-62Д,505,source_only,B,demz2026-mvch62d,False,
+pdf198-4-00a79e947c55,AMMUNITION,mine-fuzes,Взрыватель ВУР-67,389,source_only,B,pdf198-4-00a79e947c55-pdf198-4-43; source-reconstruction-v257-vur67,False,
+pdf198-7-1bbc18656887,AMMUNITION,mine-fuzes,B.Z.24 / B.Z.39 / Nb.B.Z.38,697,source_only,B,pdf198-7-1bbc18656887-pdf198-7-196; search199-2bd93057336161f9ff46-src,True,https://stephentaylorhistorian.com/wp-content/uploads/2020/02/catalogofenemyordnancemateriel.pdf
+pdf198-7-1e67a2145b85,AMMUNITION,mine-fuzes,КД-8А / КД-8М — учебные исполнения,522,source_only,B,pdf198-7-1e67a2145b85-pdf198-7-203; source-reconstruction-v263-kd8,False,
+pdf198-7-6a26985a8906,AMMUNITION,mine-fuzes,Chemischer Zeitzünder,691,source_only,B,pdf198-7-6a26985a8906-pdf198-7-201; source-photo-v206-p7-6a26985a8906-5,True,https://commons.wikimedia.org/wiki/File:Chemischer.Bleistift.Zeitzuender.jpg
+pdf198-7-736c23fbc37c,AMMUNITION,mine-fuzes,МУВ обр. 1942 г.,504,source_only,B,pdf198-7-736c23fbc37c-pdf198-7-199; source-reconstruction-v255-muv1942,True,https://biblio-klad.ru/dir/skhemy_vopov/detonatory_vzryvateli/159
+pdf198-7-76afc4ccf0bf,AMMUNITION,mine-fuzes,МД-2 — исторический запал,513,source_only,B,pdf198-7-76afc4ccf0bf-pdf198-7-205; source-reconstruction-v257-md2,False,
+pdf198-7-83897fa82c3a,AMMUNITION,mine-fuzes,УИМД — учебно-имитационный запал,520,source_only,B,pdf198-7-83897fa82c3a-pdf198-7-204; source-reconstruction-v262-uimd,False,
+pdf198-7-9911171f2bec,AMMUNITION,mine-fuzes,МУВ обр. 1940 г.,504,source_only,B,pdf198-7-9911171f2bec-pdf198-7-198; source-reconstruction-v255-muv1940,True,https://biblio-klad.ru/dir/skhemy_vopov/detonatory_vzryvateli/159
+pdf198-7-a2e70d9c5a2c,AMMUNITION,mine-fuzes,An.Z.29,784,source_only,B,pdf198-7-a2e70d9c5a2c-pdf198-7-195; source-ao-v213-de-anz29-figure253,True,https://www.gyges.dk/TM9-1985-2-German.pdf
+pdf198-7-a99eedc045b3,AMMUNITION,mine-fuzes,ВЗДР,492,source_only,B,pdf198-7-a99eedc045b3-pdf198-7-200; source-reconstruction-v262-vzdr,False,
+pdf198-7-ce6c7c19e7fe,AMMUNITION,mine-fuzes,Z.Z.31,676,source_only,B,pdf198-7-ce6c7c19e7fe-pdf198-7-210; source-reconstruction-v255-zz31,True,https://weaponland.ru/photo/zugzunder_31/8-0-108
+pdf198-7-faab4176cade,AMMUNITION,mine-fuzes,T.Mi.Z.44,679,source_only,B,pdf198-7-faab4176cade-pdf198-7-208; source-reconstruction-v216-de-tmiz44,True,https://www.bulletpicker.com/pdf/TM-5-223C.pdf
