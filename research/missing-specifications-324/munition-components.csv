@@ -1,0 +1,26 @@
+﻿cardId,section,category,title,bodyChars,contentStatus,sourceGrade,sources,hasUrl,firstUrl
+demzref-artillery-case-122,AMMUNITION,munition-components,Гильза 122 мм (ДЕМЗ),473,source_only,B,demz2026-artillery-case-122,False,
+demzref-artillery-case-152,AMMUNITION,munition-components,Гильза 152 мм (ДЕМЗ),473,source_only,B,demz2026-artillery-case-152,False,
+demzref-kv4,AMMUNITION,munition-components,Капсюльная втулка КВ-4 (ДЕМЗ),420,source_only,B,demz2026-kv4,False,
+demzref-mortar-case-120,AMMUNITION,munition-components,Гильза вышибного заряда 120-мм мины (ДЕМЗ),419,source_only,B,demz2026-mortar-case-120,False,
+demzref-mortar-case-unindexed,AMMUNITION,munition-components,Гильза миномётного заряда без индекса (ДЕМЗ),499,source_only,B,demz2026-mortar-case-unindexed,False,
+demzref-mortar-hull-120,AMMUNITION,munition-components,Корпуса 120-мм миномётных мин (ДЕМЗ),527,source_only,B,demz2026-mortar-hull-120,False,
+demzref-mortar-hull-60,AMMUNITION,munition-components,Корпус 60-мм миномётной мины (ДЕМЗ),506,source_only,B,demz2026-mortar-hull-60,False,
+demzref-mortar-hull-81,AMMUNITION,munition-components,Корпус 81-мм миномётной мины (ДЕМЗ),513,source_only,B,demz2026-mortar-hull-81,False,
+demzref-mortar-hull-82,AMMUNITION,munition-components,Корпус 82-мм миномётной мины (ДЕМЗ),499,source_only,B,demz2026-mortar-hull-82,False,
+demzref-primer-m82,AMMUNITION,munition-components,Праймер M82 (ДЕМЗ),401,source_only,B,demz2026-primer-m82,False,
+demzref-shell-hull-105,AMMUNITION,munition-components,Корпус 105-мм снаряда (ДЕМЗ),466,source_only,B,demz2026-shell-hull-105,False,
+demzref-shell-hull-122,AMMUNITION,munition-components,Корпус 122-мм осколочно-фугасного снаряда (ДЕМЗ),605,source_only,B,demz2026-shell-hull-122,False,
+demzref-shell-hull-125,AMMUNITION,munition-components,Корпус 125-мм танкового снаряда (ДЕМЗ),496,source_only,B,demz2026-shell-hull-125,False,
+demzref-shell-hull-130,AMMUNITION,munition-components,Корпус 130-мм осколочно-фугасного снаряда (ДЕМЗ),605,source_only,B,demz2026-shell-hull-130,False,
+demzref-shell-hull-152,AMMUNITION,munition-components,Корпус 152-мм осколочно-фугасного снаряда (ДЕМЗ),605,source_only,B,demz2026-shell-hull-152,False,
+demzref-shell-hull-155-he-m1,AMMUNITION,munition-components,Корпус снаряда 155 HE M1 (ДЕМЗ),469,source_only,B,demz2026-shell-hull-155-he-m1,False,
+demzref-shell-hull-l15a1,AMMUNITION,munition-components,Корпус снаряда L15A1 (ДЕМЗ),465,source_only,B,demz2026-shell-hull-l15a1,False,
+demzref-shell-hull-m107m1,AMMUNITION,munition-components,Корпус 155-мм снаряда М107М1 (ДЕМЗ),521,source_only,B,demz2026-shell-hull-m107m1,False,
+demzref-shell-hull-m795,AMMUNITION,munition-components,Корпус 155-мм снаряда М795 (ДЕМЗ),519,source_only,B,demz2026-shell-hull-m795,False,
+demzref-shell-hull-ofd155,AMMUNITION,munition-components,Корпус 155-мм снаряда ОФД 155 (ДЕМЗ),522,source_only,B,demz2026-shell-hull-ofd155,False,
+pdf198-4-1e9462661dd6,AMMUNITION,munition-components,КРМ-П,371,source_only,B,pdf198-4-1e9462661dd6-pdf198-4-149; source-reconstruction-v219-su-krmp,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/12/Katalog_Sredstva_inzhenernogo_vooruzhenia_Kniga_1.pdf
+pdf198-4-cdd550a04e58,AMMUNITION,munition-components,Кассета КСО-1С,390,source_only,B,pdf198-4-cdd550a04e58-pdf198-4-146; source-reconstruction-v267-kso1s,False,
+pdf198-4-dfb4f4590f97,AMMUNITION,munition-components,Кассета КСФ-1С,390,source_only,B,pdf198-4-dfb4f4590f97-pdf198-4-144; source-reconstruction-v218-su-ksf1s,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/12/Katalog_Sredstva_inzhenernogo_vooruzhenia_Kniga_1.pdf
+pdf198-4-ebc54a331416,AMMUNITION,munition-components,Кассета КПОМ-2,390,source_only,B,pdf198-4-ebc54a331416-pdf198-4-148; source-reconstruction-v218-su-kpom2,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/12/Katalog_Sredstva_inzhenernogo_vooruzhenia_Kniga_1.pdf
+pdf198-4-ff16d13a4557,AMMUNITION,munition-components,Кассета КПТМ-3,390,source_only,B,pdf198-4-ff16d13a4557-pdf198-4-115; source-reconstruction-v218-su-kptm3,True,https://sprotyvg7.com.ua/wp-content/uploads/2023/12/Katalog_Sredstva_inzhenernogo_vooruzhenia_Kniga_1.pdf
