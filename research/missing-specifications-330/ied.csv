@@ -1,0 +1,12 @@
+﻿cardId,section,category,title,bodyChars,contentStatus,sourceGrade,sources,hasUrl,firstUrl
+eng-pdf-v7-101,AMMUNITION,ied,Пряник,918,source_only,legacy,eng-pdf-v7-101-school5-289; reference-v7-100-minley,False,
+eng-pdf-v7-102,AMMUNITION,ied,Эклер,898,source_only,legacy,reference-v7-101-minley,False,
+eng-pdf-v7-103,AMMUNITION,ied,Мыльница,920,source_only,legacy,reference-v7-102-minley,False,
+eng-pdf-v7-104,AMMUNITION,ied,Фляга / Фунфырик,926,source_only,legacy,reference-v7-103-minley,False,
+eng-pdf-v7-105,AMMUNITION,ied,Пакет,916,source_only,legacy,eng-pdf-v7-105-school5-348; reference-v7-104-minley,False,
+eng-pdf-v7-108,AMMUNITION,ied,Укрлепесток,935,source_only,legacy,reference-v7-107-minley,False,
+eng-pdf-v7-110,AMMUNITION,ied,Болт,947,source_only,legacy,eng-pdf-v7-110-school5-387; reference-v7-109-minley,False,
+eng-pdf-v7-114,AMMUNITION,ied,ПОМ-С / К-2,937,source_only,legacy,reference-v7-113-minley,False,
+eng-pdf-v7-115,AMMUNITION,ied,"ИБМ-0,5 / Кукуруза",896,source_only,legacy,eng-pdf-v7-115-school5-526; reference-v7-114-minley,False,
+eng-pdf-v7-123,AMMUNITION,ied,Кирпич (СВУ),956,source_only,legacy,eng-pdf-v7-123-school5-918; reference-v7-122-minley,False,
+ordnance-v29-ga-0549,AMMUNITION,ied,Что такое СВУ,769,source_only,A,ordnance-v29-ga-0549-source-s02; ordnance-v29-ga-0549-visual-pass30; reference-v181-ordnance-v29-ga-0549-0,True,https://www.mineactionstandards.org/standards/09-31/
