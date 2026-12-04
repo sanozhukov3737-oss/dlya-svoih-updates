@@ -26,7 +26,15 @@ class MedicalReaderTests(unittest.TestCase):
    kept={s['id'] for s in c['sources']}
    self.assertTrue({s['id'] for s in old['sources']}<=kept,c['id'])
    self.assertTrue({s['id'] for s in review[c['id']]['sources']}<=kept,c['id'])
-   self.assertEqual(4,len(re.findall(r'^## ',article,re.M)),c['id'])
+   # Catalog 328 added a fifth section, «Характеристики»: a summary table built from the
+   # card's own prose (tools/apply_first_aid_328.py checks that every number in it already
+   # occurs in the body). The three clinical sections are still the ones v190 left, and the
+   # new section may only be inserted before the disclaimer.
+   headings=re.findall(r'^## (.+)$',article,re.M)
+   self.assertEqual(5,len(headings),c['id'])
+   self.assertEqual('Описание',headings[0],c['id'])
+   self.assertEqual('Характеристики',headings[-2],c['id'])
+   self.assertEqual('Источник и ограничения',headings[-1],c['id'])
  def test_resuscitation_and_airway_exceptions(self):
   cpr=self.article('adult-cpr')
   for text in ['100–120 в минуту','5–6 см','30 надавливаний и 2 вдоха','не переносите его с кровати на пол','детские алгоритмы отличаются']:
