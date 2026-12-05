@@ -43,7 +43,7 @@ class PackagedDatabaseTest {
         assertEquals(bundledVersion, db.guideDao().metadata("content_version"))
         db.openHelper.readableDatabase.query("SELECT COUNT(*) FROM cards").use { cursor ->
             assertTrue(cursor.moveToFirst())
-            assertEquals(2922L, cursor.getLong(0))
+            assertEquals(2927L, cursor.getLong(0))
         }
         assertNotNull(db.guideDao().card("first-aid-burn").first())
         val request = CatalogQuery.build(CatalogFilter(query = "проточной"))
@@ -53,7 +53,7 @@ class PackagedDatabaseTest {
             }
             assertTrue(foundIds.contains("first-aid-burn"))
         }
-        assertEquals(57, db.guideDao().countries().first().size)
+        assertEquals(58, db.guideDao().countries().first().size)
         assertEquals(2, db.guideDao().images("ammo-reference-scope").first().size)
     }
 
