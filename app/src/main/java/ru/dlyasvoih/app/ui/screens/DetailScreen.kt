@@ -200,13 +200,6 @@ fun DetailScreen(vm: DetailViewModel, onBack: () -> Unit, active: Boolean = true
                                     Modifier.fillMaxWidth().heightIn(min = 180.dp, max = 360.dp)
                                         .aspectRatio((picture.width.toFloat() / picture.height.coerceAtLeast(1)).coerceIn(0.75f, 2.2f)), fit = true)
                             }
-                            Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
-                                Text(imageKindLabel(picture.caption), style = MaterialTheme.typography.labelMedium,
-                                    color = MaterialTheme.colorScheme.primary)
-                                Text(picture.caption, style = MaterialTheme.typography.labelMedium)
-                                Text(imageRightsLabel(picture.caption), style = MaterialTheme.typography.labelSmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            }
                         }
                     }
                     items(displayParagraphs, contentType = { "paragraph" }) { paragraph ->
@@ -226,7 +219,7 @@ fun DetailScreen(vm: DetailViewModel, onBack: () -> Unit, active: Boolean = true
                             }
                         }
                     }
-                    item(key = "sources") { SourcesCard(value.sources, card.sourceGrade, card.verifiedAt, ReaderContent.notes(paragraphs)) }
+                    item(key = "sources") { SourcesCard(value.sources, card.sourceGrade, card.verifiedAt, ReaderContent.notes(paragraphs), value.images) }
                 }
                 }
                 if (readerOpen) {
@@ -364,18 +357,34 @@ private fun buildShareText(card: CardEntity, paragraphs: List<String>): String =
 }
 
 @Composable
-private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>, sourceGrade: String, verifiedAt: String?, notes: List<String>) {
-    var expanded by remember(sources, notes) { mutableStateOf(false) }
+private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>, sourceGrade: String, verifiedAt: String?, notes: List<String>, images: List<ImageEntity> = emptyList()) {
+    var expanded by remember(sources, notes, images) { mutableStateOf(false) }
     val uriHandler = LocalUriHandler.current
     OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Источники", style = MaterialTheme.typography.titleMedium)
-                    Text("${sources.size} ссылок и документов", style = MaterialTheme.typography.bodySmall,
+                    Text(if (images.isEmpty()) "${sources.size} ссылок и документов"
+                         else "${sources.size} ссылок и документов · ${images.size} иллюстраций", style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 TextButton(onClick = { expanded = !expanded }) { Text(if (expanded) "Свернуть" else "Показать") }
+            }
+            // Подписи к снимкам держим здесь, а не под каждой фотографией: в карточке нужен
+            // внешний вид изделия, а авторство, лицензия и оговорки — это сведения об источнике.
+            if (expanded && images.isNotEmpty()) {
+                Text("Иллюстрации", style = MaterialTheme.typography.titleSmall)
+                images.forEach { image ->
+                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(imageKindLabel(image.caption), style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.primary)
+                        Text(image.caption, style = MaterialTheme.typography.bodySmall)
+                        Text(imageRightsLabel(image.caption), style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+                HorizontalDivider()
             }
             if (expanded) sources.forEachIndexed { index, source ->
                 if (index > 0) HorizontalDivider()
