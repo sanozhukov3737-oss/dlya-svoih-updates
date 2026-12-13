@@ -265,3 +265,32 @@ class SourceRecordTests(unittest.TestCase):
                         failures.append((card['id'], match.group(0)))
         self.assertEqual([], failures[:10],
                          '%d записей с иным написанием справочника' % len(failures))
+
+
+class VerificationDateTests(unittest.TestCase):
+    """Дата проверки не может быть раньше источника, на который карточка опирается.
+
+    В каталоге было 1141 такой карточки: `verifiedAt` стояла 2026-09-09 из первоначального импорта,
+    а источники добавлялись вплоть до декабря. Приложение печатает эту дату читателю как
+    «Проверено», поэтому она обязана быть согласована с содержимым карточки.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def test_verification_is_not_earlier_than_the_newest_source(self):
+        failures = []
+        for card in self.data['cards']:
+            verified = card.get('verifiedAt')
+            if not verified:
+                continue
+            accessed = [source.get('accessedAt') for source in card.get('sources', [])
+                        if source.get('accessedAt')]
+            if not accessed:
+                continue
+            latest = max(accessed)
+            if latest > verified:
+                failures.append((card['id'], verified, latest))
+        self.assertEqual([], failures[:10],
+                         '%d карточек, проверенных раньше собственных источников' % len(failures))
