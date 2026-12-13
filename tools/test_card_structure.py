@@ -7,6 +7,7 @@ with «## При обнаружении» to a card that already had that sectio
 broken article: navigation lists the same heading several times and the text repeats.
 """
 import collections
+import sys
 import json
 import unittest
 from pathlib import Path
@@ -73,3 +74,49 @@ class CardStructureTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ImageVariantTests(unittest.TestCase):
+    """Два снимка в карточке должны показывать два вида, а не один кадр дважды.
+
+    Один снимок мины редко даёт понять форму, поэтому два изображения — это норма и польза.
+    Ошибка — когда под ними лежит одна и та же фотография: обычно меньшая копия из другой книги.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / 'tools'))
+        from audit_image_variants import DUPLICATE_DISTANCE, dhash, distance
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+        cls.assets = ROOT / 'app/src/main/assets'
+        cls.limit = DUPLICATE_DISTANCE
+        cls.hash = staticmethod(dhash)
+        cls.distance = staticmethod(distance)
+
+    def test_no_card_repeats_one_photograph(self):
+        failures = []
+        for card in self.data['cards']:
+            images = card.get('images', [])
+            if len(images) < 2:
+                continue
+            hashed = []
+            for image in images:
+                path = self.assets / image['localPath']
+                if path.is_file():
+                    hashed.append((image['localPath'], self.hash(path)))
+            for index, (first_path, first) in enumerate(hashed):
+                for second_path, second in hashed[index + 1:]:
+                    gap = self.distance(first, second)
+                    if gap <= self.limit:
+                        failures.append((card['id'], first_path, second_path, gap))
+        self.assertEqual([], failures[:10], '%d пар одинаковых снимков в одной карточке'
+                         % len(failures))
+
+    def test_no_caption_claims_a_smaller_copy_of_the_same_shot(self):
+        """Формулировка, которая оказалась ложной в 27 карточках."""
+        failures = []
+        for card in self.data['cards']:
+            for image in card.get('images', []):
+                if 'ранее использованного снимка' in image.get('caption', ''):
+                    failures.append((card['id'], image['id']))
+        self.assertEqual([], failures[:10])
