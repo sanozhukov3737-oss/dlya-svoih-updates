@@ -53,8 +53,8 @@ bbcbf90b5019c4759972f0eaa9e11795fd497c72a8dbfcc21633864a4d1bf371  app/src/androi
 7a2a9bc1d49554651f590da4ca7edac7c714ef43a2862cd40283cc9c260f8391  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/OfflineModelViewerTest.kt
 756fdc1f88e538178588b43e5d165338ab255d05e65f3ca106709c7d6b6bcd02  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/OptionalFeatures139Test.kt
 8e105bfb5851ca30efe0f7270df8f9523495956376492b3650ed2c39e002a8ee  app/src/main/AndroidManifest.xml
-b0f640876341d9792de532c827476f41d2de166572c0e7b1c5e9d0f377304b73  app/src/main/assets/database/content-version.txt
-e4c08c48c235c15be984b358528e5e4ecdc9a62d4b6e11e4fc59ddba3ac5c6b1  app/src/main/assets/database/guide-v29.db
+40fdd581c78f064c643714cca26d1a4046e1a3218b693a58b14ff16b1e2d110e  app/src/main/assets/database/content-version.txt
+77d598bb1fc567a73d0b5ad5eb40d17ac8e9b75bb6d6b06cde34bbc3d6b4318a  app/src/main/assets/database/guide-v29.db
 8ff10792da374979aa64b8269f90747d39fed23a10f2df9c79d6efc190b232e4  app/src/main/assets/images/ao-v208-ao-v208-de-az39.webp
 c83610c418efe03e3817b48834c8482f9b3d75b1c59bddc62672516d1cc9bfd9  app/src/main/assets/images/ao-v208-ao-v208-de-az5045.webp
 2d0cc352c15cd77d8218205bab88a947dc77cc031adc7f6c069184cccf30d977  app/src/main/assets/images/ao-v208-ao-v208-de-pzgr18.webp
@@ -1712,6 +1712,7 @@ a00e2f100574e6cf4a66a987c268a39e2afa5250c957302372c9159d35ced308  app/src/main/a
 eeb4614bf081e744984d6a9f4e7729c820044f368608771ec0bf4e49030bca16  app/src/main/assets/images/pptx-v167-a15df6a60987a8fc.webp
 2005b44ee597797676c686ab2e3d4b784f7d8a2a065c37e5446971c9260931e4  app/src/main/assets/images/pptx-v167-e238250c1576b09b.webp
 218e68eb1a27d9af4ff576d4d694d627fe89f5b2197895bebf3fc4782b7bb97d  app/src/main/assets/images/pptx-v167-f4060080c77ade65.webp
+aeffc7556581ed42e9b7d5413c2b948464c0b0808161860df454c729505cc0dc  app/src/main/assets/images/prb-m409-view2.webp
 bc943c7857a9fcdaa2f795e66d5d50827ce6be353efe92f539f6d58f1f7cace2  app/src/main/assets/images/ptab-190-ptab-1-5-tadss.webp
 73fb1d27178739b4f2d9df0dd7b3f75d338e08a600c8286d370c5c39b786f237  app/src/main/assets/images/ptab-190-ptab-2-5-tadss.webp
 7716b296d179f736843ace36a8454b570822fed824cba73d62b9536424cce7a5  app/src/main/assets/images/quality196-tm28-230.webp
@@ -2969,6 +2970,8 @@ af387165af98615a9f87682576f823d4f00c7a6d26722027ae04bffb730d9193  app/src/main/a
 d7e0d0df6ca6ee801d237a00c3a9d1ce43696f13a970fa273fcd8f590eae2ffa  app/src/main/assets/images/ves-zapal-3.webp
 ce29455d5b5108653215476f31693ae66c0a1c75ef93aec61d9be167138e12ba  app/src/main/assets/images/ves-zapal-4.webp
 436e933f107903f91326190413a9267abf1cc2aa6cc30cb64c7e7268b95f2867  app/src/main/assets/images/ves-zapal-5.webp
+b6fa1dd3230c64e6dca9468029b7154ac576570f35a6f013d14c882e56afe720  app/src/main/assets/images/volchek-bottom.webp
+48e316288f2ae01c6023281c1dc574947321090607afd2d9e5aac73711f131be  app/src/main/assets/images/volchek-side.webp
 bdb0a56212c1dad0be8f7b24ee3023d02b30447cf5cbf737dc3b42d371074d2a  app/src/main/assets/thumbs/ao-v208-ao-v208-de-az39.webp
 8abf07eca96fc24c26398be836237e6758ea05e1c85734f139f46534ad39301d  app/src/main/assets/thumbs/ao-v208-ao-v208-de-az5045.webp
 880d8358aabe381fc793567172063b85436f1ab43368f70519a9f0885f2e0fce  app/src/main/assets/thumbs/ao-v208-ao-v208-de-pzgr18.webp
@@ -4626,6 +4629,7 @@ d4e60a5fc1f214b796d2291808ce6f5e6f5c34c6b95c5c38c0e0a141ed6a93e9  app/src/main/a
 4b590863ae3dce3f3ccd68cd409cf963ac2e4990061ec3a8bba8306102f92ba1  app/src/main/assets/thumbs/pptx-v167-a15df6a60987a8fc.webp
 365fc153a02b057000edf7947f2828f80f4526f70f001b044a304951a5bc4dcc  app/src/main/assets/thumbs/pptx-v167-e238250c1576b09b.webp
 7046e4fb422f289f634f7d8d315d20ef66b0177f3e260c743a08d3da28f5c122  app/src/main/assets/thumbs/pptx-v167-f4060080c77ade65.webp
+80100708e202ec0259a1d4b90d07809e115bcc0e0f0e1671d59a8f591076d583  app/src/main/assets/thumbs/prb-m409-view2.webp
 688ed42c0349e39c2e8012c8898e6a90e19758b7402c7a108a63b66429cda0ed  app/src/main/assets/thumbs/ptab-190-ptab-1-5-tadss.webp
 06b483eacab631c5c9dd5e0122dc9097b2e7b22c3de41dd09aeb5c0a53869d0c  app/src/main/assets/thumbs/ptab-190-ptab-2-5-tadss.webp
 dd73773d68901403a4a05408681759f5d387a3ec92be73299ac84879efcf35e5  app/src/main/assets/thumbs/quality196-tm28-230.webp
@@ -5883,6 +5887,8 @@ d3223d6c39f5c80b3412f2d79d38aa516f3b612f28dc72d8b8c35f6dbdf8a874  app/src/main/a
 ff9fd909d1622acf24153077c79db622bb442c31b8b211ee24c9c8b0714fa8d9  app/src/main/assets/thumbs/ves-zapal-3.webp
 52bbc9eef0b60ca2fd3d46b0e906d5fad2c2c2dcee3bd444337467e58af97103  app/src/main/assets/thumbs/ves-zapal-4.webp
 fda622e6df35ca2dba88f140b9e05af2e339ab1aa78402f8545c2c9d2c0e4e79  app/src/main/assets/thumbs/ves-zapal-5.webp
+b9e118922c65fa9d6d77d06c0981a438f0791a392fc81871199d92c5780f4b98  app/src/main/assets/thumbs/volchek-bottom.webp
+36ebc66c628557862973312493ae00357e45081366b6ff5da5d8fc0b1ef4a790  app/src/main/assets/thumbs/volchek-side.webp
 df2a91696186fe58c92518a25d48bc59c8ee2edc7cac9ca6d19a5a0d599a2a05  app/src/main/assets/viewer3d/THREE-LICENSE.txt
 6ddd255fe250537dabc2847f50a5fd50057ad84cc9fe1c29f1600a9c30e866cf  app/src/main/assets/viewer3d/british-drifting-mine.glb
 b30a3f429f6732278ee9a49360a8196bd741fa27644c9ad6f6a12aab2ebe0d84  app/src/main/assets/viewer3d/card-index.json
@@ -6039,7 +6045,7 @@ a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  baselineprofil
 a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  benchmark/src/main/AndroidManifest.xml
 4810f197b279c2e96a4c6554320e96c997f928e98f7325cb14806c93ed84ed3a  benchmark/src/main/java/ru/dlyasvoih/benchmark/GuideBenchmarks.kt
 996107d8c032620faa44e14665d8855848dca8dafc37d683723c683adc3a91fe  build.gradle.kts
-05687ea173ff8e1683f49de363ee9e54880a74ba8411dddd8d42fbde4b8f53c1  content/catalog.json
+f2cde587078c3fe8636a9126b7c2068224891161d7f591a04e37cfc601a8a738  content/catalog.json
 669e95b930272cda327099c81e9cbfdb7b289f27d9a1ffb5692834e404090562  content/first_aid_review_v190.json
 7f6bffecd785056d89c2e43d6af7d7f30e81c4fc53315eb4e80861b76d669c45  content/inputs/pdf198-assets-manifest.json
 5ad31bcd5caa99317541d63513599f300c9fd07ce033ac01e3c766fa9b3090fb  content/inputs/school198-assets-manifest.json
@@ -6389,6 +6395,7 @@ eff4128cd30b87f5f68c65387dae572ff8d35e301a18f6d8b6d31c7f1b4bec28  tools/apply_sc
 9ccbd9bc0fe699be1c624cc3b5e706ae23d7157a62f4444b3d6fbe6d285499f1  tools/apply_school_memos_283.py
 7143fb9c47086b9e35146e59cf09f0284f17c835b9b0e8ea22bf2842967738e5  tools/apply_school_memos_284.py
 2900761fb9c7773d5510a03303e19191f26d1f1f8a7320c0ec3a0f850f24c0f6  tools/apply_second_view_380.py
+cae78a048db0aae24057b8f6de45c3631f9338027c3b1d54c15b694a8368dcce  tools/apply_second_view_381.py
 7de11749301d1cc47ca7f1308af8b8bacf456fae2c77d1fc7cca4af7c67ac348  tools/apply_sensors_368.py
 e89c7214efc9c23089cc47d2cf593063183604423e16a8c57cb023dbe727100a  tools/apply_sheets_rest_336.py
 957a1f36e612c6d5500963b729f3834f1e06ca7bddd1fb13cc33347e97b44e88  tools/apply_small_arms_299.py
