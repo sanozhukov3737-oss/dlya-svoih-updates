@@ -368,6 +368,16 @@ private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>,
                     Text(if (images.isEmpty()) "${sources.size} ссылок и документов"
                          else "${sources.size} ссылок и документов · ${images.size} иллюстраций", style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    // Уровень источника и дата проверки хранятся в каталоге, но до этой правки
+                    // читателю не показывались: он видел список ссылок и не мог судить, насколько
+                    // карточке можно доверять.
+                    Text(
+                        listOfNotNull(
+                            "Уровень источника: ${sourceGradeLabel(sourceGrade)}",
+                            verifiedAt?.takeIf { it.isNotBlank() }?.let { "Проверено: $it" }
+                        ).joinToString(" · "),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 TextButton(onClick = { expanded = !expanded }) { Text(if (expanded) "Свернуть" else "Показать") }
             }
@@ -416,9 +426,9 @@ private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>,
 }
 
 private fun sourceGradeLabel(value: String): String = when (value) {
-    "A" -> "A · первичный или официальный"
-    "B" -> "B · профильный справочник"
-    else -> "архивная редакционная запись"
+    "A" -> "A — первичный или официальный документ"
+    "B" -> "B — профильный справочник"
+    else -> "архивная редакционная запись, без повторной сверки"
 }
 
 @Composable

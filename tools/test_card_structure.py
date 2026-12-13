@@ -227,3 +227,41 @@ class StatusTokenTests(unittest.TestCase):
         self.assertEqual([], failures[:10],
                          '%d карточек с таблицей характеристик из одной строки-повтора'
                          % len(failures))
+
+
+class SourceRecordTests(unittest.TestCase):
+    """Записи источников не должны повторяться и не должны называть документ по-разному."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    PROTECTED_SECTIONS = {'MEDICINE'}
+
+    def test_no_duplicated_source_records(self):
+        """Медицинские карточки исключены: там набор источников закреплён клинической проверкой."""
+        failures = []
+        for card in self.data['cards']:
+            if card.get('section') in self.PROTECTED_SECTIONS:
+                continue
+            keys = collections.Counter(
+                (source.get('url'), (source.get('title') or '').strip())
+                for source in card.get('sources', []) if source.get('url'))
+            repeated = {key: count for key, count in keys.items() if count > 1}
+            if repeated:
+                failures.append((card['id'], len(repeated)))
+        self.assertEqual([], failures[:10],
+                         '%d карточек с повторной записью источника' % len(failures))
+
+    def test_the_mine_handbook_has_one_spelling(self):
+        """Один документ под четырьмя именами путал и поиск, и самого читателя."""
+        variants = {'«Справочник сапера “Минлей”»'}
+        failures = []
+        for card in self.data['cards']:
+            for source in card.get('sources', []):
+                title = source.get('title') or ''
+                for match in __import__('re').finditer(r'«[^«»]*Минлей[^«»]*»', title):
+                    if match.group(0) not in variants:
+                        failures.append((card['id'], match.group(0)))
+        self.assertEqual([], failures[:10],
+                         '%d записей с иным написанием справочника' % len(failures))

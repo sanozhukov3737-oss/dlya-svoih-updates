@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 385,
-  "catalogVersion": 385,
+  "contentVersion": 386,
+  "catalogVersion": 386,
   "countries": [
     {
       "id": "ru",
@@ -5346,12 +5346,6 @@
           "accessedAt": "2026-09-11"
         },
         {
-          "id": "atgm-src-hj12-janes",
-          "title": "Janes — China’s Norinco announces first export of HJ-12E ATGW system",
-          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/chinas-norinco-announces-first-export-of-hj-12e-atgw-system",
-          "accessedAt": "2026-09-09"
-        },
-        {
           "id": "atgm-src-hj12-shephard",
           "title": "Shephard Media — China exports first HJ-12 ATGMs",
           "url": "https://www.shephardmedia.com/news/landwarfareintl/china-exports-first-hj-12-atgms/",
@@ -8079,7 +8073,7 @@
         },
         {
           "id": "eng-blu-43-b-family-school5-411",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 24; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. BLU-43/B Dragontooth: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 24; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. BLU-43/B Dragontooth: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -8149,7 +8143,7 @@
       "sources": [
         {
           "id": "eng-dm-41-ap-school5-458",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 44; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. DM-41 (противопехотная): использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 44; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. DM-41 (противопехотная): использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -8167,7 +8161,7 @@
         },
         {
           "id": "reference-v184-eng-dm-41-ap-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 44",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 44",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -9908,7 +9902,7 @@
         },
         {
           "id": "eng-prb-m409-school5-283",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 5; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. PRB M409: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 5; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. PRB M409: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -10212,7 +10206,7 @@
         },
         {
           "id": "reference-v184-eng-t-ab-1-ap-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 6",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 6",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -11160,7 +11154,7 @@
         },
         {
           "id": "eng-ym-1-ir-school5-420",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 26; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. YM-1: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 26; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. YM-1: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -11249,7 +11243,7 @@
         },
         {
           "id": "reference-v184-eng-ym-1b-ir-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 28",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 28",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -12617,7 +12611,7 @@
         },
         {
           "id": "eng-c-3-b-av-school5-724",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 110; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. C-3-B: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 110; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. C-3-B: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -12775,7 +12769,7 @@
         },
         {
           "id": "reference-v184-eng-dm-11-av-1951-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 96",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 96",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -13466,7 +13460,7 @@
         },
         {
           "id": "eng-m6a2-av-school5-583",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 68; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. M6A2: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 68; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. M6A2: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -13964,7 +13958,7 @@
       "sources": [
         {
           "id": "eng-mc-71-school5-789",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 130; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. MC-71: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 130; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. MC-71: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -14224,7 +14218,7 @@
         },
         {
           "id": "eng-mn-123-family-school5-780",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 127; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. MN-123 / MN-121: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 127; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. MN-123 / MN-121: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -14545,7 +14539,7 @@
         },
         {
           "id": "eng-pansermine-m47-school5-628",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 82; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Pansermine M/47: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 82; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Pansermine M/47: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -14938,7 +14932,7 @@
       "sources": [
         {
           "id": "eng-pt-mi-u-school5-863",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 152; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. PT Mi-U: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 152; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. PT Mi-U: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -15688,7 +15682,7 @@
       "sources": [
         {
           "id": "eng-umk-school5-770",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 126; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. UMK (противотранспортная мина): использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 126; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. UMK (противотранспортная мина): использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -15718,7 +15712,7 @@
         },
         {
           "id": "reference-v184-eng-umk-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 126",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 126",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -16513,7 +16507,7 @@
         },
         {
           "id": "eng-m49a1-signal-mine-school5-890",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 159; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. M49A1 — сигнальная мина: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 159; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. M49A1 — сигнальная мина: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -16589,7 +16583,7 @@
       "sources": [
         {
           "id": "eng-mpr-m85-school5-916",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 165; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. MPR-M85: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 165; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. MPR-M85: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -16607,7 +16601,7 @@
         },
         {
           "id": "reference-v184-eng-mpr-m85-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 165",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 165",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -16773,7 +16767,7 @@
         },
         {
           "id": "submunition-m42-m46-dpicm-family-school5-549",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 59; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. M42 / M46 DPICM: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 59; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. M42 / M46 DPICM: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         }
@@ -16913,7 +16907,7 @@
         },
         {
           "id": "reference-v184-submunition-m78-av-submunition-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 135",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 135",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -16992,7 +16986,7 @@
         },
         {
           "id": "reference-v184-submunition-m85-m87-dpicm-family-m",
-          "title": "Предоставленный PDF «Справочник сапера «Минлей»»: сверка характеристик и наполнения, физические PDF-стр. 65",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”»: сверка характеристик и наполнения, физические PDF-стр. 65",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -22291,7 +22285,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-101-school5-289",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 7; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Пряник: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 7; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Пряник: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22469,7 +22463,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-105-school5-348",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 14; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Пакет: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 14; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Пакет: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22518,7 +22512,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-106-school5-357",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 15; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Муха: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 15; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Муха: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22567,7 +22561,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-107-school5-368",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 16; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Лугумина: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 16; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Лугумина: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22659,7 +22653,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-109-school5-378",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 18; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. ППМ-1П: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 18; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. ППМ-1П: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22708,7 +22702,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-110-school5-387",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 19; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Болт: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 19; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Болт: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22800,7 +22794,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-112-school5-397",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 21; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. HFM0050: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 21; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. HFM0050: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22853,7 +22847,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-113-school5-404",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 23; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. СТИК-Ф / Stick ИБ: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 23; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. СТИК-Ф / Stick ИБ: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22945,7 +22939,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-115-school5-526",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 55; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. ИБМ-0,5 / Кукуруза: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 55; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. ИБМ-0,5 / Кукуруза: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -22994,7 +22988,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-116-school5-529",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 56; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. УПМ-О: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 56; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. УПМ-О: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -23067,7 +23061,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-117-school5-531",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 57; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Волчек / Дзига: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 57; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Волчек / Дзига: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -23253,7 +23247,7 @@
       "sources": [
         {
           "id": "reference-v188-eng-pdf-v7-120",
-          "title": "Предоставленный PDF «Справочник сапера Минлей», физическая PDF-стр. 106",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», физическая PDF-стр. 106",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -23302,13 +23296,13 @@
       "sources": [
         {
           "id": "eng-pdf-v7-121-school5-717",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 107; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Type 81 AT: использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 107; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Type 81 AT: использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
         {
           "id": "reference-v188-eng-pdf-v7-121",
-          "title": "Предоставленный PDF «Справочник сапера Минлей», физические PDF-стр. 107–108",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», физические PDF-стр. 107–108",
           "url": null,
           "accessedAt": "2026-10-05"
         },
@@ -23412,7 +23406,7 @@
       "sources": [
         {
           "id": "eng-pdf-v7-123-school5-918",
-          "title": "Предоставленный PDF «Справочник сапера Минлей.pdf», PDF-стр. 166; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Кирпич (СВУ): использован внешний вид.",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», PDF-стр. 166; SHA-256 2d69d3863b0ebb2c6b823d1efd3a07ea6580a35afe176bbb8c70c81225dc42dc. Кирпич (СВУ): использован внешний вид.",
           "url": null,
           "accessedAt": "2026-10-29"
         },
@@ -25576,12 +25570,6 @@
           "accessedAt": "2026-09-10"
         },
         {
-          "id": "ref-v8-estar-go-v13-source-1",
-          "title": "Austin Powder — E*STAR Go",
-          "url": "https://austinpowder.com/unitedstates/estar-go/",
-          "accessedAt": "2026-09-10"
-        },
-        {
           "id": "reference-v187-ref-v8-estar-go",
           "title": "Austin Detonator: E*STAR GO, Product Information Brochure, PDF-стр. 2",
           "url": "https://austinpowder.com/wp-content/uploads/2024/10/PIB_E_STAR_GO_EN.pdf",
@@ -25697,7 +25685,7 @@
         },
         {
           "id": "reference-v188-ref-v8-primers-overview",
-          "title": "Предоставленный PDF «Справочник сапера Минлей», физическая PDF-стр. 56",
+          "title": "Предоставленный PDF «Справочник сапера “Минлей”», физическая PDF-стр. 56",
           "url": null,
           "accessedAt": "2026-10-05"
         }
@@ -39528,18 +39516,6 @@
           "accessedAt": "2026-10-29"
         },
         {
-          "id": "search199-83f27f31b28fb4444489-src",
-          "title": "Изображение: US Army, Europe and Seventh Army; отдельный фотограф не указан; Public domain in the United States; US Government / US Army work.  Подготовленный JPEG сохранён побайтно.",
-          "url": "https://www.bulletpicker.com/pdf/PAM-30-60-1-Part-3-Vol-2.pdf",
-          "accessedAt": "2026-10-29"
-        },
-        {
-          "id": "search199-e5c7ca819e506e838f5f-src",
-          "title": "Изображение: US Army, Europe and Seventh Army; отдельный фотограф не указан; Public domain in the United States; US Government / US Army work.  Подготовленный JPEG сохранён побайтно.",
-          "url": "https://www.bulletpicker.com/pdf/PAM-30-60-1-Part-3-Vol-2.pdf",
-          "accessedAt": "2026-10-29"
-        },
-        {
           "id": "src-manual-v49-ptmiba3",
           "title": "Iraq Ordnance Identification Guide — U.S. DoD Humanitarian Mine Action Program, физическая страница PDF 609",
           "url": "https://www.jmu.edu/cisr/research/iraq-oig/index.shtml#page=609",
@@ -41454,12 +41430,6 @@
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "mine-audit-v25-us-mk-57-recheck-pass36",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://www.globalsecurity.org/military/systems/munitions/mk56-57.htm",
-          "accessedAt": "2026-09-13"
-        },
-        {
           "id": "mine-audit-v25-us-mk-57-recheck-pass38",
           "title": "Повторная проверка модели и визуалов; точное фото не подтверждено",
           "url": "https://minemen.org/Troubleshooters/TS-No1-67.pdf",
@@ -41611,12 +41581,6 @@
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "mine-audit-v25-fr-lance-recheck-pass36",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://www.jmu.edu/cisr/research/munitions-guide.shtml",
-          "accessedAt": "2026-09-13"
-        },
-        {
           "id": "mine-audit-v25-fr-lance-ru-recheck-pass39",
           "title": "Повторная проверка в русскоязычном сегменте; точное фото не подтверждено",
           "url": "https://www.nuui.com/Sections/Military/Field_Manuals/FM3-34_2/appb.htm",
@@ -41744,12 +41708,6 @@
       "sources": [
         {
           "id": "mine-audit-v25-fr-m-52-recheck-pass34",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://cat-uxo.com/explosive-hazards/landmines/m51-landmine",
-          "accessedAt": "2026-09-13"
-        },
-        {
-          "id": "mine-audit-v25-fr-m-52-recheck-pass36",
           "title": "Повторная проверка модели и визуалов; фото не подтверждено",
           "url": "https://cat-uxo.com/explosive-hazards/landmines/m51-landmine",
           "accessedAt": "2026-09-13"
@@ -41974,12 +41932,6 @@
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "mine-audit-v25-fr-model-1953-recheck-pass36",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://bulletpicker.com/landmine_-at_-model-1953_-1954.html",
-          "accessedAt": "2026-09-13"
-        },
-        {
           "id": "mine-audit-v25-fr-model-1953-ru-recheck-pass39",
           "title": "Повторная проверка в русскоязычном сегменте; точное фото не подтверждено",
           "url": "https://coollib.in/b/570135-oleg-vitalevich-valetskiy-minnoe-oruzhie-voprosyi-minirovaniya-i-razminirovaniya/read",
@@ -42058,12 +42010,6 @@
         },
         {
           "id": "mine-audit-v25-fr-model-1954-recheck-pass34",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://bulletpicker.com/landmine_-at_-model-1953_-1954.html",
-          "accessedAt": "2026-09-13"
-        },
-        {
-          "id": "mine-audit-v25-fr-model-1954-recheck-pass36",
           "title": "Повторная проверка модели и визуалов; фото не подтверждено",
           "url": "https://bulletpicker.com/landmine_-at_-model-1953_-1954.html",
           "accessedAt": "2026-09-13"
@@ -42546,12 +42492,6 @@
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "mine-audit-v26-su-udm-recheck-pass36",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html",
-          "accessedAt": "2026-09-13"
-        },
-        {
           "id": "mine-audit-v26-su-udm-reference-v169",
           "title": "NAVEODTECHDIV — Iraq Ordnance Identification Guide (2004), naval, PDF 4: UDM",
           "url": "https://www.jmu.edu/cisr/research/iraq-oig/11-naval-mine.pdf",
@@ -42773,12 +42713,6 @@
       "sources": [
         {
           "id": "mine-audit-v26-su-udm-m-recheck-pass34",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html",
-          "accessedAt": "2026-09-13"
-        },
-        {
-          "id": "mine-audit-v26-su-udm-m-recheck-pass36",
           "title": "Повторная проверка модели и визуалов; фото не подтверждено",
           "url": "https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html",
           "accessedAt": "2026-09-13"
@@ -43275,12 +43209,6 @@
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "mine-audit-v26-su-plt-6-recheck-pass36",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://kpma.smtu.ru/alumni_list/",
-          "accessedAt": "2026-09-13"
-        },
-        {
           "id": "mine-audit-v26-su-plt-6-ru-recheck-pass39",
           "title": "Повторная проверка в русскоязычном сегменте; точное фото не подтверждено",
           "url": "https://www.smtu.ru/ru/viewperson/3709/",
@@ -43499,12 +43427,6 @@
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "mine-audit-v26-su-pmr-2m-recheck-pass36",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://www.gidropribor.ru/upload/iblock/1e4/SBORNIK-2020.pdf",
-          "accessedAt": "2026-09-13"
-        },
-        {
           "id": "mine-audit-v26-su-pmr-2m-ru-recheck-pass39",
           "title": "Повторная проверка в русскоязычном сегменте; точное фото не подтверждено",
           "url": "https://allmines.net/catalog/russia/nii/wolfson/",
@@ -43583,12 +43505,6 @@
       "sources": [
         {
           "id": "mine-audit-v26-su-pmr-2u-recheck-pass34",
-          "title": "Повторная проверка модели и визуалов; фото не подтверждено",
-          "url": "https://allmines.net/catalog/russia/nii/wolfson/",
-          "accessedAt": "2026-09-13"
-        },
-        {
-          "id": "mine-audit-v26-su-pmr-2u-recheck-pass36",
           "title": "Повторная проверка модели и визуалов; фото не подтверждено",
           "url": "https://allmines.net/catalog/russia/nii/wolfson/",
           "accessedAt": "2026-09-13"
@@ -65356,12 +65272,6 @@
           "accessedAt": "2026-10-04"
         },
         {
-          "id": "quality196-m430a1-source-0",
-          "title": "TM 43-0001-28, PDF с. 596: наружная иллюстрация",
-          "url": "https://archive.org/details/milmanual-tm-43-0001-28-army-ammunition-data-sheets",
-          "accessedAt": "2026-10-16"
-        },
-        {
           "id": "quality196-m430a1-source-1",
           "title": "Армия США — TM 43-0001-28 (28 April 1994; Change 11, 27 October 2003), печатные 6-25–6-26, PDF 596–597: наполнение и внешние параметры",
           "url": "https://www.bulletpicker.com/pdf/TM-43-0001-28-1994.pdf",
@@ -69457,12 +69367,6 @@
           "title": "Arsenal JSCo — Company: перечень продукции, PRACT 120 и PRACT 120TM",
           "url": "https://www.arsenal-bg.com/index.php/company",
           "accessedAt": "2026-10-04"
-        },
-        {
-          "id": "ordnance-v29-ga-0195-source-s16",
-          "title": "Arsenal JSCo — Company: перечень продукции, PRACT 120 и PRACT 120TM",
-          "url": "https://www.arsenal-bg.com/index.php/company",
-          "accessedAt": "2026-09-12"
         },
         {
           "id": "photo-v164-a46dd324f21cae31-source",
@@ -125909,12 +125813,6 @@
           "title": "Изображение: US Departments of the Army and the Air Force, TM 9-1985-3, German Explosive Ordnance, 1953; Public domain in the United States; original US Government work.  Подготовленный JPEG сохранён побайтно.",
           "url": "https://bulletpicker.com/pdf/TM-9-1985-3.pdf",
           "accessedAt": "2026-10-29"
-        },
-        {
-          "id": "search199-eb11e18c957f3300ecb0-src",
-          "title": "Изображение: US Departments of the Army and the Air Force, TM 9-1985-3, German Explosive Ordnance, 1953; Public domain in the United States; original US Government work.  Подготовленный JPEG сохранён побайтно.",
-          "url": "https://bulletpicker.com/pdf/TM-9-1985-3.pdf",
-          "accessedAt": "2026-10-29"
         }
       ],
       "searchProjection": "reader"
@@ -127136,12 +127034,6 @@
           "title": "Изображение: Office of the Chief of Ordnance, US War Department, Catalog of Enemy Ordnance Materiel, 1 August 1945; Public domain in the United States; original US Government work.  Подготовленный JPEG сохранён побайтно.",
           "url": "https://stephentaylorhistorian.com/wp-content/uploads/2020/02/catalogofenemyordnancemateriel.pdf",
           "accessedAt": "2026-10-29"
-        },
-        {
-          "id": "search199-a00b5d406279c47308eb-src",
-          "title": "Изображение: Office of the Chief of Ordnance, US War Department, Catalog of Enemy Ordnance Materiel, 1 August 1945; Public domain in the United States; original US Government work.  Подготовленный JPEG сохранён побайтно.",
-          "url": "https://stephentaylorhistorian.com/wp-content/uploads/2020/02/catalogofenemyordnancemateriel.pdf",
-          "accessedAt": "2026-10-29"
         }
       ],
       "searchProjection": "reader"
@@ -127735,12 +127627,6 @@
           "title": "Изображение: MoserB (фото); US Army, Europe and Seventh Army, USAREUR Pam 30-60-1, Part Three, Volume II, 30 July 1975 (иллюстрация); Public domain: photographer release (PD-self) for the photo; US Government work for the illustration.  Подготовленный JPEG сохранён побайтно.",
           "url": "https://commons.wikimedia.org/wiki/File:MUV-1,2,3,4.jpg",
           "accessedAt": "2026-10-29"
-        },
-        {
-          "id": "search199-f2187e34528ed2902309-src",
-          "title": "Изображение: MoserB (фото); US Army, Europe and Seventh Army, USAREUR Pam 30-60-1, Part Three, Volume II, 30 July 1975 (иллюстрация); Public domain: photographer release (PD-self) for the photo; US Government work for the illustration.  Подготовленный JPEG сохранён побайтно.",
-          "url": "https://commons.wikimedia.org/wiki/File:MUV-1,2,3,4.jpg",
-          "accessedAt": "2026-10-29"
         }
       ],
       "searchProjection": "reader"
@@ -127895,12 +127781,6 @@
         },
         {
           "id": "search199-82aa55e4a09b6f3ad4bd-src",
-          "title": "Изображение: Office of the Chief of Ordnance, US War Department, Catalog of Enemy Ordnance Materiel, 1 August 1945; US Military Intelligence Service, Intelligence Bulletin, July 1944; Public domain in the United States; original US Government work.  Подготовленный JPEG сохранён побайтно.",
-          "url": "https://stephentaylorhistorian.com/wp-content/uploads/2020/02/catalogofenemyordnancemateriel.pdf",
-          "accessedAt": "2026-10-29"
-        },
-        {
-          "id": "search199-e403a4b8c055778a18b1-src",
           "title": "Изображение: Office of the Chief of Ordnance, US War Department, Catalog of Enemy Ordnance Materiel, 1 August 1945; US Military Intelligence Service, Intelligence Bulletin, July 1944; Public domain in the United States; original US Government work.  Подготовленный JPEG сохранён побайтно.",
           "url": "https://stephentaylorhistorian.com/wp-content/uploads/2020/02/catalogofenemyordnancemateriel.pdf",
           "accessedAt": "2026-10-29"
