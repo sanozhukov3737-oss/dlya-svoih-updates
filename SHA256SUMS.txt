@@ -36,7 +36,7 @@ a8addf3694d8b7c3b68243c9764b1b86d2484d52b3e57701a95a0f655d6169f6  README.md
 a76f26ef08320db8193297d827b3d93ece05294b5c7b0c4cc5b28e18a293789c  README_APP_124.txt
 f5d4e55701e2244ee6e8fd5a97519097ad5dfb12de272840fe325aaa7919dfe3  README_RU.md
 b15bca64c579f2e821b25060e6fef2bd14830316b1f4f247c64c895c910d94c0  app-0.3.124-source-patch.zip
-b7a87637779f840d579634d49442ef9f9c26f74a99c7e330fc58357e587918d3  app/build.gradle.kts
+245672ae77ba9f2f6a6e8c20203802ca94689fe4396ae4112a982fb734b42dfa  app/build.gradle.kts
 52947b0eaaf58ee7ab160824bb30a19d2d01f2c0d03890c5d59219a7fb5c97c2  app/proguard-rules.pro
 1491415297f52b3d93442d0bf87d8da83fdd3ac79f8990ff84cb821b2e555042  app/schemas/README.md
 5ee32bed45517b5925c5a06f26d716d598aa95f9e879a48a3cc8fc4d066e48b4  app/schemas/ru.dlyasvoih.app.data.local.GuideDatabase/3.json
@@ -755,6 +755,7 @@ eed957830337c5049a6f314f075f320414ad140082f64f66d9ed7eb8cc736c25  app/src/main/a
 18648be6095e6666531a0a662119acf9295aa4cdf7a8132824069e68b3536b2d  app/src/main/assets/images/ied-reference-components-pass30.webp
 f66451617d1486ba9b2bc40dc297d27f1b83accf642657f4328c0231d27d2a78  app/src/main/assets/images/ied-time-pass30.webp
 fef93a669f5f7f6eb61f7f210fbb4bbcc05db3850cd38aa4e09c1c4874310e26  app/src/main/assets/images/ied-victim-operated-pass30.webp
+48aab03a43c0ecd95a1aaa58b6966403d7cfa3eb590e10e1b293e525013767fb  app/src/main/assets/images/m21-view2.webp
 10840d3bbceafe036e6f7d55852bf66457c07016db869ac2edb7c50a20457efd  app/src/main/assets/images/m26-view2.webp
 f57bceb9de1c89092c1dc71deb5719213d7d5fe328cf5c9b0177daf74aba2c71  app/src/main/assets/images/m56-unfolded.webp
 115b10fadcb029377141939f016b43ce881ca9d21e5562c4e3b72dcf851fbe7c  app/src/main/assets/images/manual-v49-atm6.webp
@@ -1718,6 +1719,7 @@ eeb4614bf081e744984d6a9f4e7729c820044f368608771ec0bf4e49030bca16  app/src/main/a
 aeffc7556581ed42e9b7d5413c2b948464c0b0808161860df454c729505cc0dc  app/src/main/assets/images/prb-m409-view2.webp
 bc943c7857a9fcdaa2f795e66d5d50827ce6be353efe92f539f6d58f1f7cace2  app/src/main/assets/images/ptab-190-ptab-1-5-tadss.webp
 73fb1d27178739b4f2d9df0dd7b3f75d338e08a600c8286d370c5c39b786f237  app/src/main/assets/images/ptab-190-ptab-2-5-tadss.webp
+d1fc741f762a5c91f90e2f994882fc088a8f4da2ae91573bdd97c65fbba4b6d0  app/src/main/assets/images/ptmiu-two-configs.webp
 7716b296d179f736843ace36a8454b570822fed824cba73d62b9536424cce7a5  app/src/main/assets/images/quality196-tm28-230.webp
 ca16e4b1bc24a01c06483282ee03acc795040c6e4fc7d339c51ec6499bf99424  app/src/main/assets/images/quality196-tm28-270.webp
 ba17141afa9d4beb57f341e9bd91fe1916470dcf337d86c859b59f5fecc804ed  app/src/main/assets/images/quality196-tm28-274.webp
@@ -3675,6 +3677,7 @@ f8d69df10f5a2808e17553ec40a880e2045de84e6c190c076ebce6fb9b3cfa97  app/src/main/a
 3dec84a957130f54e33d7e316bf66cb82143e6f7d463af47d22de7cff96fdcf8  app/src/main/assets/thumbs/ied-reference-components-pass30.webp
 69d35716dfcb9cf2afc188f2619579e1987c3e3df85de51b4735edd5dedb499e  app/src/main/assets/thumbs/ied-time-pass30.webp
 e1bb6559df02d2bfea4a2fbf38525efbfa4274ac7a08fdb229d4abe4a9db7812  app/src/main/assets/thumbs/ied-victim-operated-pass30.webp
+f03fc8ea5deb98d38dac64f8bc7b3a9070ddd7f1025fa1d58c11bbdd19a495c2  app/src/main/assets/thumbs/m21-view2.webp
 c1f09c7e7dc96dd5608b04c3995b23651d98d79bdea7434860c29f2c5a9d8c0a  app/src/main/assets/thumbs/m26-view2.webp
 bb8b7371a04c32f5782291118c058062446da09a44b67157e61a4ed617099292  app/src/main/assets/thumbs/m56-unfolded.webp
 eb59ce065644ce47ba5652ab34c3097a9830b5b74d300ef686a6f927986a05aa  app/src/main/assets/thumbs/manual-v49-atm6.webp
@@ -4638,6 +4641,7 @@ d4e60a5fc1f214b796d2291808ce6f5e6f5c34c6b95c5c38c0e0a141ed6a93e9  app/src/main/a
 80100708e202ec0259a1d4b90d07809e115bcc0e0f0e1671d59a8f591076d583  app/src/main/assets/thumbs/prb-m409-view2.webp
 688ed42c0349e39c2e8012c8898e6a90e19758b7402c7a108a63b66429cda0ed  app/src/main/assets/thumbs/ptab-190-ptab-1-5-tadss.webp
 06b483eacab631c5c9dd5e0122dc9097b2e7b22c3de41dd09aeb5c0a53869d0c  app/src/main/assets/thumbs/ptab-190-ptab-2-5-tadss.webp
+21574b550c71855fae1c5d302e6d3b5bf8b0bf4b9610bb2c9c097cb3069cc836  app/src/main/assets/thumbs/ptmiu-two-configs.webp
 dd73773d68901403a4a05408681759f5d387a3ec92be73299ac84879efcf35e5  app/src/main/assets/thumbs/quality196-tm28-230.webp
 5ad55723d85783b9045a0ca85f3400bfd098680cbc8e37b11cf46cb7d54a570e  app/src/main/assets/thumbs/quality196-tm28-270.webp
 cf30f022af6f8f20bb3ff2a2f5e486e9bc1f63de9d3eaaaaaea78950bc32d5df  app/src/main/assets/thumbs/quality196-tm28-274.webp
@@ -6403,6 +6407,7 @@ eff4128cd30b87f5f68c65387dae572ff8d35e301a18f6d8b6d31c7f1b4bec28  tools/apply_sc
 2900761fb9c7773d5510a03303e19191f26d1f1f8a7320c0ec3a0f850f24c0f6  tools/apply_second_view_380.py
 cae78a048db0aae24057b8f6de45c3631f9338027c3b1d54c15b694a8368dcce  tools/apply_second_view_381.py
 adbfe36845cb980feea4a6d1217bca7c0244c4240c734d905bcd16990becd5fc  tools/apply_second_view_382.py
+f253fd603fa2d8dc5785c743d8360a53f8210cfa1df2e1b8d4cb1ee13cfb83f6  tools/apply_second_view_383.py
 7de11749301d1cc47ca7f1308af8b8bacf456fae2c77d1fc7cca4af7c67ac348  tools/apply_sensors_368.py
 e89c7214efc9c23089cc47d2cf593063183604423e16a8c57cb023dbe727100a  tools/apply_sheets_rest_336.py
 957a1f36e612c6d5500963b729f3834f1e06ca7bddd1fb13cc33347e97b44e88  tools/apply_small_arms_299.py
