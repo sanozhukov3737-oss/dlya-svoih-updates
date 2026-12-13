@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 388,
-  "catalogVersion": 388,
+  "contentVersion": 389,
+  "catalogVersion": 389,
   "countries": [
     {
       "id": "ru",
@@ -22832,7 +22832,10 @@
         "СТИК-Ф / Stick ИБ",
         "справочная карточка"
       ],
-      "countries": [],
+      "countries": [
+        "us",
+        "ua"
+      ],
       "images": [
         {
           "id": "reference-v7-112-0",
@@ -30462,7 +30465,9 @@
         "Koveshnikov",
         "справочная карточка"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "ref-v9-koveshnikov-v21-0",
@@ -89520,7 +89525,9 @@
         "электронный модуль",
         "MIB"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "atlas-mib-p64-1",
@@ -121191,7 +121198,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-voronin",
@@ -121457,7 +121466,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-rgu40",
@@ -121613,7 +121624,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-rgu39",
@@ -121661,7 +121674,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-rgu",
@@ -121709,7 +121724,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v255-rpg43",
@@ -122164,7 +122181,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v223-07-rgu38",
@@ -122266,7 +122285,9 @@
         "историческая граната",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-rdultovsky",
@@ -123158,7 +123179,9 @@
         "историческая мортира",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-bottle",
@@ -123206,7 +123229,9 @@
         "историческая мортира",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-signal",
@@ -123502,7 +123527,9 @@
         "историческая мина",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-pomz37",
@@ -123918,7 +123945,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-br271",
@@ -124216,7 +124245,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-shvak-hei",
@@ -124264,7 +124295,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-br167p",
@@ -124312,7 +124345,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-br243p",
@@ -124360,7 +124395,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v263-br271p",
@@ -124408,7 +124445,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "search199-89a398c56d19ecdae41d",
@@ -124462,7 +124501,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-br365p",
@@ -124510,7 +124551,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v263-shvak-bz",
@@ -124558,7 +124601,9 @@
         "исторический артиллерийский боеприпас",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v263-shvak-pt",
@@ -124864,7 +124909,9 @@
         "исторический патрон или пуля",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "fr"
+      ],
       "images": [],
       "sources": [
         {
@@ -124896,7 +124943,9 @@
         "исторический патрон или пуля",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "fr"
+      ],
       "images": [],
       "sources": [
         {
@@ -124928,7 +124977,9 @@
         "исторический патрон или пуля",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "su"
+      ],
       "images": [
         {
           "id": "reconstruction-v261-bz762",
@@ -124976,7 +125027,9 @@
         "исторический патрон или пуля",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "su"
+      ],
       "images": [
         {
           "id": "search199-e963b7ca8748d6f81c33",
@@ -125030,7 +125083,9 @@
         "исторический гранатный запал",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "be"
+      ],
       "images": [
         {
           "id": "reconstruction-v263-br24",
@@ -125078,7 +125133,9 @@
         "исторический гранатный запал",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "be"
+      ],
       "images": [],
       "sources": [
         {
@@ -125160,7 +125217,9 @@
         "исторический гранатный запал",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v255-charushin",
@@ -125208,7 +125267,9 @@
         "исторический гранатный запал",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v262-uzrg",
@@ -125256,7 +125317,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v264-agm1",
@@ -125304,7 +125367,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v264-apuv",
@@ -125408,7 +125473,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [],
       "sources": [
         {
@@ -125540,7 +125607,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v257-a20",
@@ -125921,7 +125990,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [],
       "sources": [
         {
@@ -125953,7 +126024,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v256-k6",
@@ -126001,7 +126074,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v257-k6m",
@@ -126147,7 +126222,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v256-mg201",
@@ -126195,7 +126272,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v256-mg202",
@@ -126243,7 +126322,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "it"
+      ],
       "images": [
         {
           "id": "reconstruction-v263-81ir",
@@ -126291,7 +126372,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v264-kv4",
@@ -126471,7 +126554,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "cs"
+      ],
       "images": [
         {
           "id": "reconstruction-v264-azn34",
@@ -126519,7 +126604,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [
         {
           "id": "reconstruction-v228-ktmz1",
@@ -126667,7 +126754,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "ru"
+      ],
       "images": [],
       "sources": [
         {
@@ -127751,7 +127840,9 @@
         "исторический взрыватель или воспламенитель",
         "PDF 2026-10-28"
       ],
-      "countries": [],
+      "countries": [
+        "de"
+      ],
       "images": [
         {
           "id": "search199-e403a4b8c055778a18b1",

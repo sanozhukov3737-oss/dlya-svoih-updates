@@ -294,3 +294,45 @@ class VerificationDateTests(unittest.TestCase):
                 failures.append((card['id'], verified, latest))
         self.assertEqual([], failures[:10],
                          '%d карточек, проверенных раньше собственных источников' % len(failures))
+
+
+class CountryFieldTests(unittest.TestCase):
+    """Страна, названная в таблице карточки, должна попадать в поле `countries`.
+
+    Поле питает меню стран и фильтр «Страна → …». В каталоге было 45 карточек, где таблица прямо
+    говорит «Страна по листу | Россия», а поле оставалось пустым: читатель видел страну в карточке,
+    но не мог найти её через фильтр.
+    """
+
+    ROW = __import__('re').compile(r'\|\s*([^|]*?(?:страна|происхожд)[^|]*?)\s*\|\s*([^|]*?)\s*\|',
+                                   __import__('re').I)
+    SKIP_LABELS = ('исходная ссылка', 'редакция')
+    SKIP_VALUES = ('проверяется', 'не установлен', 'не подтвержд', 'спорн', 'неизвест')
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def test_named_country_is_not_lost(self):
+        failures = []
+        for card in self.data['cards']:
+            if card.get('countries'):
+                continue
+            for match in self.ROW.finditer(card['body']):
+                label = match.group(1).strip().lower()
+                value = match.group(2).strip()
+                if any(skip in label for skip in self.SKIP_LABELS):
+                    continue
+                if any(skip in value.lower() for skip in self.SKIP_VALUES):
+                    continue
+                # значения-страны перечислены в tools/apply_country_field_389.py
+                if value.lower().strip(' .') in {
+                        'россия', 'russia', 'ссср', 'ussr', 'франция', 'france', 'бельгия',
+                        'belgium', 'бельгия (belgium)', 'италия', 'italy', 'чехословакия',
+                        'czechoslovakia', 'германия', 'germany', 'сша', 'usa',
+                        'великобритания', 'united kingdom', 'китай', 'china', 'швеция', 'sweden',
+                        'польша', 'poland', 'украина', 'ukraine'}:
+                    failures.append((card['id'], value))
+        self.assertEqual([], failures[:10],
+                         '%d карточек с названной в таблице страной и пустым countries'
+                         % len(failures))
