@@ -53,8 +53,8 @@ bbcbf90b5019c4759972f0eaa9e11795fd497c72a8dbfcc21633864a4d1bf371  app/src/androi
 7a2a9bc1d49554651f590da4ca7edac7c714ef43a2862cd40283cc9c260f8391  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/OfflineModelViewerTest.kt
 756fdc1f88e538178588b43e5d165338ab255d05e65f3ca106709c7d6b6bcd02  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/OptionalFeatures139Test.kt
 8e105bfb5851ca30efe0f7270df8f9523495956376492b3650ed2c39e002a8ee  app/src/main/AndroidManifest.xml
-b61ebd7ef23174f2864dc981387601e9d06df48c9694e53d365f1889cc379bd3  app/src/main/assets/database/content-version.txt
-dd20b681e717b872e9934753c347650dce4ba7070ab8430567ec437df5281929  app/src/main/assets/database/guide-v29.db
+b0f640876341d9792de532c827476f41d2de166572c0e7b1c5e9d0f377304b73  app/src/main/assets/database/content-version.txt
+e4c08c48c235c15be984b358528e5e4ecdc9a62d4b6e11e4fc59ddba3ac5c6b1  app/src/main/assets/database/guide-v29.db
 8ff10792da374979aa64b8269f90747d39fed23a10f2df9c79d6efc190b232e4  app/src/main/assets/images/ao-v208-ao-v208-de-az39.webp
 c83610c418efe03e3817b48834c8482f9b3d75b1c59bddc62672516d1cc9bfd9  app/src/main/assets/images/ao-v208-ao-v208-de-az5045.webp
 2d0cc352c15cd77d8218205bab88a947dc77cc031adc7f6c069184cccf30d977  app/src/main/assets/images/ao-v208-ao-v208-de-pzgr18.webp
@@ -224,6 +224,7 @@ c7304e095bc5ee4f919bafdcc4567e83b7c3b842fa9f96d8be314edfb6db53f0  app/src/main/a
 416555feccd615fa55a94c7ddbb7f1116dcd99af343750ec728629b8c930672a  app/src/main/assets/images/atlas-xy-mos-p69-1.webp
 fe3a5606238b3abc60b8d7ccea8aba4be605ba1df35aaf2b808cb1bf4e98145b  app/src/main/assets/images/atlas-yuhhu-p49-0.webp
 9970bab3a2f4be4b200f905871fd5af0ba523e9f461087af4503c554c0205e80  app/src/main/assets/images/atlas-yuhhu-p49-1.webp
+fe18cde6a9fcf8b1df9359aa20595d5b5ad41357d3f5ae7d7be89506ed54e577  app/src/main/assets/images/beshumi-w1-view2.webp
 0adf5f74e360b39da97aad16cbba2e493622ed59e36003ea64eda885a83748a6  app/src/main/assets/images/card.webp
 fba5e68cff8780fd7d7732de99bae407b8041bdbd873261fd652fa9764218fe6  app/src/main/assets/images/catalog.webp
 0438f1ceaee5b8794215e4d95bc9c76547f5d43d2b0387259dab41091edc47dc  app/src/main/assets/images/commons-v48-3b30.webp
@@ -752,6 +753,7 @@ eed957830337c5049a6f314f075f320414ad140082f64f66d9ed7eb8cc736c25  app/src/main/a
 18648be6095e6666531a0a662119acf9295aa4cdf7a8132824069e68b3536b2d  app/src/main/assets/images/ied-reference-components-pass30.webp
 f66451617d1486ba9b2bc40dc297d27f1b83accf642657f4328c0231d27d2a78  app/src/main/assets/images/ied-time-pass30.webp
 fef93a669f5f7f6eb61f7f210fbb4bbcc05db3850cd38aa4e09c1c4874310e26  app/src/main/assets/images/ied-victim-operated-pass30.webp
+10840d3bbceafe036e6f7d55852bf66457c07016db869ac2edb7c50a20457efd  app/src/main/assets/images/m26-view2.webp
 115b10fadcb029377141939f016b43ce881ca9d21e5562c4e3b72dcf851fbe7c  app/src/main/assets/images/manual-v49-atm6.webp
 333dcbe634abe7d6f8aaab9afc16f0b95531194c4f9631159841a551fabc2c0b  app/src/main/assets/images/manual-v49-m131.webp
 ad010567de605f77215874638a025be7e55be4ed3ab1da9bd71bf48b7a269df7  app/src/main/assets/images/manual-v49-m6-fuze.webp
@@ -2606,6 +2608,7 @@ aee458b0fe0e6758ead5d6ffb9024ad80f0e9dbc95cbf83c4cb94620f01091bf  app/src/main/a
 990432e50af0dc414085d9cdb3e0b6fce53f28b3358e08047bede458ce69e8b0  app/src/main/assets/images/school4-f882a9e415bb.jpg
 aeedd30a760186250b0da33de597911ba1771fc8e877822dc49e0234af7d9739  app/src/main/assets/images/school4-fd4baeb71bf5.jpg
 ed44763107bace088cbf3df2bdddfef366383dcb9d87f0dc89b3d731361b1c1b  app/src/main/assets/images/school4-fe74e34ce2b2.jpg
+0a41032f9bb8f1335b94a52d7c401f98fcfa98558cdf0de7127576d641fbdc29  app/src/main/assets/images/school4-smi44-view2.webp
 b318350b491eee61c6ed586e5e0d84797b2c627496673c86ae3e0b635f7b853c  app/src/main/assets/images/school5-0144159fe6c4.jpg
 45740c76d441a4b1fc95dcaa1de620c5ef403a56c9c0bfbf5b15ad6fc468ace6  app/src/main/assets/images/school5-01f147d4f977.jpg
 825eeef72ea3c819d7b330437aa3562928d3fb8c559ad38ce5165dd829dc7195  app/src/main/assets/images/school5-0696b5528320.jpg
@@ -2830,6 +2833,7 @@ ad8f16fde4b91b094168670c6e55e502f3b1cd78599b5c326cc582b057d94368  app/src/main/a
 8f9e3512df9cfa7bac47865fd12b99953fa33b34d6178fa3ce9da589ac12c160  app/src/main/assets/images/svo-sources-v20-0.webp
 a0ba3fb532418bc0d1277543b7fc12be84724271ea63bee7289e51bf49af1a07  app/src/main/assets/images/svo-uncrewed-ground-vehicles-v20-0.webp
 5f92460552e83045ecf23adf3d63d9b2e5fae5695720bc1ece2c45740024f0bc  app/src/main/assets/images/svo-zala-z16-family-v17-0.webp
+1c6f1d803810d54da908bf96b5cf8674025979be35c740f9ecc38cb40962fe7e  app/src/main/assets/images/tm-series-view2.webp
 0182e1319e45901248f69cc2e61a9d7a9c5ce0c9395369357928687cbbaad1be  app/src/main/assets/images/uavref-ibm-02.webp
 5564baad6924ab4a739d4c499e83d33275478e2d79eb0c4f1cf34c96d96f7e3e  app/src/main/assets/images/uavref-ibm-05.webp
 4b6b8019ca03ce38f9cc008a97a9657c7d561bc611e34a1ae1baed00fad56e54  app/src/main/assets/images/uavref-ibm-1.webp
@@ -3134,6 +3138,7 @@ a6863709e4b4f835a35ff3e5f1dfb2b04b5f316f4d04934db3f2b80faf3248a3  app/src/main/a
 8e2e1533f56764fee0e9185bc1e9af42c5046d45ca6e5ba7776c10260ad1646e  app/src/main/assets/thumbs/atlas-xy-mos-p69-1.webp
 da723bac24a2d98c4dfeced68cae85afa99e53a4c77d4f3e1a5e7398b04102f7  app/src/main/assets/thumbs/atlas-yuhhu-p49-0.webp
 185cef775f55cc14004c73cbffe4ffc0c94c11e9b0158a0f70c61bdbd5c58fa7  app/src/main/assets/thumbs/atlas-yuhhu-p49-1.webp
+6def795b7a4bcf57e0cf573d9853f207b076a017a4e862c4bd2a6561784649cc  app/src/main/assets/thumbs/beshumi-w1-view2.webp
 a70106c980e536cf5a6a32b43e3beb74e74b2443104bcd68a697fb03670028b6  app/src/main/assets/thumbs/card.webp
 4113515d569ac77a1f56b4da1e5de4f3afb0e607ee82ef76acd174465734d45b  app/src/main/assets/thumbs/catalog.webp
 edd52d68622b763654b7bf5d5330e9b45e94e510cf45a4432265a226edc77768  app/src/main/assets/thumbs/commons-v48-3b30.webp
@@ -3662,6 +3667,7 @@ f8d69df10f5a2808e17553ec40a880e2045de84e6c190c076ebce6fb9b3cfa97  app/src/main/a
 3dec84a957130f54e33d7e316bf66cb82143e6f7d463af47d22de7cff96fdcf8  app/src/main/assets/thumbs/ied-reference-components-pass30.webp
 69d35716dfcb9cf2afc188f2619579e1987c3e3df85de51b4735edd5dedb499e  app/src/main/assets/thumbs/ied-time-pass30.webp
 e1bb6559df02d2bfea4a2fbf38525efbfa4274ac7a08fdb229d4abe4a9db7812  app/src/main/assets/thumbs/ied-victim-operated-pass30.webp
+c1f09c7e7dc96dd5608b04c3995b23651d98d79bdea7434860c29f2c5a9d8c0a  app/src/main/assets/thumbs/m26-view2.webp
 eb59ce065644ce47ba5652ab34c3097a9830b5b74d300ef686a6f927986a05aa  app/src/main/assets/thumbs/manual-v49-atm6.webp
 089b52a6346a679d0483103de04a2866962b01f79699aaf3db302c5299020514  app/src/main/assets/thumbs/manual-v49-m131.webp
 4c0cc54e30ce962f89c2e78d7bf8bd130ee717da852642e7dc4f778b2732df29  app/src/main/assets/thumbs/manual-v49-m6-fuze.webp
@@ -5516,6 +5522,7 @@ cd18d1e78a5ffcc5da72f0bec5bc9a277d372c50397ec01eb4542624646ce474  app/src/main/a
 fd261288ac5a3f5bb9a7b99a58ac8319d498f6ce46e3a9903019b41598585022  app/src/main/assets/thumbs/school4-f882a9e415bb.jpg
 2466eb813c9c148d7b253d916fd2d7be6f7b1b595ba8e84eb89d982b3912e3ed  app/src/main/assets/thumbs/school4-fd4baeb71bf5.jpg
 032347ac2589e9e42b0751db50e310b0d093846e0cd106d37fcd1d77a35639c8  app/src/main/assets/thumbs/school4-fe74e34ce2b2.jpg
+f8094e64f01dd7e1d9cecb6400fa69fe1b7f678931f2f3ab18248df346dc07b5  app/src/main/assets/thumbs/school4-smi44-view2.webp
 dea264a0d6d9cf0f9d93028567365234747507f912e54d3775c09d2d0118479c  app/src/main/assets/thumbs/school5-0144159fe6c4.jpg
 dcef55af1d2a53248edddebac1a0e0fafbb31d018a392e7354568c8b31b618f5  app/src/main/assets/thumbs/school5-01f147d4f977.jpg
 8abfd188bb3653fc37b322b8f2b39d047b0f244db22f4c2e7be77c5d9af1c83a  app/src/main/assets/thumbs/school5-0696b5528320.jpg
@@ -5740,6 +5747,7 @@ c3b42e0df77dca69aa12577a8b9d16da1286959c50b5d6c66c8e6781ef97a612  app/src/main/a
 3f307d45a7e5a0cb7d0cfcdb23d95a7fafd4f68990e83ef3f309caa47193ed98  app/src/main/assets/thumbs/svo-sources-v20-0.webp
 ba34f932c8bce0d305cfb69edeb37edc833d75810b8299fe592b2d0b7773ab52  app/src/main/assets/thumbs/svo-uncrewed-ground-vehicles-v20-0.webp
 47ccf676de6d40de65c0feb1090f2b4e780b6d790629d0b42d72e2b9f4172727  app/src/main/assets/thumbs/svo-zala-z16-family-v17-0.webp
+e51006858403342cfc9d2e610a11a4fd3c047b87e48d25dc946b93987605c29d  app/src/main/assets/thumbs/tm-series-view2.webp
 cbfc247de0dd57d10f26d8b17fea5853fbfeb1c928a1f66919ee121b40770dc3  app/src/main/assets/thumbs/uavref-ibm-02.webp
 4bb6a4dfd7b181e9a700864f963ad0595aaa2b429bf87bd7cb4a9163f41a8a12  app/src/main/assets/thumbs/uavref-ibm-05.webp
 9b479ef221edfb5d0f2012a62e1607ff9d2654c53b1a2a3599b6ca825b513496  app/src/main/assets/thumbs/uavref-ibm-1.webp
@@ -6031,7 +6039,7 @@ a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  baselineprofil
 a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  benchmark/src/main/AndroidManifest.xml
 4810f197b279c2e96a4c6554320e96c997f928e98f7325cb14806c93ed84ed3a  benchmark/src/main/java/ru/dlyasvoih/benchmark/GuideBenchmarks.kt
 996107d8c032620faa44e14665d8855848dca8dafc37d683723c683adc3a91fe  build.gradle.kts
-555d876ef2821e5ee366e8f3b17692742f44afc97bad5fde7af277225e247bc5  content/catalog.json
+05687ea173ff8e1683f49de363ee9e54880a74ba8411dddd8d42fbde4b8f53c1  content/catalog.json
 669e95b930272cda327099c81e9cbfdb7b289f27d9a1ffb5692834e404090562  content/first_aid_review_v190.json
 7f6bffecd785056d89c2e43d6af7d7f30e81c4fc53315eb4e80861b76d669c45  content/inputs/pdf198-assets-manifest.json
 5ad31bcd5caa99317541d63513599f300c9fd07ce033ac01e3c766fa9b3090fb  content/inputs/school198-assets-manifest.json
@@ -6380,6 +6388,7 @@ ae6e1a1469adaeeb36645068291c26150d6e8869a9a876516fd6e7ad7370fd93  tools/apply_re
 eff4128cd30b87f5f68c65387dae572ff8d35e301a18f6d8b6d31c7f1b4bec28  tools/apply_school_images_198.py
 9ccbd9bc0fe699be1c624cc3b5e706ae23d7157a62f4444b3d6fbe6d285499f1  tools/apply_school_memos_283.py
 7143fb9c47086b9e35146e59cf09f0284f17c835b9b0e8ea22bf2842967738e5  tools/apply_school_memos_284.py
+2900761fb9c7773d5510a03303e19191f26d1f1f8a7320c0ec3a0f850f24c0f6  tools/apply_second_view_380.py
 7de11749301d1cc47ca7f1308af8b8bacf456fae2c77d1fc7cca4af7c67ac348  tools/apply_sensors_368.py
 e89c7214efc9c23089cc47d2cf593063183604423e16a8c57cb023dbe727100a  tools/apply_sheets_rest_336.py
 957a1f36e612c6d5500963b729f3834f1e06ca7bddd1fb13cc33347e97b44e88  tools/apply_small_arms_299.py
