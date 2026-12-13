@@ -120,3 +120,77 @@ class ImageVariantTests(unittest.TestCase):
                 if 'ранее использованного снимка' in image.get('caption', ''):
                     failures.append((card['id'], image['id']))
         self.assertEqual([], failures[:10])
+
+
+class SafetySectionTests(unittest.TestCase):
+    """Боеприпас без раздела «При обнаружении» — это карточка без инструкции по безопасности.
+
+    Кнопка «Поделиться» вытягивает из карточки именно этот раздел (`buildShareText` →
+    `findingsSection` в DetailScreen.kt). Если раздела нет, в пересланном тексте не остаётся ни
+    слова о том, что предмет нельзя трогать, — поэтому раздел проверяется здесь, а не глазами.
+    """
+
+    MINE_CATEGORIES = {'mines-antipersonnel', 'mines-antitank', 'mines-antibottom', 'mines-special',
+                       'mines-naval', 'mines-antivehicle', 'mines-antiland', 'mine-fuzes'}
+    EXEMPT_CATEGORIES = {'engineering-reference', 'reference', 'engineering',
+                         'target-sensors-boards'}
+    EXEMPT_IDS = {'suspected-object', 'ammo-reference-scope', 'sensors-contact-overview',
+                  'sensors-noncontact-overview', 'sensors-initiation-boards-overview'}
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def test_every_ammunition_card_has_the_safety_section(self):
+        failures = []
+        for card in self.data['cards']:
+            if card['section'] != 'AMMUNITION':
+                continue
+            if card['categoryId'] in self.EXEMPT_CATEGORIES or card['id'] in self.EXEMPT_IDS:
+                continue
+            if '## При обнаружении' not in card['body']:
+                failures.append((card['id'], card['categoryId']))
+        self.assertEqual([], failures[:10],
+                         '%d карточек боеприпасов без раздела «При обнаружении»' % len(failures))
+
+    def test_the_safety_section_actually_says_what_not_to_do(self):
+        """Раздел должен содержать запрет, а не общую фразу.
+
+        Формулировок в каталоге несколько («не приближайтесь», «не трогайте», вариант с оговоркой
+        про мину), и сводить их к одной не нужно: важно, что запрет в разделе есть.
+        """
+        failures = []
+        for card in self.data['cards']:
+            blocks = paragraphs(card['body'])
+            for index, block in enumerate(blocks):
+                if block != '## При обнаружении':
+                    continue
+                body = []
+                for following in blocks[index + 1:]:
+                    if following.startswith('##'):
+                        break
+                    body.append(following)
+                text = ' '.join(body).lower()
+                if not body or ('не приближайтесь' not in text and 'не трогайте' not in text):
+                    failures.append(card['id'])
+        self.assertEqual([], failures[:10],
+                         '%d карточек с пустым или бессодержательным разделом «При обнаружении»'
+                         % len(failures))
+
+    def test_no_image_section_that_only_repeats_the_caption(self):
+        """Раздел, который сообщает «фото не добавлено» в карточке с фотографией, — противоречие."""
+        boilerplate = {
+            'Наружный вид приведён по странице, указанной в подписи; исходная окраска сохранена.',
+            'Отдельный подтверждённый наружный вид этого исполнения в карточку не добавлен.',
+        }
+        failures = []
+        for card in self.data['cards']:
+            blocks = paragraphs(card['body'])
+            for index, block in enumerate(blocks):
+                if block != '## Иллюстрация' or index + 1 >= len(blocks):
+                    continue
+                if blocks[index + 1] in boilerplate and card.get('images'):
+                    failures.append(card['id'])
+        self.assertEqual([], failures[:10],
+                         '%d карточек с пустым разделом «Иллюстрация» при наличии фото'
+                         % len(failures))
