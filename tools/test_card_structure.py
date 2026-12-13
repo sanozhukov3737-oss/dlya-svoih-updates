@@ -144,8 +144,8 @@ class SafetySectionTests(unittest.TestCase):
     def test_every_ammunition_card_has_the_safety_section(self):
         failures = []
         for card in self.data['cards']:
-            if card['section'] != 'AMMUNITION':
-                continue
+            if card['section'] != 'AMMUNITION' or card.get('archived'):
+                continue          # архивные записи скрыты в приложении и содержат только след слияния
             if card['categoryId'] in self.EXEMPT_CATEGORIES or card['id'] in self.EXEMPT_IDS:
                 continue
             if '## При обнаружении' not in card['body']:
@@ -282,6 +282,8 @@ class VerificationDateTests(unittest.TestCase):
     def test_verification_is_not_earlier_than_the_newest_source(self):
         failures = []
         for card in self.data['cards']:
+            if card.get('archived'):
+                continue
             verified = card.get('verifiedAt')
             if not verified:
                 continue
