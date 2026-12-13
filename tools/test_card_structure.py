@@ -194,3 +194,36 @@ class SafetySectionTests(unittest.TestCase):
         self.assertEqual([], failures[:10],
                          '%d карточек с пустым разделом «Иллюстрация» при наличии фото'
                          % len(failures))
+
+
+class StatusTokenTests(unittest.TestCase):
+    """`modelStatus` — токен, а не фраза: приложение и схема БД ждут латиницу в kebab-case."""
+
+    TOKEN = __import__('re').compile(r'^[a-z][a-z0-9]*(-[a-z0-9_]+)*$')
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def test_model_status_is_a_latin_token(self):
+        failures = [(card['id'], card.get('modelStatus')) for card in self.data['cards']
+                    if not self.TOKEN.match(card.get('modelStatus', ''))]
+        self.assertEqual([], failures[:10], '%d карточек с нетипичным modelStatus' % len(failures))
+
+    def test_characteristics_section_is_not_a_second_title(self):
+        """Раздел «Характеристики» не должен состоять из одной строки «Класс»."""
+        failures = []
+        for card in self.data['cards']:
+            blocks = paragraphs(card['body'])
+            for index, block in enumerate(blocks):
+                if block != '## Характеристики' or index + 1 >= len(blocks):
+                    continue
+                if not blocks[index + 1].startswith('|'):
+                    continue
+                rows = [line for line in blocks[index + 1].split('\n') if line.startswith('|')][2:]
+                keys = [row.strip('|').split('|')[0].strip() for row in rows]
+                if len(rows) == 1 and keys[0] in ('Класс', 'Категория', 'Обозначение', 'Тип'):
+                    failures.append(card['id'])
+        self.assertEqual([], failures[:10],
+                         '%d карточек с таблицей характеристик из одной строки-повтора'
+                         % len(failures))
