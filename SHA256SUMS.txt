@@ -53,8 +53,8 @@ bbcbf90b5019c4759972f0eaa9e11795fd497c72a8dbfcc21633864a4d1bf371  app/src/androi
 7a2a9bc1d49554651f590da4ca7edac7c714ef43a2862cd40283cc9c260f8391  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/OfflineModelViewerTest.kt
 756fdc1f88e538178588b43e5d165338ab255d05e65f3ca106709c7d6b6bcd02  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/OptionalFeatures139Test.kt
 8e105bfb5851ca30efe0f7270df8f9523495956376492b3650ed2c39e002a8ee  app/src/main/AndroidManifest.xml
-40fdd581c78f064c643714cca26d1a4046e1a3218b693a58b14ff16b1e2d110e  app/src/main/assets/database/content-version.txt
-77d598bb1fc567a73d0b5ad5eb40d17ac8e9b75bb6d6b06cde34bbc3d6b4318a  app/src/main/assets/database/guide-v29.db
+c0e45f5672f7bccf37453741c4a5243d040e3f5b3ca78e7c89c75d9e34c2d4ac  app/src/main/assets/database/content-version.txt
+66291d7645bb6f8d69a96213d89aefe7a38dc3ce6d07a0f8117e798d97892870  app/src/main/assets/database/guide-v29.db
 8ff10792da374979aa64b8269f90747d39fed23a10f2df9c79d6efc190b232e4  app/src/main/assets/images/ao-v208-ao-v208-de-az39.webp
 c83610c418efe03e3817b48834c8482f9b3d75b1c59bddc62672516d1cc9bfd9  app/src/main/assets/images/ao-v208-ao-v208-de-az5045.webp
 2d0cc352c15cd77d8218205bab88a947dc77cc031adc7f6c069184cccf30d977  app/src/main/assets/images/ao-v208-ao-v208-de-pzgr18.webp
@@ -580,6 +580,8 @@ ec12de07267522a13ee8902557ebd0c573c9d3415f00ba6f9f7a8a1467ba712f  app/src/main/a
 3ce4c40a6f9fab191050745a85c7e53caf6f6aab1a3fa835f859747c6c529e4d  app/src/main/assets/images/grenade-rgo88-ccby4.webp
 77b9a453f4f70beecc93ee52928b5bba79b2f6d57db3396413636b4f431f52d2  app/src/main/assets/images/grenade-rkg3-wikimedia-pd.webp
 5a89fb051d7b7d4823ffa1b9692b60d82f89a29515a789d4652a2e8be74eb480  app/src/main/assets/images/grenade-vog25m-maks2015-ccby4.webp
+f09d5cd780b2aa2a303ca949f11242498269e9aba08c10b9ccd0471c8ad6beab  app/src/main/assets/images/gs-mkiv-views.webp
+fdbd34bb198b2dcfc395b86e3994f165c9509ef66055e353dea0bba6b8a7f787  app/src/main/assets/images/gs-mkv-parts.webp
 f2cc30a8819b4f774e74035184b58388d3cffcf2bb216f84d27c8fec777c1ec6  app/src/main/assets/images/handbookref-82-mm-mina-dlya-bpla-pkhz.webp
 59058bda3a7ed896c5939545e94018c8bdacbf075d7ca7a4300be617b6615569  app/src/main/assets/images/handbookref-av-23u-external-outline.webp
 61d7831f14fe038e47d7e4e9b474350db4d5954e801454926136583ba2ba0e7c  app/src/main/assets/images/handbookref-ba-7-shershen.webp
@@ -754,6 +756,7 @@ eed957830337c5049a6f314f075f320414ad140082f64f66d9ed7eb8cc736c25  app/src/main/a
 f66451617d1486ba9b2bc40dc297d27f1b83accf642657f4328c0231d27d2a78  app/src/main/assets/images/ied-time-pass30.webp
 fef93a669f5f7f6eb61f7f210fbb4bbcc05db3850cd38aa4e09c1c4874310e26  app/src/main/assets/images/ied-victim-operated-pass30.webp
 10840d3bbceafe036e6f7d55852bf66457c07016db869ac2edb7c50a20457efd  app/src/main/assets/images/m26-view2.webp
+f57bceb9de1c89092c1dc71deb5719213d7d5fe328cf5c9b0177daf74aba2c71  app/src/main/assets/images/m56-unfolded.webp
 115b10fadcb029377141939f016b43ce881ca9d21e5562c4e3b72dcf851fbe7c  app/src/main/assets/images/manual-v49-atm6.webp
 333dcbe634abe7d6f8aaab9afc16f0b95531194c4f9631159841a551fabc2c0b  app/src/main/assets/images/manual-v49-m131.webp
 ad010567de605f77215874638a025be7e55be4ed3ab1da9bd71bf48b7a269df7  app/src/main/assets/images/manual-v49-m6-fuze.webp
@@ -3497,6 +3500,8 @@ a54e3f24ace4546d285458113f5673ef74f84254031b436c2a45c961b774bfab  app/src/main/a
 907545038d7110c426de4d1a28f02e0b8837b9490741756c7f697e21acb66b83  app/src/main/assets/thumbs/grenade-rgo88-ccby4.webp
 700fc82c7cfb943b26af97f2e3723d34196fd4bfda01c6dab65bd28434fa6cf9  app/src/main/assets/thumbs/grenade-rkg3-wikimedia-pd.webp
 e308f0f966d6bde48e25d2c1db6ca712e450ce80eaeddcf82bf9e5db311907dd  app/src/main/assets/thumbs/grenade-vog25m-maks2015-ccby4.webp
+7e3f91594d45a67b17d6356fe563ae0c44c964e2a6f1c2b2766578c3f0f49249  app/src/main/assets/thumbs/gs-mkiv-views.webp
+e850dbc2d15641bbe7a5238525c07921431212e26df93cc0132c21e507e66f1f  app/src/main/assets/thumbs/gs-mkv-parts.webp
 2813aa550596bbe22a1cabceddb2a1578de52ec9e760841bd5d78a8d09c822c7  app/src/main/assets/thumbs/handbookref-82-mm-mina-dlya-bpla-pkhz.webp
 7fae9a5df1e734c1585d714cbae1044c813ca3187bf3821749d30bff65f578af  app/src/main/assets/thumbs/handbookref-av-23u-external-outline.webp
 aae397750add30b5b694e6489e466cd33b5f68ad0765903424b664364e521320  app/src/main/assets/thumbs/handbookref-ba-7-shershen.webp
@@ -3671,6 +3676,7 @@ f8d69df10f5a2808e17553ec40a880e2045de84e6c190c076ebce6fb9b3cfa97  app/src/main/a
 69d35716dfcb9cf2afc188f2619579e1987c3e3df85de51b4735edd5dedb499e  app/src/main/assets/thumbs/ied-time-pass30.webp
 e1bb6559df02d2bfea4a2fbf38525efbfa4274ac7a08fdb229d4abe4a9db7812  app/src/main/assets/thumbs/ied-victim-operated-pass30.webp
 c1f09c7e7dc96dd5608b04c3995b23651d98d79bdea7434860c29f2c5a9d8c0a  app/src/main/assets/thumbs/m26-view2.webp
+bb8b7371a04c32f5782291118c058062446da09a44b67157e61a4ed617099292  app/src/main/assets/thumbs/m56-unfolded.webp
 eb59ce065644ce47ba5652ab34c3097a9830b5b74d300ef686a6f927986a05aa  app/src/main/assets/thumbs/manual-v49-atm6.webp
 089b52a6346a679d0483103de04a2866962b01f79699aaf3db302c5299020514  app/src/main/assets/thumbs/manual-v49-m131.webp
 4c0cc54e30ce962f89c2e78d7bf8bd130ee717da852642e7dc4f778b2732df29  app/src/main/assets/thumbs/manual-v49-m6-fuze.webp
@@ -6045,7 +6051,7 @@ a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  baselineprofil
 a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  benchmark/src/main/AndroidManifest.xml
 4810f197b279c2e96a4c6554320e96c997f928e98f7325cb14806c93ed84ed3a  benchmark/src/main/java/ru/dlyasvoih/benchmark/GuideBenchmarks.kt
 996107d8c032620faa44e14665d8855848dca8dafc37d683723c683adc3a91fe  build.gradle.kts
-f2cde587078c3fe8636a9126b7c2068224891161d7f591a04e37cfc601a8a738  content/catalog.json
+a689b23b36cdc0a0f640f7a80ca389fedeaf4d6f4abd2afad12bbd79e4b3db4c  content/catalog.json
 669e95b930272cda327099c81e9cbfdb7b289f27d9a1ffb5692834e404090562  content/first_aid_review_v190.json
 7f6bffecd785056d89c2e43d6af7d7f30e81c4fc53315eb4e80861b76d669c45  content/inputs/pdf198-assets-manifest.json
 5ad31bcd5caa99317541d63513599f300c9fd07ce033ac01e3c766fa9b3090fb  content/inputs/school198-assets-manifest.json
@@ -6396,6 +6402,7 @@ eff4128cd30b87f5f68c65387dae572ff8d35e301a18f6d8b6d31c7f1b4bec28  tools/apply_sc
 7143fb9c47086b9e35146e59cf09f0284f17c835b9b0e8ea22bf2842967738e5  tools/apply_school_memos_284.py
 2900761fb9c7773d5510a03303e19191f26d1f1f8a7320c0ec3a0f850f24c0f6  tools/apply_second_view_380.py
 cae78a048db0aae24057b8f6de45c3631f9338027c3b1d54c15b694a8368dcce  tools/apply_second_view_381.py
+adbfe36845cb980feea4a6d1217bca7c0244c4240c734d905bcd16990becd5fc  tools/apply_second_view_382.py
 7de11749301d1cc47ca7f1308af8b8bacf456fae2c77d1fc7cca4af7c67ac348  tools/apply_sensors_368.py
 e89c7214efc9c23089cc47d2cf593063183604423e16a8c57cb023dbe727100a  tools/apply_sheets_rest_336.py
 957a1f36e612c6d5500963b729f3834f1e06ca7bddd1fb13cc33347e97b44e88  tools/apply_small_arms_299.py
