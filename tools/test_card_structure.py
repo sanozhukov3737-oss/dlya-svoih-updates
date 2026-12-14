@@ -378,3 +378,51 @@ class NumericCellTests(unittest.TestCase):
         self.assertEqual([], failures[:10],
                          '%d строк, где в поле с единицами лежит описание изделия'
                          % len(failures))
+
+
+class ValueSanityTests(unittest.TestCase):
+    """Ячейка значения должна что-то сообщать и подходить к своему параметру.
+
+    Три дефекта из партии 392, которые ловятся здесь:
+    * значение дословно повторяет название параметра («Осветительный состав | Осветительный
+      состав»);
+    * в поле года стоит единица массы/длины («Принята на вооружение | 1,962 кг» — это 1962 г.);
+    * значение равно названию соседнего параметра (сдвиг колонок, как в РБК-500У).
+    """
+
+    YEAR_KEY = __import__('re').compile(r'^(год|принят|дата|годы)', __import__('re').I)
+    MEASURE = __import__('re').compile(r'\d+[.,]?\d*\s*(кг|г(?!\.)|мм|см|км|м/с|м)')
+    PARAM_NAME = __import__('re').compile(r'^[А-ЯA-Z][а-яa-z]+(?: [а-яa-z]+)*, (?:кг|мм)$')
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def rows(self):
+        for card in self.data['cards']:
+            for block in paragraphs(card['body']):
+                if not block.startswith('|'):
+                    continue
+                for row in [line for line in block.split('\n') if line.startswith('|')][2:]:
+                    cells = [cell.strip() for cell in row.strip('|').split('|')]
+                    if len(cells) >= 2:
+                        yield card['id'], cells[0], cells[1]
+
+    def test_value_is_not_the_parameter_repeated(self):
+        failures = [(cid, key) for cid, key, value in self.rows()
+                    if key and value.lower() == key.lower()]
+        self.assertEqual([], failures[:10],
+                         '%d строк, где значение повторяет параметр' % len(failures))
+
+    def test_year_field_holds_a_year(self):
+        failures = [(cid, key, value) for cid, key, value in self.rows()
+                    if self.YEAR_KEY.search(key) and self.MEASURE.search(value)
+                    and not value.lower().startswith(('с ', 'с.'))]
+        self.assertEqual([], failures[:10],
+                         '%d строк, где в поле года стоит масса или длина' % len(failures))
+
+    def test_value_is_not_a_neighbouring_parameter_name(self):
+        failures = [(cid, key, value) for cid, key, value in self.rows()
+                    if self.PARAM_NAME.match(value)]
+        self.assertEqual([], failures[:10],
+                         '%d строк, где значение — имя соседнего параметра' % len(failures))
