@@ -67,8 +67,10 @@ def validate(data):
             raise ValueError(f'Invalid verification date: {card["id"]}')
         if card.get('searchProjection', 'reader') not in {'legacy', 'reader'}:
             raise ValueError(f'Invalid search projection: {card["id"]}')
-        if card.get('archived', 0) not in (0, 1):
-            raise ValueError(f'Invalid archived flag: {card["id"]}')
+        # ContentUpdater.validate does `require(card.rowId > 0 && !card.archived)`: a catalog carrying
+        # archived cards is rejected on every device, so the build must not produce one.
+        if card.get('archived', 0) != 0:
+            raise ValueError(f'Archived cards are rejected by the updater: {card["id"]}')
         if card.get('thumbnailPath') is not None and card['thumbnailPath'] not in {
                 picture['thumbnailPath'] for picture in card['images']}:
             raise ValueError(f'Card thumbnail is not attached to an image: {card["id"]}')
