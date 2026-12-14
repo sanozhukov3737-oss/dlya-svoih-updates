@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 392,
-  "catalogVersion": 392,
+  "contentVersion": 393,
+  "catalogVersion": 393,
   "countries": [
     {
       "id": "ru",
@@ -55843,44 +55843,6 @@
           "title": "PMM-1 — открытый источник внешнего вида; исходное изображение в каталог не копировалось",
           "url": "https://metis.fenixinsight.com/munition/mine/pmm-1",
           "accessedAt": "2026-11-02"
-        }
-      ],
-      "searchProjection": "reader"
-    },
-    {
-      "rowid": 806,
-      "id": "ordnance-v27-m57-app-m57-kuba",
-      "section": "AMMUNITION",
-      "categoryId": "mines-antipersonnel",
-      "title": "APP M-57 (КНДР)",
-      "summary": "APP M-57 — северокорейская противопехотная фугасная мина в пластмассовом корпусе ящичного типа, близкая по устройству к советским ПМД-6 и ПМД-7. Обозначение M57 в литературе встречается и с кубинской атрибуцией — по находкам в Анголе; карточка разбирает это расхождение.",
-      "body": "## Запись объединена\n\nЭта карточка дублировала другую запись о той же мине: APP M-57 (КНДР). Содержимое перенесено в карточку `ordnance-v30-app-m57-kndr`, которая остаётся основной; здесь сохранён только след объединения.\n",
-      "thumbnailPath": null,
-      "contentStatus": "source_only",
-      "reviewedAt": "2026-09-13",
-      "archived": 1,
-      "modelStatus": "verified-model",
-      "sourceGrade": "B",
-      "verifiedAt": "2026-12-06",
-      "tags": [
-        "APP M-57",
-        "M57",
-        "противопехотная мина",
-        "КНДР",
-        "ящичная мина",
-        "атрибуция пересмотрена",
-        "без иллюстрации"
-      ],
-      "countries": [
-        "kp"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "id": "ordnance-v27-m57-app-m57-kuba-merged-into-ordnance-v30-app-m57-kndr",
-          "title": "Запись объединена с карточкой ordnance-v30-app-m57-kndr",
-          "url": null,
-          "accessedAt": null
         }
       ],
       "searchProjection": "reader"
@@ -159551,41 +159513,6 @@
           "title": "«Противопехотные мины» (справочное пособие), с. 18",
           "url": null,
           "accessedAt": "2026-12-06"
-        }
-      ],
-      "searchProjection": "reader"
-    },
-    {
-      "rowid": 13363,
-      "id": "nato-mines-2024-it-ts50",
-      "section": "AMMUNITION",
-      "categoryId": "mines-antipersonnel",
-      "title": "TS50",
-      "summary": "TS50 — итальянская противопехотная фугасная мина массой 203 г, рассчитанная на механизированную установку внаброс, в том числе с вертолётов.",
-      "body": "## Запись объединена\n\nЭта карточка дублировала другую запись о той же мине: TS-50. Содержимое перенесено в карточку `eng-ts-50`, которая остаётся основной.\n",
-      "thumbnailPath": null,
-      "contentStatus": "source_only",
-      "reviewedAt": null,
-      "archived": 1,
-      "modelStatus": "source-listed",
-      "sourceGrade": "B",
-      "verifiedAt": null,
-      "tags": [
-        "TS50",
-        "nato-mines-2024-it-ts50",
-        "мина",
-        "НАТО"
-      ],
-      "countries": [
-        "it"
-      ],
-      "images": [],
-      "sources": [
-        {
-          "id": "nato-mines-2024-it-ts50-merged-into-eng-ts-50",
-          "title": "Запись объединена с карточкой eng-ts-50",
-          "url": null,
-          "accessedAt": null
         }
       ],
       "searchProjection": "reader"

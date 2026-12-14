@@ -426,3 +426,23 @@ class ValueSanityTests(unittest.TestCase):
                     if self.PARAM_NAME.match(value)]
         self.assertEqual([], failures[:10],
                          '%d строк, где значение — имя соседнего параметра' % len(failures))
+
+
+class CatalogArchiveFlagTests(unittest.TestCase):
+    """В каталоге не должно быть карточек с archived != 0.
+
+    Это правило не наше: его проверяет валидатор импорта в приложении
+    (`ContentUpdater.validate`: `require(card.rowId > 0 && !card.archived)`). Партия 390
+    заархивировала две карточки-дубликата, и выпуск с таким каталогом не доехал бы до устройств:
+    импорт упал бы на проверке. Исчезнувшие карточки приложение обрабатывает само — при импорте
+    помечает старые и удаляет те, которых нет в избранном или истории чтения.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def test_no_archived_cards_in_the_catalog(self):
+        failures = [card['id'] for card in self.data['cards'] if card.get('archived')]
+        self.assertEqual([], failures[:10],
+                         '%d карточек с archived != 0 в каталоге' % len(failures))
