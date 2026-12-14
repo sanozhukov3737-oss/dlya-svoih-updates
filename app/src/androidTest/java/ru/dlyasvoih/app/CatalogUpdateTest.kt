@@ -99,7 +99,10 @@ class CatalogUpdateTest {
         context.assets.open("database/guide-v29.db").use { input ->
             FileOutputStream(source).use { output -> input.copyTo(output) }
         }
-        SQLiteDatabase.openDatabase(source.path, null, SQLiteDatabase.OPEN_READWRITE).use { database ->
+        // NO_LOCALIZED_COLLATORS: without it Android adds its own android_metadata table, and the
+        // schema stops matching the bundled seed («Несовместимая схема каталога»).
+        SQLiteDatabase.openDatabase(source.path, null,
+            SQLiteDatabase.OPEN_READWRITE or SQLiteDatabase.NO_LOCALIZED_COLLATORS).use { database ->
             database.execSQL("DELETE FROM images")
             database.execSQL("UPDATE cards SET thumbnailPath = NULL")
             database.execSQL("UPDATE metadata SET value = ? WHERE `key` = 'content_version'",
