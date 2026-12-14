@@ -43,7 +43,9 @@ class CardStructureTests(unittest.TestCase):
             for index, block in enumerate(blocks):
                 if not block.startswith('##'):
                     continue
-                if index == len(blocks) - 1 or blocks[index + 1].startswith('##'):
+                following = blocks[index + 1] if index + 1 < len(blocks) else ''
+                # «####» — подзаголовок внутри раздела, он тоже содержимое
+                if not following or (following.startswith('##') and not following.startswith('####')):
                     failures.append((card['id'], block))
         self.assertEqual([], failures[:10], '%d пустых разделов' % len(failures))
 
@@ -337,4 +339,42 @@ class CountryFieldTests(unittest.TestCase):
                     failures.append((card['id'], value))
         self.assertEqual([], failures[:10],
                          '%d карточек с названной в таблице страной и пустым countries'
+                         % len(failures))
+
+
+class NumericCellTests(unittest.TestCase):
+    """В поле с единицами измерения должно стоять число, а не описание изделия.
+
+    Дефект из партии 391: на странице книги было несколько блоков, по одному на модель, и при
+    переносе они склеились в один список. Заголовки моделей попали в поле «Длина ракеты/БЧ, мм»,
+    а настоящие длины из карточки исчезли.
+    """
+
+    NUMERIC_KEY = __import__('re').compile(r'(мм|кг|калибр|длина|масса|высота|диаметр)', __import__('re').I)
+    # настоящий дефект: значение ячейки — это ЦЕЛИКОМ заголовок блока книги, попавший не в ту
+    # колонку («80-мм НАРС с кумулятивно-осколочной боевой частью С-8КО», «Осколочно-фугасная
+    # авиабомба ОФАБ-250ШН»). Строки вроде «Масса ВВ кумулятивного заряда З-38» — законные.
+    DESCRIPTION = __import__('re').compile(
+        r'^(\d+-?\s?мм\s+НАРС|Осколочно-фугасная авиабомба|Фугасная авиабомба|'
+        r'Зажигательная авиабомба|Осветительная авиабомба)', __import__('re').I)
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(CATALOG.read_text(encoding='utf-8'))
+
+    def test_a_unit_field_does_not_hold_a_description(self):
+        failures = []
+        for card in self.data['cards']:
+            for block in paragraphs(card['body']):
+                if not block.startswith('|'):
+                    continue
+                for row in [line for line in block.split('\n') if line.startswith('|')][2:]:
+                    cells = [cell.strip() for cell in row.strip('|').split('|')]
+                    if len(cells) < 2:
+                        continue
+                    key, value = cells[0], cells[1]
+                    if self.NUMERIC_KEY.search(key) and self.DESCRIPTION.search(value):
+                        failures.append((card['id'], key, value[:40]))
+        self.assertEqual([], failures[:10],
+                         '%d строк, где в поле с единицами лежит описание изделия'
                          % len(failures))
