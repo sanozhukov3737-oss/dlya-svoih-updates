@@ -144,9 +144,15 @@ interface GuideDao {
     @Upsert suspend fun putCountries(values: List<CountryEntity>)
     @Upsert suspend fun putCategories(values: List<CategoryEntity>)
     @Upsert suspend fun putCard(value: CardEntity)
-    @Insert suspend fun putImages(values: List<ImageEntity>)
-    @Insert suspend fun putSources(values: List<SourceEntity>)
-    @Insert suspend fun putCardCountries(values: List<CardCountryEntity>)
+    // REPLACE, not ABORT: during an update, rows of cards that disappeared this round are still
+    // present until pruneArchived() runs at the end of apply(). If a source or an image moved to
+    // another card (a merge), the old row still holds the same primary key. Plain INSERT threw
+    // `UNIQUE constraint failed: sources.id` and the whole update failed with «Не удалось открыть
+    // локальную базу» (batch 394). REPLACE overwrites the stale row; its card is deleted anyway.
+    @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun putImages(values: List<ImageEntity>)
+    @Insert(onConflict = OnConflictStrategy.REPLACE) suspend fun putSources(values: List<SourceEntity>)
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun putCardCountries(values: List<CardCountryEntity>)
     @Query("SELECT id FROM cards WHERE rowid = :rowId") suspend fun idForRow(rowId: Long): String?
     @Query("SELECT rowid FROM cards WHERE id = :id") suspend fun rowForId(id: String): Long?
     @Query("UPDATE cards SET archived = 1") suspend fun archiveCards()

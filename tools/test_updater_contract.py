@@ -215,3 +215,15 @@ class UpdateApplySimulationTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class AndroidInstrumentationScheduleTests(unittest.TestCase):
+    """Каждое семейство инструментальных тестов должно быть в списке запускаемых классов.
+
+    `release_android_checks.sh` перечисляет классы явно через `-P...class=...`; класс, не попавший
+    в список, компилируется, но никогда не запускается на эмуляторе.
+    """
+
+    def test_the_catalog_update_test_class_is_scheduled(self):
+        script = ROOT / 'tools/release_android_checks.sh'
+        self.assertIn('CatalogUpdateTest', script.read_text(encoding='utf-8'))
