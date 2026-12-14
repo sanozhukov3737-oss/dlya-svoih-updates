@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 393,
-  "catalogVersion": 393,
+  "contentVersion": 394,
+  "catalogVersion": 394,
   "countries": [
     {
       "id": "ru",
@@ -12169,7 +12169,7 @@
           "accessedAt": "2026-12-06"
         },
         {
-          "id": "nato-mines-2024-it-ts50-methodichka",
+          "id": "eng-ts-50-merged-nato-2024-methodichka",
           "title": "Методическое пособие «Противотанковые, противопехотные мины стран НАТО», 2024, стр. 145",
           "url": null,
           "accessedAt": "2026-12-05"
@@ -85787,43 +85787,43 @@
           "accessedAt": "2026-10-08"
         },
         {
-          "id": "ordnance-v27-m57-app-m57-kuba-recheck-pass34",
+          "id": "ordnance-v30-app-m57-kndr-merged-recheck-pass34",
           "title": "Повторная проверка модели и визуалов; фото не подтверждено",
           "url": "https://metis.fenixinsight.com/munition/mine/app-m-57",
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "ordnance-v27-m57-app-m57-kuba-recheck-pass37",
+          "id": "ordnance-v30-app-m57-kndr-merged-recheck-pass37",
           "title": "Повторная проверка модели и визуалов; точное фото не подтверждено",
           "url": "https://metis.fenixinsight.com/munition/mine/app-m-57",
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "ordnance-v27-m57-app-m57-kuba-ru-recheck-pass39",
+          "id": "ordnance-v30-app-m57-kndr-merged-ru-recheck-pass39",
           "title": "Повторная проверка в русскоязычном сегменте; точное фото не подтверждено",
           "url": "https://tksu.ru/upload/iblock/23b/vvmthi12mwg7as99z6d2ob81zq2t2p35/Inostrannye-miny.pdf",
           "accessedAt": "2026-09-13"
         },
         {
-          "id": "ordnance-v27-m57-app-m57-kuba-source-0",
+          "id": "ordnance-v30-app-m57-kndr-merged-source-0",
           "title": "Landmine Monitor 1999, Cuba: M57 in Angola",
           "url": "https://www.hrw.org/reports/1999/landmine/WEBAM3.html",
           "accessedAt": "2026-09-25"
         },
         {
-          "id": "reference-v186-ordnance-v27-m57-app-m57-kuba",
+          "id": "ordnance-v30-app-m57-kndr-merged-reference-v186",
           "title": "Landmine Monitor Report 1999, Cuba, Transfer: собственное упоминание M57",
           "url": "https://www.hrw.org/reports/1999/landmine/WEBAM3.html",
           "accessedAt": "2026-10-05"
         },
         {
-          "id": "source-halo-m57",
+          "id": "ordnance-v30-app-m57-kndr-merged-halo-m57",
           "title": "HALO, «Land Mines Identification Guide» (ред. Itamar Levy), страница 20 — APP M-57, страна КНДР",
           "url": "https://www.bulletpicker.com/pdf/HALO-Land-Mines-Identification-Guide.pdf",
           "accessedAt": "2026-12-06"
         },
         {
-          "id": "source-monitor-kp-m57",
+          "id": "ordnance-v30-app-m57-kndr-merged-monitor-kp",
           "title": "ICBL-CMC Monitor, профиль КНДР — APP M-57 среди мин местного производства",
           "url": "https://the-monitor.org/country-profile/korea-north/mine-ban-policy",
           "accessedAt": "2026-12-06"

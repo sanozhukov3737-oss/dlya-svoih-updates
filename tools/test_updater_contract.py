@@ -158,5 +158,60 @@ class UpdaterContractTests(unittest.TestCase):
             connection.close()
 
 
+class UpdateApplySimulationTests(unittest.TestCase):
+    """Симуляция того, что делает приложение при обновлении каталога на устройстве.
+
+    `ContentUpdater.apply` сначала помечает старые карточки архивными, затем вставляет карточки
+    нового сида, очищая и заново вставляя их изображения, источники и страны, и только потом
+    удаляет архивных (`pruneArchived`). Здесь это повторено на настоящей базе 0.3.133, если она
+    лежит в build/old133 (скачивается при разборе инцидента), и на копии текущей базы.
+    """
+
+    def test_apply_over_an_older_database_does_not_hit_unique_constraints(self):
+        import shutil
+        import tempfile
+
+        old = ROOT / 'build/old133/assets/database/guide-v29.db'
+        seed = ROOT / 'app/src/main/assets/database/guide-v29.db'
+        if not old.is_file() or not seed.is_file():
+            self.skipTest('нет старой базы 0.3.133 для симуляции')
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / 'device.db'
+            shutil.copyfile(old, target)
+            device = sqlite3.connect(target)
+            source = sqlite3.connect(seed)
+            source.row_factory = sqlite3.Row
+            try:
+                device.execute('PRAGMA foreign_keys=OFF')
+                device.execute('UPDATE cards SET archived = 1')
+                columns = [row[1] for row in source.execute('PRAGMA table_info(cards)')]
+                for card in source.execute('SELECT * FROM cards'):
+                    values = [card[column] for column in columns]
+                    device.execute(
+                        'INSERT INTO cards (%s) VALUES (%s) ON CONFLICT(rowid) DO UPDATE SET %s' % (
+                            ','.join(columns), ','.join('?' * len(columns)),
+                            ','.join('%s=excluded.%s' % (name, name)
+                                     for name in columns if name != 'rowid')),
+                        values)
+                    for table in ('images', 'sources', 'card_countries'):
+                        device.execute('DELETE FROM %s WHERE cardId = ?' % table, (card['id'],))
+                device.executemany('INSERT INTO images VALUES (?,?,?,?,?,?,?)',
+                    list(source.execute('SELECT id,cardId,localPath,caption,width,height,position '
+                                        'FROM images')))
+                device.executemany('INSERT INTO sources VALUES (?,?,?,?,?)',
+                    list(source.execute('SELECT id,cardId,title,url,accessedAt FROM sources')))
+                device.executemany('INSERT INTO card_countries VALUES (?,?)',
+                    list(source.execute('SELECT cardId,countryId FROM card_countries')))
+                device.execute('DELETE FROM cards WHERE archived = 1 AND id NOT IN '
+                               '(SELECT cardId FROM favorites) AND id NOT IN '
+                               '(SELECT cardId FROM reading)')
+                device.commit()
+                self.assertEqual(0, device.execute(
+                    'SELECT COUNT(*) FROM cards WHERE archived != 0').fetchone()[0])
+            finally:
+                device.close()
+                source.close()
+
+
 if __name__ == '__main__':
     unittest.main()
