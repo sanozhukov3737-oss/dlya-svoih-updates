@@ -5,10 +5,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.test.core.app.ApplicationProvider
-import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.runBlocking
 import org.junit.*
-import org.junit.runner.RunWith
 import ru.dlyasvoih.app.data.CatalogFilter
 import ru.dlyasvoih.app.data.GuideRepository
 import ru.dlyasvoih.app.data.SavedCardsCodec
@@ -22,7 +20,6 @@ import ru.dlyasvoih.app.ui.BackupViewModel
  * view model itself is covered in `BackupViewModelTest`; here the screen has to show the right
  * controls and wording.
  */
-@RunWith(AndroidJUnit4::class)
 class BackupScreenTest {
     @get:Rule val compose = createComposeRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
