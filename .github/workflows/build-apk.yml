@@ -126,7 +126,7 @@ jobs:
           skipped = sum(int(s.attrib.get('skipped', 0)) for s in suites)
           # Skips are expected and only from one cause: the model geometry is an optional
           # download since 0.3.139, so tests that need it assume-skip on a fresh build.
-          assert tests >= 79, f'Only {tests} instrumentation tests ran'
+          assert tests >= 93, f'Only {tests} instrumentation tests ran'
           assert failures == 0, f'{failures} instrumentation failures'
           assert skipped <= 4, f'{skipped} skipped tests: only the four optional-geometry checks may skip'
           PY
