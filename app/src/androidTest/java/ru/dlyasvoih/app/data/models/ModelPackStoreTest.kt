@@ -67,16 +67,19 @@ class ModelPackStoreTest {
         val store = store()
         val candidate = store.pendingFile
         candidate.parentFile?.mkdirs()
-        // Same size as expected but different bytes: the archive hash cannot match.
-        candidate.writeBytes(ByteArray(store.descriptor.bytes.toInt()))
+        // The real pack is over a gigabyte, so a wrong-size file stands in for a truncated
+        // download: verification must refuse it before reading the archive, and nothing is
+        // activated or recorded.
+        candidate.writeBytes(ByteArray(4096))
         try {
             store.verifyAndActivate(candidate)
-            fail("повреждённый пакет не должен активироваться")
+            fail("неполный пакет не должен активироваться")
         } catch (expected: Exception) {
             assertTrue(expected.message.orEmpty().isNotEmpty())
         }
-        assertFalse("подменённый пакет не должен стать активным", store.activeFile.exists())
+        assertFalse("неполный пакет не должен стать активным", store.activeFile.exists())
         assertFalse(store.state.value.installed)
+        assertNull(prefs.getString("active_sha", null))
     }
 
     @Test fun cancelClearsTheDownloadMarker() = runBlocking(Dispatchers.IO) {
