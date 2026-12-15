@@ -341,7 +341,7 @@ private fun buildShareText(card: CardEntity, paragraphs: List<String>): String =
     ShareCardText.shareText(card.title, card.summary, paragraphs)
 
 @Composable
-private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>, sourceGrade: String, verifiedAt: String?, notes: List<String>, images: List<ImageEntity> = emptyList()) {
+internal fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>, sourceGrade: String, verifiedAt: String?, notes: List<String>, images: List<ImageEntity> = emptyList()) {
     var expanded by remember(sources, notes, images) { mutableStateOf(false) }
     val uriHandler = LocalUriHandler.current
     OutlinedCard(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
