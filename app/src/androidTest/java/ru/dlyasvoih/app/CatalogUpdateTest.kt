@@ -234,7 +234,7 @@ class CatalogUpdateTest {
         expectRejected(packWithBrokenDatabase(version) { database ->
             database.execSQL("UPDATE metadata SET value = ? WHERE `key` = 'content_version'",
                 arrayOf((version - 1).toString()))
-        }, version, "Версии пакета и базы различаются")
+        }, version, "Версия скачанного каталога не совпала с объявленной")
     }
 
     @Test fun importPackRefusesAPackWithUserDataOrWrongImagePath() = runBlocking(Dispatchers.IO) {
