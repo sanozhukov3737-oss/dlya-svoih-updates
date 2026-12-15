@@ -225,5 +225,6 @@ class AndroidInstrumentationScheduleTests(unittest.TestCase):
     """
 
     def test_the_catalog_update_test_class_is_scheduled(self):
-        script = ROOT / 'tools/release_android_checks.sh'
-        self.assertIn('CatalogUpdateTest', script.read_text(encoding='utf-8'))
+        script = (ROOT / 'tools/release_android_checks.sh').read_text(encoding='utf-8')
+        for name in ('CatalogUpdateTest', 'RemoteFilesTest'):
+            self.assertIn(name, script)

@@ -93,7 +93,8 @@ class CatalogUpdateTest {
     }
 
     /** A small but valid pack: only guide.db, without media, so the test does not move 100 MB. */
-    private fun databaseOnlyPack(version: Long): Pair<File, ByteArray> {
+    private fun databaseOnlyPack(version: Long,
+            mutate: (SQLiteDatabase) -> Unit = {}): Pair<File, ByteArray> {
         val source = File(work, "pack-src.db")
         work.mkdirs()
         context.assets.open("database/guide-v29.db").use { input ->
@@ -107,6 +108,7 @@ class CatalogUpdateTest {
             database.execSQL("UPDATE cards SET thumbnailPath = NULL")
             database.execSQL("UPDATE metadata SET value = ? WHERE `key` = 'content_version'",
                 arrayOf(version.toString()))
+            mutate(database)
         }
         val bytes = source.readBytes()
         val manifest = JSONObject().put("formatVersion", 1).put("contentVersion", version)
@@ -175,5 +177,76 @@ class CatalogUpdateTest {
         } catch (expected: IllegalArgumentException) {
             assertTrue(expected.message.orEmpty().contains("Неполный список файлов"))
         }
+    }
+
+    private fun packWithBrokenDatabase(version: Long,
+            mutate: (SQLiteDatabase) -> Unit): File {
+        val (pack, _) = databaseOnlyPack(version, mutate)
+        return pack
+    }
+
+    private suspend fun expectRejected(pack: File, version: Long, expectedMessage: String?) {
+        try {
+            FileInputStream(pack).use { ContentUpdater(context, db).importPack(it, version) }
+            fail("Пакет должен был быть отклонён: $expectedMessage")
+        } catch (expected: IllegalArgumentException) {
+            if (expectedMessage != null) {
+                assertTrue(expected.message.orEmpty(), expected.message.orEmpty().contains(expectedMessage))
+            }
+        }
+    }
+
+    /**
+     * Every rule inside ContentUpdater.validate is a place where a corrupt pack must be refused
+     * instead of overwriting a working catalog. These packs are small (guide.db only) and each one
+     * breaks exactly one rule.
+     */
+    @Test fun importPackRejectsEveryKindOfBrokenCatalog() = runBlocking(Dispatchers.IO) {
+        val version = bundledVersion() + 1
+        // A card flagged archived: the updater forbids it (batch 393).
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("UPDATE cards SET archived = 1 WHERE id = 'first-aid-burn'")
+        }, version, null)
+        // Card section disagrees with its category section.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("UPDATE cards SET section = 'ATGM' WHERE id = 'first-aid-burn'")
+        }, version, "Раздел карточки не совпал с категорией")
+        // Source URL must be https.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("UPDATE sources SET url = 'http://example.com/x' WHERE id = " +
+                "(SELECT id FROM sources LIMIT 1)")
+        }, version, null)
+        // Unknown content status.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("UPDATE cards SET contentStatus = 'published' WHERE id = 'first-aid-burn'")
+        }, version, "Некорректный статус карточки")
+        // Missing Russia: the country selector always needs it.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("DELETE FROM card_countries WHERE countryId = 'ru'")
+            database.execSQL("DELETE FROM countries WHERE id = 'ru'")
+        }, version, "В каталоге отсутствует Россия")
+        // A card whose title is longer than the Android importer limit.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("UPDATE cards SET title = ? WHERE id = 'first-aid-burn'",
+                arrayOf("я".repeat(201)))
+        }, version, "Некорректный текст")
+        // Authoritative version inside the database does not match the pack manifest.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("UPDATE metadata SET value = ? WHERE `key` = 'content_version'",
+                arrayOf((version - 1).toString()))
+        }, version, "Версии пакета и базы различаются")
+    }
+
+    @Test fun importPackRefusesAPackWithUserDataOrWrongImagePath() = runBlocking(Dispatchers.IO) {
+        val version = bundledVersion() + 1
+        // The released pack must never carry favourites or reading history.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("INSERT INTO favorites VALUES ('first-aid-burn', 1)")
+        }, version, "Недопустимый состав пакета")
+        // An image row pointing outside the pack layout.
+        expectRejected(packWithBrokenDatabase(version) { database ->
+            database.execSQL("INSERT INTO images VALUES ('bad-path', 'first-aid-burn', " +
+                "'/data/local/tmp/x.webp', 'подпись', 10, 10, 0)")
+        }, version, null)
     }
 }
