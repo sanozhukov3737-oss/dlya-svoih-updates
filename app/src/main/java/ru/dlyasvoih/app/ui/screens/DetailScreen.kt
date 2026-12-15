@@ -67,6 +67,7 @@ import ru.dlyasvoih.app.ui.DetailViewModel
 import ru.dlyasvoih.app.ui.GalleryViewModel
 import ru.dlyasvoih.app.ui.content.ReferenceBodyParser
 import ru.dlyasvoih.app.ui.content.ReaderContent
+import ru.dlyasvoih.app.ui.content.ShareCardText
 import kotlin.math.max
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -331,30 +332,13 @@ private fun recognitionBlocks(paragraphs: List<String>): List<String> {
     }.filter { it.isNotBlank() }.take(5)
 }
 
-// Same slice-a-section technique as recognitionBlocks, anchored on the "## При обнаружении" heading
-// instead: that section is the one piece of a card most worth carrying into a share, since it is
-// the actual safety instruction rather than identification detail.
-private fun findingsSection(paragraphs: List<String>): String? {
-    val start = paragraphs.indexOfFirst {
-        val block = ReferenceBodyParser.parseBlock(it)
-        block.kind == ReferenceBodyParser.Kind.HEADING && block.text.equals("При обнаружении", ignoreCase = true)
-    }
-    if (start < 0) return null
-    val body = paragraphs.drop(start + 1).takeWhile {
-        ReferenceBodyParser.parseBlock(it).kind != ReferenceBodyParser.Kind.HEADING
-    }.filter { it.isNotBlank() }
-    return body.joinToString("\n\n").trim().takeIf { it.isNotEmpty() }
-}
+// Слайс раздела «При обнаружении», текст для «Поделиться» и подписи к иллюстрациям живут в
+// ShareCardText.java: так их можно выполнить на хосте в Java-тестах (tools/test_java_features.py).
+private fun findingsSection(paragraphs: List<String>): String? =
+    ShareCardText.findingsSection(paragraphs)
 
-// Plain text only: the share target may be SMS, a messenger, or a radio operator reading it aloud,
-// none of which can be assumed to render Markdown. No link is included because the app is offline
-// by design and has nothing to link to.
-private fun buildShareText(card: CardEntity, paragraphs: List<String>): String = buildString {
-    append(card.title)
-    if (card.summary.isNotBlank()) { append("\n\n"); append(card.summary) }
-    findingsSection(paragraphs)?.let { append("\n\nПри обнаружении:\n"); append(it) }
-    append("\n\nОфлайн-справочник «ДЛЯ СВОИХ». Отправлено без интернета — прямой ссылки на карточку нет.")
-}
+private fun buildShareText(card: CardEntity, paragraphs: List<String>): String =
+    ShareCardText.shareText(card.title, card.summary, paragraphs)
 
 @Composable
 private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>, sourceGrade: String, verifiedAt: String?, notes: List<String>, images: List<ImageEntity> = emptyList()) {
@@ -425,11 +409,7 @@ private fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>,
     }
 }
 
-private fun sourceGradeLabel(value: String): String = when (value) {
-    "A" -> "A — первичный или официальный документ"
-    "B" -> "B — профильный справочник"
-    else -> "архивная редакционная запись, без повторной сверки"
-}
+private fun sourceGradeLabel(value: String): String = ShareCardText.sourceGradeLabel(value)
 
 @Composable
 private fun ReaderText(text: String, textScale: Float, query: String, modifier: Modifier = Modifier,
@@ -624,28 +604,9 @@ fun GalleryScreen(vm: GalleryViewModel, initialIndex: Int, onBack: () -> Unit) {
     }
 }
 
-private fun imageKindLabel(caption: String): String {
-    val text = caption.lowercase()
-    return when {
-        "3d" in text || "макет" in text -> "Учебный макет / реконструкция"
-        "иллюстрац" in text || "схем" in text || "рисунок" in text -> "Техническая иллюстрация"
-        "семейн" in text || "ориентир" in text -> "Семейный визуальный ориентир"
-        else -> "Справочная фотография"
-    }
-}
+private fun imageKindLabel(caption: String): String = ShareCardText.imageKindLabel(caption)
 
-private fun imageRightsLabel(caption: String): String {
-    val text = caption.lowercase()
-    return when {
-        "public domain" in text || "общественн" in text && "достояни" in text -> "Права: Public Domain / общественное достояние"
-        "cc by-sa 4" in text -> "Лицензия: CC BY-SA 4.0"
-        "cc by 4" in text -> "Лицензия: CC BY 4.0"
-        "cc by-sa 3" in text -> "Лицензия: CC BY-SA 3.0"
-        "cc by 3" in text -> "Лицензия: CC BY 3.0"
-        "предоставлен" in text && "пользовател" in text -> "Права: предоставлено пользователем для проекта"
-        else -> "Права: сверяйте условия в указанном источнике"
-    }
-}
+private fun imageRightsLabel(caption: String): String = ShareCardText.imageRightsLabel(caption)
 
 @Composable
 private fun ZoomableGuideImage(image: ImageEntity, modifier: Modifier = Modifier, onZoomChanged: (Boolean) -> Unit) {

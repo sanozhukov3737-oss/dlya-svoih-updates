@@ -89,6 +89,22 @@ class JavaFeatureTests(unittest.TestCase):
                 expected = expected.split('\n\n## Примечания к источнику', 1)[0]
                 self.assertEqual(expected, text, c['id'])
 
+    def test_share_text_and_image_labels(self):
+        java = shutil.which('java')
+        if java is None:
+            self.skipTest('JDK is not installed')
+        sources = [ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/content/ReferenceBodyParser.java',
+                   ROOT / 'app/src/main/java/ru/dlyasvoih/app/ui/content/ShareCardText.java',
+                   ROOT / 'test-common/HostShareTextChecks.java']
+        with tempfile.TemporaryDirectory() as directory:
+            compiled = subprocess.run([java, '-m', 'jdk.compiler/com.sun.tools.javac.Main', '-encoding', 'UTF-8',
+                '-d', directory, *map(str, sources)], capture_output=True, text=True, encoding='utf-8', timeout=30)
+            self.assertEqual(0, compiled.returncode, compiled.stdout + compiled.stderr)
+            checked = subprocess.run([java, '-cp', directory, 'HostShareTextChecks'],
+                capture_output=True, text=True, timeout=30)
+            self.assertEqual(0, checked.returncode, checked.stdout + checked.stderr)
+            self.assertIn('share text checks passed', checked.stdout)
+
 
 if __name__ == '__main__':
     unittest.main()
