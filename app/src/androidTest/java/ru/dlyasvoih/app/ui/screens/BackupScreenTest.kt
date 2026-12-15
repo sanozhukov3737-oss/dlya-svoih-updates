@@ -52,7 +52,7 @@ class BackupScreenTest {
         compose.onNodeWithText("Поделиться").assertDoesNotExist()
     }
 
-    @Test fun afterPreparingTheCountsAndSaveActionsAppear() = runBlocking {
+    @Test fun afterPreparingTheCountsAndSaveActionsAppear(): Unit = runBlocking {
         val card = repo.cardIds(CatalogFilter()).first()
         repo.toggleFavorite(card)
         val viewModel = vm()
@@ -65,7 +65,7 @@ class BackupScreenTest {
         compose.onNodeWithText("Поделиться").assertExists()
     }
 
-    @Test fun restoringShowsWhatWasRestoredAndWhatWasMissing() = runBlocking {
+    @Test fun restoringShowsWhatWasRestoredAndWhatWasMissing(): Unit = runBlocking {
         val card = repo.cardIds(CatalogFilter()).first()
         val export = SavedCardsExport(
             listOf(ContinueReading(card, "Есть в каталоге"),
@@ -81,7 +81,7 @@ class BackupScreenTest {
         compose.onNodeWithText("· Пропавшая карточка").assertExists()
     }
 
-    @Test fun anInvalidBackupFileShowsTheErrorMessage() = runBlocking {
+    @Test fun anInvalidBackupFileShowsTheErrorMessage(): Unit = runBlocking {
         val viewModel = vm()
         compose.setContent { MaterialTheme { BackupScreen(viewModel, onBack = {}) } }
         runBlocking { viewModel.restore("просто текст") }
