@@ -59,7 +59,8 @@ class SourcesCardTest {
         compose.waitForIdle()
         compose.onNodeWithText("Иллюстрации").assertExists()
         compose.onNodeWithText("Справочная фотография").assertExists()
-        compose.onNodeWithText("Техническая иллюстрация").assertExists()
+        // Второй кадр подписан как 3D-реконструкция, поэтому его тип — учебный макет.
+        compose.onNodeWithText("Учебный макет / реконструкция").assertExists()
         compose.onNodeWithText("Лицензия: CC BY-SA 4.0").assertExists()
         compose.onNodeWithText("Права: сверяйте условия в указанном источнике").assertExists()
         compose.onNodeWithText("ПМН — внешний вид. «Инж. боеприпасы.pdf», с. 12. CC BY-SA 4.0.")
