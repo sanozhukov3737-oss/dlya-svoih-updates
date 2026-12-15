@@ -4,6 +4,7 @@ import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -31,7 +32,10 @@ class MigrationTest {
     private fun writeLegacyDatabase() {
         val target = context.getDatabasePath(name)
         target.parentFile?.mkdirs()
-        context.assets.open("database/v1.db").use { input ->
+        // v1.db лежит в ассетах тестового APK, а не приложения: открывать его нужно через
+        // контекст инструментации.
+        InstrumentationRegistry.getInstrumentation().context.assets
+            .open("database/v1.db").use { input ->
             target.outputStream().use { output -> input.copyTo(output) }
         }
         // A favourite and a reading position written by the old version, plus one card for the index.
