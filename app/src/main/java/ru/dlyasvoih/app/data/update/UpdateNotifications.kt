@@ -85,10 +85,9 @@ object UpdateNotifications {
     fun modelsReady(context: Context) {
         notification(context, MODELS_ID, "3D-модели готовы", "Коллекция скачана и проверена. Можно смотреть без интернета.", "catalog/models")
     }
-    suspend fun check(context: Context) {
+    suspend fun check(context: Context, files: RemoteFiles = RemoteFiles()) {
         if (!enabled(context)) return
         val p = prefs(context)
-        val files = RemoteFiles()
         val text = withContext(Dispatchers.IO) { files.text(RemoteAppSource.FEED_URL) }
         val app = RemoteAppSource.decode(text)
         if (app != null && AppUpdateController.compatibleOffer(context, app)) {

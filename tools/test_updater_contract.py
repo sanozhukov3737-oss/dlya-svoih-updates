@@ -233,7 +233,8 @@ class AndroidInstrumentationScheduleTests(unittest.TestCase):
                      'SourcesCardTest', 'SavedCardsBackupTest',
                      'ReadingProgressTest',
                      'ModelPackStoreTest',
-                     'BackupViewModelTest'):
+                     'BackupViewModelTest',
+                     'UpdateCheckTest'):
             self.assertIn(name, script)
         # These two need a 3D pack fixture that only their own workflows build; they must stay out
         # of the release run, otherwise every release would fail on a missing fixture.
