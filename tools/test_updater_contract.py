@@ -228,6 +228,9 @@ class AndroidInstrumentationScheduleTests(unittest.TestCase):
         script = (ROOT / 'tools/release_android_checks.sh').read_text(encoding='utf-8')
         for name in ('CatalogUpdateTest', 'RemoteFilesTest', 'MigrationTest',
                      'CatalogFilterTest', 'UpdateNotificationsTest', 'LazyComparisonTest',
-                     'RemoteAppContractTest', 'RemoteCatalogContractTest',
-                     'Collection138RenderTest', 'OptionalFeatures139Test'):
+                     'RemoteAppContractTest', 'RemoteCatalogContractTest'):
             self.assertIn(name, script)
+        # These two need a 3D pack fixture that only their own workflows build; they must stay out
+        # of the release run, otherwise every release would fail on a missing fixture.
+        for name in ('Collection138RenderTest', 'OptionalFeatures139Test'):
+            self.assertNotIn(name, script)

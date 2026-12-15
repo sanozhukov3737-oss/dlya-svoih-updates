@@ -74,17 +74,36 @@ class UpdateNotificationsTest {
         UpdateNotifications.catalogAvailable(context, offer, installed = 500, appCode = 100)
         assertEquals(0L, prefs.getLong("catalog_update_notified_version", 0))
         // An offer that needs a newer app must also be ignored.
-        UpdateNotifications.catalogAvailable(context, offer, installed = 1, appCode = 99)
+        val needsNewerApp = offer.copy(minAppCode = 100)
+        UpdateNotifications.catalogAvailable(context, needsNewerApp, installed = 1, appCode = 99)
         assertEquals(0L, prefs.getLong("catalog_update_notified_version", 0))
+    }
+
+    @Suppress("DEPRECATION")
+    private fun installSignerSha256(): String {
+        val info = context.packageManager.getPackageInfo(context.packageName,
+            android.content.pm.PackageManager.GET_SIGNING_CERTIFICATES)
+        val certificates = if (android.os.Build.VERSION.SDK_INT >= 28) info.signingInfo?.apkContentsSigners
+            else info.signatures
+        val signature = certificates!!.first()
+        return java.security.MessageDigest.getInstance("SHA-256")
+            .digest(signature.toByteArray()).joinToString("") { "%02x".format(it.toInt() and 255) }
     }
 
     @Test fun appOfferNotificationSkipsUnsupportedOrOlderVersions() {
         UpdateNotifications.configure(context, true)
         if (!UpdateNotifications.enabled(context)) return
-        val app = RemoteApp(999, "9.9.9", context.packageName, minSdk = 21, url = "https://example.com/a.apk",
-            bytes = 100, sha256 = "a".repeat(64), signerSha256 = "b".repeat(64), changes = "Тест")
-        // A future release for this package posts once and records the notified code.
+        // The controller only accepts an offer signed with the key of the installed app; take the
+        // real signer of this build so the positive path is exercised.
+        val signer = installSignerSha256()
+        val app = RemoteApp(999_999, "9.9.9", context.packageName, minSdk = 21,
+            url = "https://example.com/a.apk", bytes = 100, sha256 = "a".repeat(64),
+            signerSha256 = signer, changes = "Тест")
         UpdateNotifications.appAvailable(context, app)
-        assertEquals(999, prefs.getInt("app_update_notified_code", 0))
+        assertEquals(999_999, prefs.getInt("app_update_notified_code", 0))
+        // An offer signed with a different key must be ignored and must not change the marker.
+        prefs.edit().putInt("app_update_notified_code", 0).commit()
+        UpdateNotifications.appAvailable(context, app.copy(signerSha256 = "b".repeat(64)))
+        assertEquals(0, prefs.getInt("app_update_notified_code", 0))
     }
 }
