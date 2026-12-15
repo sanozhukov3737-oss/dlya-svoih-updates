@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 mkdir -p build
-bash ./gradlew :app:connectedDebugAndroidTest --no-daemon -PciSigningKeystore="$CI_SIGNING_KEYSTORE" -Pandroid.testInstrumentationRunnerArguments.class=ru.dlyasvoih.app.ui.screens.CardReaderPagesTest,ru.dlyasvoih.app.ui.screens.ComparisonSheetTest,ru.dlyasvoih.app.ui.screens.CatalogMenuIconTest,ru.dlyasvoih.app.ui.screens.OfflineModelViewerTest,ru.dlyasvoih.app.PackagedDatabaseTest,ru.dlyasvoih.app.SearchRegressionTest,ru.dlyasvoih.app.CatalogUpdateTest,ru.dlyasvoih.app.data.update.RemoteFilesTest || true
+bash ./gradlew :app:connectedDebugAndroidTest --no-daemon -PciSigningKeystore="$CI_SIGNING_KEYSTORE" -Pandroid.testInstrumentationRunnerArguments.class=ru.dlyasvoih.app.ui.screens.CardReaderPagesTest,ru.dlyasvoih.app.ui.screens.ComparisonSheetTest,ru.dlyasvoih.app.ui.screens.CatalogMenuIconTest,ru.dlyasvoih.app.ui.screens.OfflineModelViewerTest,ru.dlyasvoih.app.PackagedDatabaseTest,ru.dlyasvoih.app.SearchRegressionTest,ru.dlyasvoih.app.CatalogUpdateTest,ru.dlyasvoih.app.data.update.RemoteFilesTest,ru.dlyasvoih.app.MigrationTest,ru.dlyasvoih.app.CatalogFilterTest || true
 adb pull /data/local/tmp/offline-model-tm46.png build/offline-model-tm46.png || true
 # Only pull proofs for geometry that this build actually packages; since 0.3.139 the rest of
 # the registry belongs to the optional download, so asking adb for it just floods the log.
