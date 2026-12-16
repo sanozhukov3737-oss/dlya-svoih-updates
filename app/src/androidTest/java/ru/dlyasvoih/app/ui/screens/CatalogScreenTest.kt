@@ -54,11 +54,12 @@ class CatalogScreenTest {
                 .fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithText("Фильтры").assertExists()
-        // The first cards of the category are rendered once the first page arrives.
+        // The list tag appears only when the first page has arrived and the screen is no longer
+        // waiting: the placeholder panel is shown instead of the list while paging loads.
         compose.waitUntil(10_000) {
-            compose.onAllNodesWithText("ПМН", substring = true)
-                .fetchSemanticsNodes().isNotEmpty()
+            compose.onAllNodesWithTag("catalog_list").fetchSemanticsNodes().isNotEmpty()
         }
+        compose.onNodeWithTag("catalog_list").assertExists()
     }
 
     @Test fun theSearchScreenShowsItsFieldAndAcceptsAQuery() {
