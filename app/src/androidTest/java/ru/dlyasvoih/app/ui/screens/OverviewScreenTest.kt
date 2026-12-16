@@ -47,8 +47,9 @@ class OverviewScreenTest {
         compose.onNodeWithTag("home_list").assertExists()
         compose.onNodeWithText("Полевой каталог").assertExists()
         compose.onNodeWithText("РАЗДЕЛЫ").assertExists()
-        // The home screen lists catalog rows; at least one card counter is rendered.
-        compose.onNodeWithText("карточек", substring = true).assertExists()
+        // Home renders tiles for the other main sections: ПТРК, СВО, Медицина.
+        compose.onNodeWithText("ПТРК").assertExists()
+        compose.onNodeWithText("Медицина").assertExists()
     }
 
     @Test fun aSectionOverviewShowsItsCategories() {
