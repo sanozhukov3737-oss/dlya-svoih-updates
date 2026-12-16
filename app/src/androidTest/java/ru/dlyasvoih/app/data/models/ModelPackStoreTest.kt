@@ -137,4 +137,35 @@ class ModelPackStoreTest {
         delay(50)
         assertFalse(store.activeFile.exists())
     }
+
+    @Test fun downloadEnqueuesARequestOrFailsCleanlyWithoutNetwork() = runBlocking(Dispatchers.IO) {
+        val store = store()
+        if (!store.state.value.current) {
+            store.setWifiOnly(false)
+            store.download()
+            val deadline = System.currentTimeMillis() + 15_000
+            while (System.currentTimeMillis() < deadline) {
+                val id = prefs.getLong("download_id", -1)
+                if (id >= 0 || store.state.value.phase == ModelPackPhase.Error) break
+                delay(50)
+            }
+            // Either a DownloadManager request is queued (the emulator may have no network, so it
+            // will fail later), or the failure is already recorded; both are valid states here.
+            val queued = prefs.getLong("download_id", -1) >= 0
+            val failed = store.state.value.phase == ModelPackPhase.Error
+            assertTrue("ожидалась постановка в очередь или ошибка", queued || failed)
+            if (queued) {
+                store.cancel().join()
+                assertEquals(-1L, prefs.getLong("download_id", -1))
+            }
+        }
+    }
+
+    @Test fun finishPendingDownloadWithoutAQueuedRequestDoesNothing() = runBlocking(Dispatchers.IO) {
+        val store = store()
+        prefs.edit().remove("download_id").commit()
+        store.finishPendingDownload()
+        assertEquals(ModelPackPhase.Idle, store.state.value.phase)
+        assertEquals(-1L, prefs.getLong("download_id", -1))
+    }
 }
