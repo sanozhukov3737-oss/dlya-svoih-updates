@@ -44,14 +44,18 @@ class OverviewScreenTest {
     @Test fun theOverviewListsSectionsWithCounts() {
         val vm = OverviewViewModel(repo, "")
         compose.setContent { MaterialTheme { OverviewScreen(vm) } }
-        compose.onNodeWithText("Боеприпасы", substring = true).assertExists()
+        compose.onNodeWithTag("home_list").assertExists()
+        compose.onNodeWithText("Полевой каталог").assertExists()
+        compose.onNodeWithText("РАЗДЕЛЫ").assertExists()
+        // The home screen lists catalog rows; at least one card counter is rendered.
         compose.onNodeWithText("карточек", substring = true).assertExists()
     }
 
-    @Test fun aSectionOverviewShowsItsTitle() {
+    @Test fun aSectionOverviewShowsItsCategories() {
         val vm = OverviewViewModel(repo, "AMMUNITION")
         compose.setContent { MaterialTheme { OverviewScreen(vm, section = "AMMUNITION") } }
-        compose.onNodeWithText("Боеприпасы", substring = true).assertExists()
+        compose.onNodeWithText("Категории").assertExists()
+        compose.onNodeWithText("Все материалы раздела").assertExists()
     }
 
     @Test fun theCountryMenuListsCountriesAndReportsTheChosenOne() {
