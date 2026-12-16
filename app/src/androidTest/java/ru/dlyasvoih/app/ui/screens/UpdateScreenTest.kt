@@ -55,7 +55,7 @@ class UpdateScreenTest {
         compose.setContent { MaterialTheme { UpdateScreen(repo(), onBack = {}) } }
         compose.onNodeWithText("Источник: example.com").assertExists()
         compose.onNodeWithText("Проверка при запуске: раз в сутки").assertExists()
-        compose.onNodeWithText("Проверить обновления", substring = true).assertExists()
+        compose.onNodeWithText("Проверить обновления").assertExists()
     }
 
     @Test fun manualModeIsNamedOnTheScreen() {
@@ -67,7 +67,7 @@ class UpdateScreenTest {
     }
 
     @Test fun aCachedOfferIsShownWithItsVersionAndSize() {
-        val offer = """{"formatVersion":1,"contentVersion":9_999_999,"url":"https://example.com/catalog.zip",
+        val offer = """{"formatVersion":1,"contentVersion":9999999,"url":"https://example.com/catalog.zip",
             "bytes":1048576,"sha256":"${"a".repeat(64)}","changes":"Проверочное описание","minAppCode":1}"""
         context.getSharedPreferences(prefsName, Context.MODE_PRIVATE).edit()
             .putString("update_source", "https://example.com/latest.json")
