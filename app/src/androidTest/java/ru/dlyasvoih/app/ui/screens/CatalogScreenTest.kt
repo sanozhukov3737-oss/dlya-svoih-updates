@@ -46,7 +46,8 @@ class CatalogScreenTest {
         CatalogViewModel(repo, SavedStateHandle(mapOf("section" to section, "category" to category)), mode)
 
     @Test fun theCategoryScreenShowsItsTitleFiltersAndCards() {
-        compose.setContent { MaterialTheme { CatalogScreen(vm(CatalogMode.CATALOG), onOpen = {}) } }
+        val viewModel = vm(CatalogMode.CATALOG)
+        compose.setContent { MaterialTheme { CatalogScreen(viewModel, onOpen = {}) } }
         // The title comes from the category, so it is the human name, not the id.
         compose.waitUntil(10_000) {
             compose.onAllNodesWithText("Противопехотные мины", substring = true)
@@ -61,7 +62,8 @@ class CatalogScreenTest {
     }
 
     @Test fun theSearchScreenShowsItsFieldAndAcceptsAQuery() {
-        compose.setContent { MaterialTheme { CatalogScreen(vm(CatalogMode.SEARCH, section = ""), onOpen = {}) } }
+        val viewModel = vm(CatalogMode.SEARCH, section = "")
+        compose.setContent { MaterialTheme { CatalogScreen(viewModel, onOpen = {}) } }
         compose.waitUntil(5_000) {
             compose.onAllNodesWithTag("search_input").fetchSemanticsNodes().isNotEmpty()
         }
@@ -74,7 +76,8 @@ class CatalogScreenTest {
     }
 
     @Test fun theFavoritesScreenNamesItselfAndCanBeEmpty() {
-        compose.setContent { MaterialTheme { CatalogScreen(vm(CatalogMode.FAVORITES), onOpen = {}) } }
+        val viewModel = vm(CatalogMode.FAVORITES)
+        compose.setContent { MaterialTheme { CatalogScreen(viewModel, onOpen = {}) } }
         compose.waitUntil(5_000) {
             compose.onAllNodesWithText("Избранное").fetchSemanticsNodes().isNotEmpty()
         }
@@ -82,7 +85,8 @@ class CatalogScreenTest {
     }
 
     @Test fun theSearchToggleIsAvailableOutsideSearchMode() {
-        compose.setContent { MaterialTheme { CatalogScreen(vm(CatalogMode.CATALOG), onOpen = {}) } }
+        val viewModel = vm(CatalogMode.CATALOG)
+        compose.setContent { MaterialTheme { CatalogScreen(viewModel, onOpen = {}) } }
         compose.waitUntil(5_000) {
             compose.onAllNodesWithTag("search_toggle").fetchSemanticsNodes().isNotEmpty()
         }
