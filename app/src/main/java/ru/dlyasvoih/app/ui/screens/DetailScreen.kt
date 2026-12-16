@@ -349,8 +349,8 @@ internal fun SourcesCard(sources: List<ru.dlyasvoih.app.data.local.SourceEntity>
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Источники", style = MaterialTheme.typography.titleMedium)
-                    Text(if (images.isEmpty()) "${sources.size} ссылок и документов"
-                         else "${sources.size} ссылок и документов · ${images.size} иллюстраций", style = MaterialTheme.typography.bodySmall,
+                    Text(ShareCardText.sourcesSummary(sources.size, images.size),
+                        style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant)
                     // Уровень источника и дата проверки хранятся в каталоге, но до этой правки
                     // читателю не показывались: он видел список ссылок и не мог судить, насколько

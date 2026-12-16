@@ -31,8 +31,8 @@ android {
         applicationId = "ru.dlyasvoih.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 185
-        versionName = "0.3.180"
+        versionCode = 186
+        versionName = "0.3.181"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

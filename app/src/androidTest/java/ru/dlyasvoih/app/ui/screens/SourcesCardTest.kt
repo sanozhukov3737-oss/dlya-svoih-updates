@@ -37,7 +37,7 @@ class SourcesCardTest {
     @Test fun blockShowsTheLevelAndTheVerificationDateWithoutExpanding() {
         show(grade = "B", verifiedAt = "2026-12-06")
         compose.onNodeWithText("Источники").assertIsDisplayed()
-        compose.onNodeWithText("2 ссылок и документов · 2 иллюстраций").assertIsDisplayed()
+        compose.onNodeWithText("2 источника · 2 иллюстрации").assertIsDisplayed()
         compose.onNodeWithText(
             "Уровень источника: B — профильный справочник · Проверено: 2026-12-06").assertIsDisplayed()
         // Collapsed by default: neither illustrations nor links are visible yet.

@@ -94,6 +94,27 @@ public final class ShareCardText {
         return "архивная редакционная запись, без повторной сверки";
     }
 
+    /**
+     * Russian plural form for a count: 1 ссылка, 2 ссылки, 5 ссылок. The screen used to print
+     * «3 ссылок и документов · 1 иллюстраций», which reads as a mistake to a Russian speaker.
+     */
+    public static String plural(long count, String one, String few, String many) {
+        long lastTwo = Math.abs(count) % 100;
+        long last = lastTwo % 10;
+        if (lastTwo >= 11 && lastTwo <= 14) return many;
+        if (last == 1) return one;
+        if (last >= 2 && last <= 4) return few;
+        return many;
+    }
+
+    /** Counter line of the sources block: «3 источника · 1 иллюстрация». */
+    public static String sourcesSummary(int sources, int images) {
+        String links = sources + " " + plural(sources, "источник", "источника", "источников");
+        if (images <= 0) return links;
+        return links + " · " + images + " "
+                + plural(images, "иллюстрация", "иллюстрации", "иллюстраций");
+    }
+
     private static String lower(String value) {
         return value == null ? "" : value.toLowerCase(java.util.Locale.ROOT);
     }

@@ -73,6 +73,17 @@ public final class HostShareTextChecks {
         check(ShareCardText.sourceGradeLabel("legacy").contains("архивная"), "grade legacy");
         check(ShareCardText.sourceGradeLabel(null).contains("архивная"), "grade null");
 
+        // Plural forms of the sources counter: «3 источника · 1 иллюстрация», not «3 ссылок…».
+        check("1 источник".equals(ShareCardText.sourcesSummary(1, 0)), "summary 1/0");
+        check("2 источника".equals(ShareCardText.sourcesSummary(2, 0)), "summary 2/0");
+        check("5 источников".equals(ShareCardText.sourcesSummary(5, 0)), "summary 5/0");
+        check("11 источников".equals(ShareCardText.sourcesSummary(11, 0)), "summary 11/0");
+        check("21 источник".equals(ShareCardText.sourcesSummary(21, 0)), "summary 21/0");
+        check("3 источника · 1 иллюстрация".equals(ShareCardText.sourcesSummary(3, 1)), "summary 3/1");
+        check("1 источник · 2 иллюстрации".equals(ShareCardText.sourcesSummary(1, 2)), "summary 1/2");
+        check("10 источников · 5 иллюстраций".equals(ShareCardText.sourcesSummary(10, 5)), "summary 10/5");
+        check("12 источников · 22 иллюстрации".equals(ShareCardText.sourcesSummary(12, 22)), "summary 12/22");
+
         System.out.println("share text checks passed");
     }
 }
