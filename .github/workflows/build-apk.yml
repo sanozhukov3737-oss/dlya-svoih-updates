@@ -137,6 +137,7 @@ jobs:
           name: offline-mine-collection-proof
           path: |
             build/search-*-release.*
+            build/sources-*-release.png
             build/offline-model*.png
             build/release-last-screen.png
             build/emulator/
@@ -210,6 +211,7 @@ jobs:
             build/release/notes.txt
             build/release-ui.xml
             build/search-*-release.*
+            build/sources-*-release.png
             build/offline-model*.png
             build/release-last-screen.png
             build/emulator/
