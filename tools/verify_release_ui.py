@@ -116,36 +116,42 @@ try:
         (out / ('search-' + query + '-release.png')).write_bytes(adb('exec-out', 'screencap', '-p'))
         print('Unfiltered release search found the exact card on the first screen:', query, expected_title, flush=True)
     tap(card)
-    # С каталога 379 подписи к снимкам находятся не под фотографией, а в блоке «Источники».
-    # Проверяем это на релизном APK: чип «Источники» в строке разделов доводит до блока,
-    # где всегда видны уровень источника и дата проверки, а «Показать» раскрывает «Иллюстрации».
-    sources_chip = find(lambda a: a.get('text') == 'Источники')
-    tap(sources_chip)
-    time.sleep(1)
-    root = tree()
-    texts = [n.attrib.get('text', '') for n in root.iter('node')]
-    assert any('Уровень источника:' in text for text in texts), ('No source level line in the sources block', texts)
-    assert any('Проверено:' in text for text in texts), ('No verification date in the sources block', texts)
-    assert any(text == 'Иллюстрации' for text in texts) is False, 'Illustration captions must stay hidden until expanded'
+    # С каталога 379 подписи к снимкам находятся не под фотографией, а в блоке «Источники» внизу
+    # карточки. Прокручиваем к нему и проверяем на релизном APK: уровень источника и дата
+    # проверки видны сразу, подписи к снимкам скрыты до «Показать», а после — видны.
+    screen = adb('shell', 'wm', 'size').decode()
+    screen_w, screen_h = map(int, re.search(r'(\d+)x(\d+)', screen).groups())
+    def scroll_to(predicate, downward, tries=40):
+        for _ in range(tries):
+            root_now = tree()
+            for node in root_now.iter('node'):
+                if predicate(node.attrib):
+                    return node
+            if downward:
+                adb('shell', 'input', 'swipe', str(int(screen_w * .5)), str(int(screen_h * .78)),
+                    str(int(screen_w * .5)), str(int(screen_h * .28)), '350')
+            else:
+                adb('shell', 'input', 'swipe', str(int(screen_w * .5)), str(int(screen_h * .28)),
+                    str(int(screen_w * .5)), str(int(screen_h * .78)), '350')
+            time.sleep(.45)
+        return None
+    level = scroll_to(lambda a: 'Уровень источника:' in a.get('text', ''), downward=True)
+    assert level is not None, ('No source level line in the card', [n.attrib.get('text') for n in tree().iter('node') if n.attrib.get('text')])
+    texts = [n.attrib.get('text', '') for n in tree().iter('node')]
+    assert any('Проверено:' in text for text in texts), ('No verification date next to the source level', texts)
+    assert not any(text == 'Иллюстрации' for text in texts), 'Illustration captions must stay hidden until expanded'
     (out / 'sources-collapsed-release.png').write_bytes(adb('exec-out', 'screencap', '-p'))
     tap(find(lambda a: a.get('text') == 'Показать'))
     time.sleep(1)
-    root = tree()
-    texts = [n.attrib.get('text', '') for n in root.iter('node')]
-    assert any(text == 'Иллюстрации' for text in texts), ('Illustration captions are not shown after expanding', texts)
+    illustrations = scroll_to(lambda a: a.get('text') == 'Иллюстрации', downward=True, tries=8)
+    assert illustrations is not None, ('Illustration captions are not shown after expanding', [n.attrib.get('text') for n in tree().iter('node') if n.attrib.get('text')])
+    texts = [n.attrib.get('text', '') for n in tree().iter('node')]
     assert any('Права:' in text or 'Лицензия:' in text for text in texts), ('No rights line in the illustrations block', texts)
     (out / 'sources-expanded-release.png').write_bytes(adb('exec-out', 'screencap', '-p'))
     print('Sources block with illustration captions verified on the release APK', flush=True)
     # Возвращаемся к началу карточки, чтобы нажать «3D-модель».
-    size = adb('shell', 'wm', 'size').decode()
-    width, height = map(int, re.search(r'(\d+)x(\d+)', size).groups())
-    for _ in range(8):
-        if any('3D-модель' in (n.attrib.get('text', '') + n.attrib.get('content-desc', ''))
-               for n in tree().iter('node')):
-            break
-        adb('shell', 'input', 'swipe', str(int(width * .5)), str(int(height * .32)),
-            str(int(width * .5)), str(int(height * .82)), '300')
-        time.sleep(.5)
+    assert scroll_to(lambda a: '3D-модель' in (a.get('text', '') + a.get('content-desc', '')),
+                     downward=False, tries=40) is not None, 'Cannot scroll back to the 3D button'
     button = find(lambda a: '3D-модель' in (a.get('text', '') + a.get('content-desc', '')), scroll=True)
     tap(button)
     time.sleep(5)
