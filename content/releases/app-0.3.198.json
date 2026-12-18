@@ -1,0 +1,12 @@
+{
+  "versionName": "0.3.198",
+  "versionCode": 203,
+  "contentVersion": 447,
+  "cards": 2945,
+  "images": 3060,
+  "addedCards": 1177,
+  "addedImages": 1338,
+  "offlineModels": 19,
+  "minAppCode": 138,
+  "changes": "Каталог 447: 2945 карточек (было 2949), 3060 иллюстраций. Исправление партии 446: четыре «новых» карточки init-* оказались дублями карточек атласа и слиты с ними.\n\ninit-moskoliaku-hillyaky → atlas-unidentified-p51-0 (с. 51, № 95 «Москоляку на Хиляку»); init-usa-v1 → atlas-unidentified-p63-0 (с. 63, № 119 «США в1»); init-usa-v2 → atlas-unidentified-p63-1 (с. 63, № 120 «США в2»); init-kakashka-bendery → atlas-unidentified-p65-1 (с. 65, № 124 «Какашка Бендеры»). В карточки атласа перенесены обозначение из таблицы, фотографии, источник и теги; дублирующие карточки удалены.\n\ninit-vibro-v7 — тот же образец, что № 81 «VIBR-10001» атласа (с. 44): карточка осталась одна, добавлены примечание и теги."
+}
