@@ -189,12 +189,12 @@ class SafetySectionTests(unittest.TestCase):
         for card in self.data['cards']:
             blocks = paragraphs(card['body'])
             for index, block in enumerate(blocks):
-                if block != '## Иллюстрация' or index + 1 >= len(blocks):
+                if block != '## Об иллюстрации' or index + 1 >= len(blocks):
                     continue
                 if blocks[index + 1] in boilerplate and card.get('images'):
                     failures.append(card['id'])
         self.assertEqual([], failures[:10],
-                         '%d карточек с пустым разделом «Иллюстрация» при наличии фото'
+                         '%d карточек с пустым разделом «Об иллюстрации» при наличии фото'
                          % len(failures))
 
 
