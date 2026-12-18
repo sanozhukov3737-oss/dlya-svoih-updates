@@ -36,7 +36,7 @@ a8addf3694d8b7c3b68243c9764b1b86d2484d52b3e57701a95a0f655d6169f6  README.md
 a76f26ef08320db8193297d827b3d93ece05294b5c7b0c4cc5b28e18a293789c  README_APP_124.txt
 f5d4e55701e2244ee6e8fd5a97519097ad5dfb12de272840fe325aaa7919dfe3  README_RU.md
 b15bca64c579f2e821b25060e6fef2bd14830316b1f4f247c64c895c910d94c0  app-0.3.124-source-patch.zip
-a276dae5db355922f75162852a20d33383c985dd8fd4265f6b60f47fb9170cfa  app/build.gradle.kts
+bcb48ca0d47ba834400290fe9240b58a49407d9ce4cc9445fce113c51af494f3  app/build.gradle.kts
 52947b0eaaf58ee7ab160824bb30a19d2d01f2c0d03890c5d59219a7fb5c97c2  app/proguard-rules.pro
 1491415297f52b3d93442d0bf87d8da83fdd3ac79f8990ff84cb821b2e555042  app/schemas/README.md
 5ee32bed45517b5925c5a06f26d716d598aa95f9e879a48a3cc8fc4d066e48b4  app/schemas/ru.dlyasvoih.app.data.local.GuideDatabase/3.json
@@ -71,8 +71,8 @@ d2d6f331d1a8269ec08f1d80f4af26c18976966e415bc2361d01014464855711  app/src/androi
 518983ee02fc00ef3a7e3e0c9aa74ec742287a841402b21acf3f81514af130bd  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/SourcesCardTest.kt
 65c29bc96dde2ff5b6403a4f5fa4a9a17eb5883c2f96f2fca698630b4cdf1a5d  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/UpdateScreenTest.kt
 8e105bfb5851ca30efe0f7270df8f9523495956376492b3650ed2c39e002a8ee  app/src/main/AndroidManifest.xml
-4c7e32c02a67bf332bedb67c0f040128b5d7c7fed27b75d970f463f0849d8d9d  app/src/main/assets/database/content-version.txt
-9376f95b45b8bd8b088a1be16796fe60df87e062d6ff37462d93a5443469a5dc  app/src/main/assets/database/guide-v29.db
+7092ffd7ae1fbc505352bfb43b1c0c548c6d7e26cb0e42f85439cb11a9923c0e  app/src/main/assets/database/content-version.txt
+1eadab3f92dcc68ff51e0fd7de99ebbbc7bc1efd560e0a6323e764aa3ebcea3f  app/src/main/assets/database/guide-v29.db
 8ff10792da374979aa64b8269f90747d39fed23a10f2df9c79d6efc190b232e4  app/src/main/assets/images/ao-v208-ao-v208-de-az39.webp
 c83610c418efe03e3817b48834c8482f9b3d75b1c59bddc62672516d1cc9bfd9  app/src/main/assets/images/ao-v208-ao-v208-de-az5045.webp
 2d0cc352c15cd77d8218205bab88a947dc77cc031adc7f6c069184cccf30d977  app/src/main/assets/images/ao-v208-ao-v208-de-pzgr18.webp
@@ -172,6 +172,8 @@ becfcc15e9d05ed4963ee23448f50af91e0589fab8dfa79866fefa0801cf30a9  app/src/main/a
 3a4690911543f85a38bbbf891a36792dbb16266b6db9709622bd34d249f22d51  app/src/main/assets/images/atlas-flash-p20-1.webp
 4695f1998ab3ea210f732cb476aa0e8b9d8437fb4744f983e1b4720f0f903a10  app/src/main/assets/images/atlas-flash-p21-0.webp
 6d2e38e224d0c23d3b8983747629f5714b582efca77e19d661152e33116d4ed8  app/src/main/assets/images/atlas-flash-p21-1.webp
+68ef6dd671b9bf37436224248ba7d6df0df12bf5cbc912082d284b4692b6e22f  app/src/main/assets/images/atlas-hiliaka-p50-0.webp
+4cfea33f8fa7c4b291ece6564d27dad3b842555ae4a343821c954646ceff3a99  app/src/main/assets/images/atlas-hiliaka-p50-1.webp
 ac255ea79eab94aa89d26c32c9a81b9239ad9665528e7737c66d35bb0a433e26  app/src/main/assets/images/atlas-icarus-p12-1.webp
 27ba203fc27219a8587661d8df31f1abdadee7466a3d0182228e49ede915f13a  app/src/main/assets/images/atlas-icarus-p13-0.webp
 74e67e8494956c3072c4a1eb1a0c23a4cb808f92b0849277f6c9d1ece6fbba5d  app/src/main/assets/images/atlas-iv001-p68-1.webp
@@ -201,6 +203,7 @@ d186683c964dab6c655274c58964acb75ab0644e7ff3af4178016bacd9cec3c7  app/src/main/a
 86069a429866c4f4d1535e000012918ef3e7e20147b04cf904d3410b691a7788  app/src/main/assets/images/atlas-suslik-p72-0.webp
 3c3801f041457c10b53f35fbf7886c490e6434d2ff00afd9fb26d1dc7e7d0878  app/src/main/assets/images/atlas-trnk-p51-1.webp
 7167ef091d5f20363a407ae98347bde90e7d97664ff17285487a6c0658e3cd2d  app/src/main/assets/images/atlas-tsvirkun-p33-0.webp
+05455f45670772a445e341e993bbdf2565a1d7f599e1a5244ebf681bc2685e4e  app/src/main/assets/images/atlas-uiv-p77-0.webp
 7cb7d5fa6c340bf9b3ce15c566cb8073e72c357afd0e99333b6f2b13e4b4ff67  app/src/main/assets/images/atlas-unknown-1-p03-0.webp
 7693926daee57414ef2756c10cdb9a81963645a0de09229dd029ca26fda216fe  app/src/main/assets/images/atlas-unknown-1-p14-0.webp
 5764f502f329f41040965b3da46926566f40a5ed1233b0330321cbb4677c6b07  app/src/main/assets/images/atlas-unknown-1-p14-1.webp
@@ -235,6 +238,9 @@ aa0f4ffb1be38f6c831eb4f5b55565409906a48a87f5cf3672b4f4a75d984f8e  app/src/main/a
 54803aa263c5c760a7fb329c1ec5b69a3a2849ccf7a56937fa9fbfd9e16f4db5  app/src/main/assets/images/atlas-unknown-3-p68-0.webp
 c228a4836243d32c39ccbae17c202517850fc4927e915140d964625c5f16099a  app/src/main/assets/images/atlas-unknown-3-p76-1.webp
 489ec1d616a0bdf0526cb0c02b6fba7b5a28d884cb5520b0744e3d6bf3b9b544  app/src/main/assets/images/atlas-unknown-3-p77-0.webp
+1f3c4a718c50f7cd3b8dd5cc074f64a15394ffda0e8d7813590137e7869e8f3f  app/src/main/assets/images/atlas-unknown-4-p51-0.webp
+6f0acfe4144603249f411d1fe670c10283486a2fb410f9e82536756c81b61dbb  app/src/main/assets/images/atlas-unknown-4-p71-0.webp
+ac55b1e2e70ab7912655619679c7a66f2bd9d466651c560145a05d9defb79272  app/src/main/assets/images/atlas-unknown-4-p78-0.webp
 c1f38ef15d449c8907da26264c69308303012bda2a6cd5d415c4ae4ac5c4accb  app/src/main/assets/images/atlas-viva-p62-0.webp
 e829851f58dfe99ecb3f7288f5faacd035be1d6b0931ab908fdec0eb3bd24d26  app/src/main/assets/images/atlas-volga-p73-0.webp
 005c94b3f130e5efd424479109562d642f7046206a3bae78ce15e135266ad3da  app/src/main/assets/images/atlas-vp-p08-0.webp
@@ -3212,6 +3218,8 @@ f0af57409a2b83655abd77764d614d150d73d5095c3ee548181d4834701d0a94  app/src/main/a
 a6b0ad6fd241040716e40422182301c59e38aa722eda817346db7022778196f9  app/src/main/assets/thumbs/atlas-flash-p20-1.webp
 199ab5b0cf23cbb54df0aed9ff1e6cdae21a1e07b98c7b20dc3e75aa25a0fcd3  app/src/main/assets/thumbs/atlas-flash-p21-0.webp
 9995ad0b9fe97d84132939688da57cf34cf76197360319aacf646923ee0e4026  app/src/main/assets/thumbs/atlas-flash-p21-1.webp
+8eaed3e4f6dff7f82a739fe0af3b6a7900248fd7a4e640ff4db29b15d5af5531  app/src/main/assets/thumbs/atlas-hiliaka-p50-0.webp
+5d30ef5033e5fb7c10c64854d99f49b1240c9689c5d9a5e2cdde784037ad23c1  app/src/main/assets/thumbs/atlas-hiliaka-p50-1.webp
 e5c5f900538fc2bfaa8cb619cce19c88a4770ab764cb1a1c58322c7bfc01154a  app/src/main/assets/thumbs/atlas-icarus-p12-1.webp
 8b61795cbccfa5812cb9b6541a9122e3ec5a2ff877af3fc01e085eb037fae0c8  app/src/main/assets/thumbs/atlas-icarus-p13-0.webp
 70e9a0f1064e0d3bfdcdf9fbb93bb860420e9ce251f43d52ca1302107da2428c  app/src/main/assets/thumbs/atlas-iv001-p68-1.webp
@@ -3241,6 +3249,7 @@ ec34a11679d09a3c80b103544d113eb3e403171e1b5ecfdec6a234750ed88be8  app/src/main/a
 c76efe3cb007c11619b5f14fd0db8a7deaae96ff2404807e965da0d6c9f7199e  app/src/main/assets/thumbs/atlas-suslik-p72-0.webp
 735b8f87442a08e2f23dfed192edbb4578555d6ac47bd5bbeb60c9f2fd9fba4a  app/src/main/assets/thumbs/atlas-trnk-p51-1.webp
 3ae22f2a6880ea79abe52ec34d8f290f6a3e7fb708a134541414f079c886438e  app/src/main/assets/thumbs/atlas-tsvirkun-p33-0.webp
+68bb7df45e2be9f84fa37dd3ca63b77f90bae9aedc35fef3bec96cd2a6c56ac1  app/src/main/assets/thumbs/atlas-uiv-p77-0.webp
 16f8c33e4e2938157f913f8eac8455c2280f1410ddef9073686fb8cb79c517d9  app/src/main/assets/thumbs/atlas-unknown-1-p03-0.webp
 7ea60178df5bccef1b8b4d9b200af7962a5951c485f8b14c77e9401de1fc6066  app/src/main/assets/thumbs/atlas-unknown-1-p14-0.webp
 0dd6129f7518343d9cbf0c5206b9ae8e04a2e0955495a0271d5db633d68d36f8  app/src/main/assets/thumbs/atlas-unknown-1-p14-1.webp
@@ -3275,6 +3284,9 @@ eb6a2b1c01fe22aaebc482ce0a7da96897129e0caa4e949db800110430788806  app/src/main/a
 f511bf38f0153e7f1859e85e8693ae4e6c50b06e71a90f2201b7116ce72d5574  app/src/main/assets/thumbs/atlas-unknown-3-p68-0.webp
 3030606dd73e7c54751a2d2cfa872daa1c731fac873294a1d4a0084882102008  app/src/main/assets/thumbs/atlas-unknown-3-p76-1.webp
 2e95b64ebada037a9527016ca10ece1a91900c7daed26d47b23f4606c4644763  app/src/main/assets/thumbs/atlas-unknown-3-p77-0.webp
+9a2f58bc0bc6191dd3a9f89716887a00f9a75bf9132309a642ad66391b2c2dba  app/src/main/assets/thumbs/atlas-unknown-4-p51-0.webp
+4689600baf688bfe14e7bb9362d0bd96a9df590cd5009082fad2681ad0abcfaf  app/src/main/assets/thumbs/atlas-unknown-4-p71-0.webp
+ddaa1c22bdcb6cd119cc2de8efe4eecbfd0e6c394bfb3391d35e2c034b7e8a6d  app/src/main/assets/thumbs/atlas-unknown-4-p78-0.webp
 a6863709e4b4f835a35ff3e5f1dfb2b04b5f316f4d04934db3f2b80faf3248a3  app/src/main/assets/thumbs/atlas-viva-p62-0.webp
 14f9a6bcc79cc6ee690266d3284da0829eb42895f41cb7c7ce68820f553c0523  app/src/main/assets/thumbs/atlas-volga-p73-0.webp
 17db6f09ae294ae289ad0c9ca8e930c3992cc66808df1122cf9735c74598dfd6  app/src/main/assets/thumbs/atlas-vp-p08-0.webp
@@ -6311,7 +6323,7 @@ a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  baselineprofil
 a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  benchmark/src/main/AndroidManifest.xml
 4810f197b279c2e96a4c6554320e96c997f928e98f7325cb14806c93ed84ed3a  benchmark/src/main/java/ru/dlyasvoih/benchmark/GuideBenchmarks.kt
 996107d8c032620faa44e14665d8855848dca8dafc37d683723c683adc3a91fe  build.gradle.kts
-a993eef838add6a9b92e932be60d5cf1959476500f0492b3203368f05807eb7b  content/catalog.json
+608286d6ac71075799dc788897c1dbf0a68024326db3b650e54d5f479b3895fa  content/catalog.json
 669e95b930272cda327099c81e9cbfdb7b289f27d9a1ffb5692834e404090562  content/first_aid_review_v190.json
 7f6bffecd785056d89c2e43d6af7d7f30e81c4fc53315eb4e80861b76d669c45  content/inputs/pdf198-assets-manifest.json
 5ad31bcd5caa99317541d63513599f300c9fd07ce033ac01e3c766fa9b3090fb  content/inputs/school198-assets-manifest.json
@@ -6445,6 +6457,7 @@ b077d5246daeb2ee913d081084c80318e12d8f983c73228978b13d6e2c161400  content/releas
 f761387c1b683c6288e3aab2783c6faa218532136c6cbd280500d372236193e7  content/releases/app-0.3.196.json
 74e423d3fbfaafd677917e3ae568c94451f9e0d1ca28c4280e814857b3f39ceb  content/releases/app-0.3.197.json
 7c8600f46d5cf165d1d7ea99ec3f5d2c131d1779d9da1c25b334e6be7644bbe1  content/releases/app-0.3.198.json
+50171ffc249cbd7f2b5e13ba4b06f4fdb23ebc50c637bc278055a32be0317512  content/releases/app-0.3.199.json
 6297324ade5f3e192b6c9a94e61361cdc1e58e7a205328430d4965f5a7895bb5  content/schema.sql
 200719558de968a07c9da2b2b4c6c40645cd8102dad62fb05bac4199bc7e74ff  docs/ALL_CARDS_FILLING_AUDIT.csv
 362302f442a22af367fd4ecb0fe959193e4d3e5c33a9b1c6e322c5e8d5997d34  docs/ALL_CARDS_TTX_AUDIT.csv
@@ -6581,6 +6594,7 @@ c11520a3ba35a4d47f7eec783ffdd3e80c972cae809fe4569419e92eb6ad4661  tools/apply_ar
 56ea8e747bede12d90927fccc73bbce6e8e073931b93e2dd3aaa5e1263d9e543  tools/apply_artillery_fuzes_320.py
 be3abc7a012fd3669b03940ab2a394b35e400726902845c45e4a5cabe44b6f81  tools/apply_artillery_fuzes_321.py
 9e31f68b4a41c633a4f9fac01a78c1c6a5768f63eeb21dd2794ee3e7597160a7  tools/apply_atlas_class_387.py
+915e89456494c81adb4f219b8d94314e5aedfaec2384c0f64c5a32d9fd76a584  tools/apply_atlas_crops_448.py
 cce8602cdd2b916221dffb5917e3aa3f01a54d9dcfc372f7fe964eac630f9232  tools/apply_attribution_m57_376.py
 79e43956214c4f01918a6239d837e64104d428a24d6cb6ccaada93add786a1b8  tools/apply_broken_rows_440.py
 3e6f72a93219c0a549f380c66bb72c0c4b8314fd081d0e9dd90d763d7853c009  tools/apply_bst_image_fix_275.py
