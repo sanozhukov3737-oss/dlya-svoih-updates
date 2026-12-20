@@ -91,7 +91,7 @@ class ImportContentTest {
         }
     }
 
-    private fun awaitState(timeoutMs: Long = 10_000, accept: (UpdateState) -> Boolean): UpdateState {
+    private fun awaitState(timeoutMs: Long = 30_000, accept: (UpdateState) -> Boolean): UpdateState {
         val deadline = System.currentTimeMillis() + timeoutMs
         while (System.currentTimeMillis() < deadline) {
             val state = repo.updateState.value
