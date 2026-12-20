@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 464,
-  "catalogVersion": 464,
+  "contentVersion": 465,
+  "catalogVersion": 465,
   "countries": [
     {
       "id": "ru",
@@ -59691,13 +59691,13 @@
       "title": "105 мм PGU-44/B",
       "summary": "PGU-44/B — американский 105-мм осколочно-фугасный выстрел авиационной артиллерийской линейки. Стальной снаряд соединён с латунной гильзой, вместе образуя цельный внешний силуэт выстрела. Префикс PGU связывает его с системой обозначений авиационных боеприпасов.",
       "body": "## Описание\n\nPGU-44/B — американский 105-мм осколочно-фугасный выстрел авиационной артиллерийской линейки. Стальной снаряд соединён с латунной гильзой, вместе образуя цельный внешний силуэт выстрела. Префикс PGU связывает его с системой обозначений авиационных боеприпасов.\n\nВ той же группе существуют боевой PGU-45/B и учебный PGU-43/B. У PGU-44/B собственный индекс и осколочно-фугасное назначение. Эта небольшая семья представляет особую ветвь американских 105-мм изделий, развивавшуюся рядом с многочисленными гаубичными снарядами того же калибра.\n\n## Характеристики\n\n| Параметр | Значение |\n| --- | --- |\n| Тип ВВ | Composition B |\n| Масса ВВ | Описание: 4,6 lb (≈2,087 кг); общая строка Payload даёт другие значения |\n| Калибр PGU-44/B | 105 мм |\n| Полная масса выстрела PGU-44/B (общая таблица PGU) | 40 lb (≈18,144 кг) |\n\n## При обнаружении\n\nНе приближайтесь, не трогайте и не перемещайте предмет. Отойдите по уже пройденному пути, предупредите окружающих и сообщите местным экстренным службам.",
-      "thumbnailPath": "thumbs/v29-army-ga-0031.webp",
+      "thumbnailPath": "thumbs/photo-v465-pgu-44b.webp",
       "contentStatus": "source_only",
       "reviewedAt": "2026-09-12",
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "105 мм PGU-44/B",
         "Артиллерийские снаряды",
@@ -59711,13 +59711,13 @@
       ],
       "images": [
         {
-          "id": "ordnance-v29-ga-0031-visual-0",
-          "localPath": "images/v29-army-ga-0031.webp",
-          "caption": "Точное официальное предметное изображение: 105 мм PGU-44/B. Источник не уточняет, является ли файл фотографией или студийным рендером. Источник: U.S. Army PAE ASA.",
-          "width": 36,
-          "height": 234,
+          "id": "photo-v465-pgu-44b",
+          "localPath": "images/photo-v465-pgu-44b.webp",
+          "caption": "105-мм выстрелы PGU: слева PGU-43/B (учебный, синяя маркировка «USAF 105MM PRACTICE CTG PGU-43/B INERT FILL»), в центре PGU-44/B («USAF 105MM HE CARTRIDGE PGU-44/B COMP B»), справа PGU-45/B («USAF 105MM HF HE CTG PGU-45/B COMP B»); над выстрелами подписаны взрыватели (M739A1, FMU-153, FMU-160). Фотография с листа «105mm PGU Cartridges», U.S. Army JPEO A&S Portfolio Book 2025, CAS-16, PDF 43; одобрено к открытой публикации (distribution unlimited, PAO #120-25, 19.11.2024). Изображение уменьшено и преобразовано в WebP.",
+          "width": 964,
+          "height": 1265,
           "position": 0,
-          "thumbnailPath": "thumbs/v29-army-ga-0031.webp"
+          "thumbnailPath": "thumbs/photo-v465-pgu-44b.webp"
         }
       ],
       "sources": [
@@ -59732,6 +59732,12 @@
           "title": "U.S. Army JPEO A&A, Portfolio Book 2025",
           "url": "https://jpeoaa.army.mil/Portals/94/Documents/JPEOAAPortfolioBook_2025.pdf",
           "accessedAt": "2026-09-25"
+        },
+        {
+          "id": "photo-v465-pgu-44b-source",
+          "title": "U.S. Army JPEO A&S — Portfolio Book 2025, CAS-16, PDF 43: фото 105-мм выстрелов PGU-43/B, PGU-44/B и PGU-45/B",
+          "url": "https://web.archive.org/web/20251105024404/https://jpeoaa.army.mil/Portals/94/Documents/JPEOAAPortfolioBook_2025.pdf",
+          "accessedAt": "2026-12-20"
         }
       ],
       "searchProjection": "reader"
@@ -59744,13 +59750,13 @@
       "title": "105 мм PGU-45/B",
       "summary": "PGU-45/B — американский 105-мм осколочно-фугасный выстрел авиационной артиллерийской линейки с корпусом повышенного осколочного действия. Снаряд и гильза образуют привычный вытянутый силуэт цельного выстрела. По общим пропорциям модель близка к PGU-44/B.",
       "body": "## Описание\n\nPGU-45/B — американский 105-мм осколочно-фугасный выстрел авиационной артиллерийской линейки с корпусом повышенного осколочного действия. Снаряд и гильза образуют привычный вытянутый силуэт цельного выстрела. По общим пропорциям модель близка к PGU-44/B.\n\nСемейство включает и учебный PGU-43/B. Так три соседних индекса объединяют два боевых исполнения и учебное изделие. PGU-45/B занимает самостоятельное место внутри этой группы, а обозначение PGU подчёркивает авиационную историю линейки среди других американских боеприпасов калибра 105 мм.\n\n## Характеристики\n\n| Параметр | Значение |\n| --- | --- |\n| Тип ВВ | Composition B |\n| Масса ВВ | Описание: 4,6 lb (≈2,087 кг); общая строка Payload даёт другие значения |\n| Калибр PGU-45/B | 105 мм |\n| Полная масса выстрела PGU-45/B (общая таблица PGU) | 40 lb (≈18,144 кг) |\n\n## При обнаружении\n\nНе приближайтесь, не трогайте и не перемещайте предмет. Отойдите по уже пройденному пути, предупредите окружающих и сообщите местным экстренным службам.",
-      "thumbnailPath": "thumbs/v29-army-ga-0032.webp",
+      "thumbnailPath": "thumbs/photo-v465-pgu-45b.webp",
       "contentStatus": "source_only",
       "reviewedAt": "2026-09-12",
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "105 мм PGU-45/B",
         "Артиллерийские снаряды",
@@ -59764,13 +59770,13 @@
       ],
       "images": [
         {
-          "id": "ordnance-v29-ga-0032-visual-0",
-          "localPath": "images/v29-army-ga-0032.webp",
-          "caption": "Точное официальное предметное изображение: 105 мм PGU-45/B. Источник не уточняет, является ли файл фотографией или студийным рендером. Источник: U.S. Army PAE ASA.",
-          "width": 35,
-          "height": 235,
+          "id": "photo-v465-pgu-45b",
+          "localPath": "images/photo-v465-pgu-45b.webp",
+          "caption": "105-мм выстрелы PGU: слева PGU-43/B (учебный, синяя маркировка «USAF 105MM PRACTICE CTG PGU-43/B INERT FILL»), в центре PGU-44/B («USAF 105MM HE CARTRIDGE PGU-44/B COMP B»), справа PGU-45/B («USAF 105MM HF HE CTG PGU-45/B COMP B»); над выстрелами подписаны взрыватели (M739A1, FMU-153, FMU-160). Фотография с листа «105mm PGU Cartridges», U.S. Army JPEO A&S Portfolio Book 2025, CAS-16, PDF 43; одобрено к открытой публикации (distribution unlimited, PAO #120-25, 19.11.2024). Изображение уменьшено и преобразовано в WebP.",
+          "width": 964,
+          "height": 1265,
           "position": 0,
-          "thumbnailPath": "thumbs/v29-army-ga-0032.webp"
+          "thumbnailPath": "thumbs/photo-v465-pgu-45b.webp"
         }
       ],
       "sources": [
@@ -59785,6 +59791,12 @@
           "title": "U.S. Army JPEO A&A, Portfolio Book 2025",
           "url": "https://jpeoaa.army.mil/Portals/94/Documents/JPEOAAPortfolioBook_2025.pdf",
           "accessedAt": "2026-09-25"
+        },
+        {
+          "id": "photo-v465-pgu-45b-source",
+          "title": "U.S. Army JPEO A&S — Portfolio Book 2025, CAS-16, PDF 43: фото 105-мм выстрелов PGU-43/B, PGU-44/B и PGU-45/B",
+          "url": "https://web.archive.org/web/20251105024404/https://jpeoaa.army.mil/Portals/94/Documents/JPEOAAPortfolioBook_2025.pdf",
+          "accessedAt": "2026-12-20"
         }
       ],
       "searchProjection": "reader"
