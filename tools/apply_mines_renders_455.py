@@ -656,7 +656,22 @@ def sdf_ao(model, p, n):
     return np.clip(ao, 0, 1)
 
 
-def render(model, W=768, H=768, eye=(2.4, 1.1, 4.2), target=(0.0, 0.25, 0.0), fov=26.0, ss=1.0):
+def env_map(r, rough):
+    """Процедурная студийная среда: слабый градиент + три прямоугольных софтбокса."""
+    up = np.clip(r[:, 1], -1, 1)
+    e = 0.02 + 0.09 * np.clip(up, 0, 1) + 0.03 * np.clip(-up, 0, 1)
+    fade = np.clip(1.0 - rough * 1.8, 0.0, 1.0) ** 2
+    for L, inten, size in ((LIGHTS[0][0], 6.0, 0.10), (LIGHTS[3][0], 4.5, 0.14), (LIGHTS[2][0], 3.0, 0.10)):
+        c = np.clip(r @ L, -1, 1)
+        edge = 1.0 - size
+        t = np.clip((c - edge) / size, 0.0, 1.0)
+        t = t * t * (3.0 - 2.0 * t)
+        e = e + inten * t * fade
+    return e
+
+
+def render(model, W=768, H=768, eye=(2.4, 1.1, 4.2), target=(0.0, 0.25, 0.0), fov=26.0, ss=1.0,
+           bg_top=0.88, bg_bot=0.78, floor_alb=0.80, env_refl=False):
     w, h = int(W * ss), int(H * ss)
     eye, f, r, u = look_at(eye, target)
     xs = (np.arange(w) + 0.5) / w * 2 - 1
@@ -694,7 +709,7 @@ def render(model, W=768, H=768, eye=(2.4, 1.1, 4.2), target=(0.0, 0.25, 0.0), fo
 
     # ---- фон (студийный градиент)
     grad = (Y.reshape(-1) * 0.5 + 0.5)
-    bg = (0.88 - 0.10 * grad) ** 2.2
+    bg = (bg_top + (bg_bot - bg_top) * grad) ** 2.2
     img = np.stack([bg, bg, bg * 0.995], axis=1)
 
     # ---- пол
@@ -746,7 +761,7 @@ def render(model, W=768, H=768, eye=(2.4, 1.1, 4.2), target=(0.0, 0.25, 0.0), fo
         v00 = cmap[y0, x0]; v01 = cmap[y0, x0 + 1]
         v10 = cmap[y0 + 1, x0]; v11 = cmap[y0 + 1, x0 + 1]
         fshade = (v00 * (1 - wx) + v01 * wx) * (1 - wy) + (v10 * (1 - wx) + v11 * wx) * wy
-        fl = (0.80 ** 2.2) * fshade[:, None] * np.array([1.0, 0.995, 0.985])[None, :]
+        fl = (floor_alb ** 2.2) * fshade[:, None] * np.array([1.0, 0.995, 0.985])[None, :]
         fl = fl * (0.82 + 0.18 * np.clip(1 - tf[floor_idx] / 14.0, 0, 1))[:, None]
         img[floor_idx] = fl
 
@@ -797,8 +812,16 @@ def render(model, W=768, H=768, eye=(2.4, 1.1, 4.2), target=(0.0, 0.25, 0.0), fo
             spec = ggx_spec(n, L, v, rough, f0) * vis[:, None] * cdir[None, :]
             col += diff + spec
         # rim / fresnel от окружающего света
-        fres = (1 - np.clip(np.sum(n * v, axis=1), 0, 1)) ** 4
+        ndv = np.clip(np.sum(n * v, axis=1), 0, 1)
+        fres = (1 - ndv) ** 4
         col += fres[:, None] * np.array([0.20, 0.22, 0.26])[None, :] * ao[:, None] * (0.5 + 0.5 * n[:, 1:2])
+        if env_refl:
+            refl = dirs[idx] - 2 * np.sum(dirs[idx] * n, axis=1, keepdims=True) * n
+            refl /= np.linalg.norm(refl, axis=1, keepdims=True) + 1e-12
+            e = env_map(refl, rough)
+            f0 = 0.04 * (1 - metal[:, None]) + alb * metal[:, None]
+            fenv = f0 + (1 - f0) * (fres ** 0.75)[:, None]
+            col += e[:, None] * fenv * ao[:, None] * (1 - 0.55 * np.clip(rough, 0, 1))[:, None]
         img[idx] = col
 
     # тонмаппинг + гамма
