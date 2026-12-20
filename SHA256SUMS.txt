@@ -36,7 +36,7 @@ a8addf3694d8b7c3b68243c9764b1b86d2484d52b3e57701a95a0f655d6169f6  README.md
 a76f26ef08320db8193297d827b3d93ece05294b5c7b0c4cc5b28e18a293789c  README_APP_124.txt
 f5d4e55701e2244ee6e8fd5a97519097ad5dfb12de272840fe325aaa7919dfe3  README_RU.md
 b15bca64c579f2e821b25060e6fef2bd14830316b1f4f247c64c895c910d94c0  app-0.3.124-source-patch.zip
-fd1983cd9c901e6570832f0272e57ed98ca664fff59f7c32e34c7d2c8165481b  app/build.gradle.kts
+ca3d8039bff16e485a18c19901f8eb4844983c1d78888a333eb5696811c02667  app/build.gradle.kts
 52947b0eaaf58ee7ab160824bb30a19d2d01f2c0d03890c5d59219a7fb5c97c2  app/proguard-rules.pro
 1491415297f52b3d93442d0bf87d8da83fdd3ac79f8990ff84cb821b2e555042  app/schemas/README.md
 5ee32bed45517b5925c5a06f26d716d598aa95f9e879a48a3cc8fc4d066e48b4  app/schemas/ru.dlyasvoih.app.data.local.GuideDatabase/3.json
@@ -47,7 +47,7 @@ d883c1b04ccb1d6937c2d2b86c35ce57735ce9e4b9be01579d8cb10f5dd603f9  app/src/androi
 7526dc84ead4b1c8463bba3e92d80ea94a7026b14f7d901c5102acf6300f98de  app/src/androidTest/java/ru/dlyasvoih/app/ImportContentTest.kt
 20ae32312c92c5a99ee488f559092174967dda0c2142f37551eb48044dcc9e92  app/src/androidTest/java/ru/dlyasvoih/app/LazyComparisonTest.kt
 2d37a1f817fa8432a4acf9c3472b80baf4c0a6d5d9ac64673c39712a90061349  app/src/androidTest/java/ru/dlyasvoih/app/MigrationTest.kt
-19e32a40fc10b52fe2bca0b0246be6fe7088f59d7f2cc641ecea6850691cea63  app/src/androidTest/java/ru/dlyasvoih/app/PackagedDatabaseTest.kt
+fdc0f448f07d09e7ee6c66ca02eb16e6741b61fce80fd1aeb796ac583e1bc419  app/src/androidTest/java/ru/dlyasvoih/app/PackagedDatabaseTest.kt
 912c617e1d5bb3ed89f99e5e31571f773daeff31c578db573fe8f476c00dc93c  app/src/androidTest/java/ru/dlyasvoih/app/ReadingProgressTest.kt
 866d28fa4fb3414fd0fc77b9214a780c799bbdf01019af4a165c672ad1ee1eb5  app/src/androidTest/java/ru/dlyasvoih/app/RemoteAppContractTest.kt
 df3640206679a7bd7622861bf2041c4109bb63ea1e3efeedf0e96ab181cb5b76  app/src/androidTest/java/ru/dlyasvoih/app/RemoteCatalogContractTest.kt
@@ -71,8 +71,8 @@ d2d6f331d1a8269ec08f1d80f4af26c18976966e415bc2361d01014464855711  app/src/androi
 518983ee02fc00ef3a7e3e0c9aa74ec742287a841402b21acf3f81514af130bd  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/SourcesCardTest.kt
 65c29bc96dde2ff5b6403a4f5fa4a9a17eb5883c2f96f2fca698630b4cdf1a5d  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/UpdateScreenTest.kt
 8e105bfb5851ca30efe0f7270df8f9523495956376492b3650ed2c39e002a8ee  app/src/main/AndroidManifest.xml
-c0ffa8001b52adbbeddf56b5aaa58ed0313033d3c4355a2d9eaed9e2f34d351e  app/src/main/assets/database/content-version.txt
-93d46b18995707dbd2de308b2f12fd5eb1dc75de20304dfacf62cc8f65e8ca14  app/src/main/assets/database/guide-v29.db
+37aeed46a172d08e210fed9c4ad8922aeaa0d7a52faaee0fada64760d1741dd0  app/src/main/assets/database/content-version.txt
+3ed4aebab4fe960ac319f1875d5201b4c664805ba48927e76fb15b2fc51ac025  app/src/main/assets/database/guide-v29.db
 8ff10792da374979aa64b8269f90747d39fed23a10f2df9c79d6efc190b232e4  app/src/main/assets/images/ao-v208-ao-v208-de-az39.webp
 c83610c418efe03e3817b48834c8482f9b3d75b1c59bddc62672516d1cc9bfd9  app/src/main/assets/images/ao-v208-ao-v208-de-az5045.webp
 2d0cc352c15cd77d8218205bab88a947dc77cc031adc7f6c069184cccf30d977  app/src/main/assets/images/ao-v208-ao-v208-de-pzgr18.webp
@@ -481,7 +481,6 @@ e4ed783e8decf6e05cdf80733fa28de26b236d832945ad50f2f90b74a78c6a37  app/src/main/a
 778e0d19ee40dccf82e68dbe01bef7bce63b019069e92f4ae4c644b885b457e3  app/src/main/assets/images/exterior-190-92581af761565218.webp
 377cf38989088c034ac4b81bc6ea7f7a08be4dfdb97150c1738999bef14bdebf  app/src/main/assets/images/exterior-190-92c426b66acab7d2.webp
 a75ae4f50fa0370129f6bc3a20129c46eb15e64b16483ced4e0cbe9754aaf22e  app/src/main/assets/images/exterior-190-9555d78b40237feb.webp
-98c84d3a7c93e4caaeadef099387702a4bb2adfdbb744af0c49b451683a1d49b  app/src/main/assets/images/exterior-190-95cc11970baf14a5.webp
 6daf51c98085dbe9205fcb58cbbaf66bdf19fb5e52dcd8697a446c3734cfd97a  app/src/main/assets/images/exterior-190-96060e29abe55dfb.webp
 db9d487eea925a1c722e36b5e5ae4ddd8d56d930f3d139f8ba9ae4948398c387  app/src/main/assets/images/exterior-190-9687d7be623b263b.webp
 6bc28e434915c1eaf7e6b1e884bb1cd03eda74697aea04951c579922b087c8a5  app/src/main/assets/images/exterior-190-9755b48baa3452ec.webp
@@ -569,6 +568,14 @@ b160f35ae526d0b05acffba2cb7c3e513710e968138461446f8d50ccb5459e1f  app/src/main/a
 01a07b1d75d4bb4e96e5cd28b74d375e6ee5795de2d63c8adfd37e4de02957c0  app/src/main/assets/images/exterior-190-fad48dd7bca41a1c.webp
 b36718c3b2a54728d25c56aa2784926f5b5a428224878846a134c31122acb9a5  app/src/main/assets/images/exterior-190-fc190a6d0f0e17f5.webp
 8607a50cf180be68b0d08ad54cdcce38dea357c7e2d1a50f8c99c37ad0c6458e  app/src/main/assets/images/exterior-190-fcef517e230be2c9.webp
+e9ca0bf0f31e23863c2160f757f3b37e1c1da74ecbb8577e823945d339265089  app/src/main/assets/images/exterior-462-m485a2.webp
+d0489ba9da40b40212d36b19423efc2de9476cefed9ce1361b4a24e4a854cb9f  app/src/main/assets/images/exterior-462-m60a2.webp
+40ed8283fa633adefaf4c29a5f497d69539f69bf68fb2bf023bb8032053f4a65  app/src/main/assets/images/exterior-462-m720a1.webp
+caf19faf7d8ea8547055d388e2c1ec69a3e0d3250ebda83722a5f0e1fd363431  app/src/main/assets/images/exterior-462-m722a1.webp
+ac4fbeb8689dfbac5a4943d38e9dcf9b79813d2354fc8749ce413a18f8b804d6  app/src/main/assets/images/exterior-462-m825a1.webp
+bcc2a4da3f24147420df4bc5d96739b16af8b8c9c508264f92370441b63cb1c9  app/src/main/assets/images/exterior-462-m84a1.webp
+54f5e8ad533ab9dbc6eb0696306975015f50973515f1864ec71dc4c0a761ec27  app/src/main/assets/images/exterior-462-m930.webp
+03927bfc607f504866ac1d7381a5df724221ad646d0d21e2c3ac56f13b862e1d  app/src/main/assets/images/exterior-462-m931.webp
 5476574c4ff34ab5316b83e8fb224e6e05f587e2bd311727e0da8b93a3299f41  app/src/main/assets/images/first-aid-adult-choking-v18-0.webp
 299479c8c81651c206ff5da31edf48ce9732341b622f26eba037830cf9b3f0ff  app/src/main/assets/images/first-aid-adult-cpr-v20-0.webp
 55a4aff60b97eb1ad6b5fbb418d6f05c7848fd3f11eac3b0de116e0065054146  app/src/main/assets/images/first-aid-aed-v17-0.webp
@@ -3060,7 +3067,6 @@ fdc610c8b9d1c6944a85dc45ca17c7ae5eb7a0bc0893d841d7deb2f7ae37948b  app/src/main/a
 79d2ae818486338ebc4a4afcb682d98254cb28fa6d955cc9127ac9183cec0ab4  app/src/main/assets/images/v29-army-ga-0032.webp
 07755da2abc421329fbaaa203449d060c678bc6c73d6a44b08e472505d01da9a  app/src/main/assets/images/v29-army-ga-0054.webp
 2f229fa83f6d3aa4a0e74ba45feeccc8ff57065fe5ee0622d4f142cf3a123bf5  app/src/main/assets/images/v29-army-ga-0055.webp
-799dbb02411822305c40edc6f9910b9aebc94455fe3fe038b902a80098469345  app/src/main/assets/images/v29-army-ga-0238.webp
 3f75f4e98f6d284b15bd046da30536f90eba3edadcf69968f5bb645a94183632  app/src/main/assets/images/v29-army-ga-0244.webp
 d571199b0fb46ca7c31e28ba64210ff39263a058cd85fafabb8f245df9bc2179  app/src/main/assets/images/v29-army-ga-0263.webp
 5c6c45007ddeab1042822f1e8666502c541307c9e98fce784572839e75936b87  app/src/main/assets/images/v29-army-ga-0265.webp
@@ -3580,7 +3586,6 @@ fe945449636bdcea5e0cb06ab8b0e6dd21bf798c2f5ace518be846146dd3dee9  app/src/main/a
 e2aff56b4e6c6251cdce9ffb7185a4e81bb36deffd11dced60bea01827a4646b  app/src/main/assets/thumbs/exterior-190-92581af761565218.webp
 fdb3aebaa912b19530492814f5dc8c9c528a85006db053e0da5560d89118763e  app/src/main/assets/thumbs/exterior-190-92c426b66acab7d2.webp
 324d081f4f07d5897e60b2593b4a9e1848c936861bbf3e84a333ae73a87f7172  app/src/main/assets/thumbs/exterior-190-9555d78b40237feb.webp
-3a0cf72aea8e5a53e6bc442f5a79a1193a80bf314beba019ef43598580373177  app/src/main/assets/thumbs/exterior-190-95cc11970baf14a5.webp
 0cd2a359ccc0e8a137ba79fde3234554896bbc3a10094e6b4a9cf8bfb7d8a8a4  app/src/main/assets/thumbs/exterior-190-96060e29abe55dfb.webp
 04636423079edd2846adfeff4f845f1de7b2bc5013bb8372dc6086e8504621a0  app/src/main/assets/thumbs/exterior-190-9687d7be623b263b.webp
 4d75036cdef86c24f1389ca323edc8aea8305b683cdf297314377061f0a8c9e2  app/src/main/assets/thumbs/exterior-190-9755b48baa3452ec.webp
@@ -3668,6 +3673,14 @@ bc1f0fd9d3d6caae54d59ba00483c3adc2e1009e6d2e72c97b3888be7a4e3ce5  app/src/main/a
 e5156026916a5d797d4098f0e48f878ecb108f3dd290ebbfae760b0da3baa8ed  app/src/main/assets/thumbs/exterior-190-fad48dd7bca41a1c.webp
 7be3d7df52430bd61bbc2f16aa7d38184edb3badca90d6548b125f3e22a3d850  app/src/main/assets/thumbs/exterior-190-fc190a6d0f0e17f5.webp
 282c78bd184538ed2e819a770278a7ca45410ec5dc69e451a91e28284bf18477  app/src/main/assets/thumbs/exterior-190-fcef517e230be2c9.webp
+5d5423dd271b81187ec824a923eff44026564d446a03e2d1ef0ae304e93b8267  app/src/main/assets/thumbs/exterior-462-m485a2.webp
+832be38ecaf26a7421a91d4aa8ddca621edab54d50d0d1da4dc8363fbd0f7f81  app/src/main/assets/thumbs/exterior-462-m60a2.webp
+348626dabed7e28720fec87ca0fa32292324f95038fb0e51b8a0f2c8c5c84e36  app/src/main/assets/thumbs/exterior-462-m720a1.webp
+b7d06bb0b3bded51c99647af8df6adaa07b8a9abb98fb0c5fd4e2bc451acb40f  app/src/main/assets/thumbs/exterior-462-m722a1.webp
+512ec9f4efc29d9502e1b6f48612c0758cd049de419253ef4f9a51485db0cd40  app/src/main/assets/thumbs/exterior-462-m825a1.webp
+5054c5236492ce1353bae7410eab1acc96b19c336aeb6a793c02096215acebad  app/src/main/assets/thumbs/exterior-462-m84a1.webp
+ab6818ebbb128bc8484dbaf6e6a19e8138311c8ca3bc70e1142c6613ba8521fe  app/src/main/assets/thumbs/exterior-462-m930.webp
+1b188af1682b71d6340341967ce697de218f369c4e2260495cf281ddf062cd7d  app/src/main/assets/thumbs/exterior-462-m931.webp
 1b522f1c866e9ba523c890da5f50e886a322677745022b54dfa7b55ab4a3a2de  app/src/main/assets/thumbs/first-aid-adult-choking-v18-0.webp
 5ef66f994d077fffd707bea7ae8d7d5835ff05575d4aa9fd2e739833d2bbd443  app/src/main/assets/thumbs/first-aid-adult-cpr-v20-0.webp
 9aa72ac3e732a1ac31812adaab3575a03c08eb69447ca995f5939985d34d3d58  app/src/main/assets/thumbs/first-aid-aed-v17-0.webp
@@ -6159,7 +6172,6 @@ b35141b60f8a673550d2df4a3aa5bfb14304be2184fe32cdbaf7f71ec0741d0b  app/src/main/a
 65829e4cb801dbea044dbb545d64dfe197d8d6d702795bde766d9a5e038feef9  app/src/main/assets/thumbs/v29-army-ga-0032.webp
 4f7a888fcbd8ebc3582efa5d4590e59a4e675fb1f6e27826fcd4f15f4ffd8d31  app/src/main/assets/thumbs/v29-army-ga-0054.webp
 5df54727b33a9693656ff1e408b625cf227ac69fd4cc4efe78209f75aa42db2e  app/src/main/assets/thumbs/v29-army-ga-0055.webp
-20c5742b835eb54e7e00ad056f89c7eb49a8b42b711ab00aa222e96cf67a1d89  app/src/main/assets/thumbs/v29-army-ga-0238.webp
 d10729ca860cc714ec20676bbaa62ac13c9004708be4d5ed47e5775453546079  app/src/main/assets/thumbs/v29-army-ga-0244.webp
 f6a6ff8f3917b7a6dffc74d0fc4da4145c535def18ca2d67cad2adc2bdc7da04  app/src/main/assets/thumbs/v29-army-ga-0263.webp
 302dddea9fd24b33a114981d79522c6e4178372b8a2d7d56c417288f669cb602  app/src/main/assets/thumbs/v29-army-ga-0265.webp
@@ -6429,7 +6441,7 @@ a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  baselineprofil
 a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  benchmark/src/main/AndroidManifest.xml
 4810f197b279c2e96a4c6554320e96c997f928e98f7325cb14806c93ed84ed3a  benchmark/src/main/java/ru/dlyasvoih/benchmark/GuideBenchmarks.kt
 996107d8c032620faa44e14665d8855848dca8dafc37d683723c683adc3a91fe  build.gradle.kts
-c336e839251be507bb730527afb1682cba3af94ea617055177b57c74b1eae1db  content/catalog.json
+f16bb8d5ff288bb3b1d716a80dcd78b4a0eb4968266cdf059f237aafc85d1774  content/catalog.json
 669e95b930272cda327099c81e9cbfdb7b289f27d9a1ffb5692834e404090562  content/first_aid_review_v190.json
 7f6bffecd785056d89c2e43d6af7d7f30e81c4fc53315eb4e80861b76d669c45  content/inputs/pdf198-assets-manifest.json
 5ad31bcd5caa99317541d63513599f300c9fd07ce033ac01e3c766fa9b3090fb  content/inputs/school198-assets-manifest.json
@@ -6574,6 +6586,7 @@ d5b459e7475929766f20f1b4678d6be4efe98e8949168a4a311e5a24b8479265  content/releas
 6e3fca35f8af281ba8b855c7f84e4c2309e56820e7565c55a4332986a91174a6  content/releases/app-0.3.207.json
 c85d81c68e5791414255eb16c52513c901e5ade5c948bf69067a151f2b85e12e  content/releases/app-0.3.208.json
 26dacbfa65fc4376895a9e3f909248b8ffaa35852fe71dbfc77f19c23ed54638  content/releases/app-0.3.209.json
+1f7cd54b8406c9ba5266e057cf05230c5a70d34e2e342514a4ac57f85cea90a7  content/releases/app-0.3.210.json
 6297324ade5f3e192b6c9a94e61361cdc1e58e7a205328430d4965f5a7895bb5  content/schema.sql
 200719558de968a07c9da2b2b4c6c40645cd8102dad62fb05bac4199bc7e74ff  docs/ALL_CARDS_FILLING_AUDIT.csv
 362302f442a22af367fd4ecb0fe959193e4d3e5c33a9b1c6e322c5e8d5997d34  docs/ALL_CARDS_TTX_AUDIT.csv
@@ -6712,6 +6725,7 @@ be3abc7a012fd3669b03940ab2a394b35e400726902845c45e4a5cabe44b6f81  tools/apply_ar
 9e31f68b4a41c633a4f9fac01a78c1c6a5768f63eeb21dd2794ee3e7597160a7  tools/apply_atlas_class_387.py
 915e89456494c81adb4f219b8d94314e5aedfaec2384c0f64c5a32d9fd76a584  tools/apply_atlas_crops_448.py
 cce8602cdd2b916221dffb5917e3aa3f01a54d9dcfc372f7fe964eac630f9232  tools/apply_attribution_m57_376.py
+96ab91db9655cc5578653f0f50531cc91b538f4606f904c9f64e67ec21f842d5  tools/apply_better_drawings_462.py
 79e43956214c4f01918a6239d837e64104d428a24d6cb6ccaada93add786a1b8  tools/apply_broken_rows_440.py
 3e6f72a93219c0a549f380c66bb72c0c4b8314fd081d0e9dd90d763d7853c009  tools/apply_bst_image_fix_275.py
 1e8d6940d6ca1af87a4328899971f4ec0158f11a8291c71b076b61fda3612c17  tools/apply_candidates_audit_460.py
