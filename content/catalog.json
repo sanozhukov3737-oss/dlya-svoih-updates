@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 457,
-  "catalogVersion": 457,
+  "contentVersion": 458,
+  "catalogVersion": 458,
   "countries": [
     {
       "id": "ru",
@@ -39823,7 +39823,7 @@
       "archived": 0,
       "modelStatus": "designation-conflict",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "PMB-1",
         "противопехотная",
@@ -39837,17 +39837,7 @@
       "countries": [
         "yu"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-pmb-1",
-          "localPath": "images/reconstruction-v454-pmb-1.webp",
-          "caption": "PMB-1 — обозначение требует проверки — условная иллюстративная реконструкция внешнего вида по открытой фотографии ПМА-1А. Не фотография и не рабочий чертёж; цвет и деталировка условны. Связь обозначения PMB с ПМА-1А не доказана, снимок не подтверждает внешний вид этой записи.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-pmb-1.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "mine-audit-v25-yu-pmb-1-designation-review-v38",
@@ -39884,12 +39874,6 @@
           "title": "U.S. Army — FM 3-34.2, B-4, PDF-стр. 77",
           "url": "https://www.bits.de/NRANEU/others/amd-us-archive/fm3-34.2%2802%29.pdf",
           "accessedAt": "2026-10-05"
-        },
-        {
-          "id": "source-reconstruction-v454-pmb-1",
-          "title": "PMB-1 — обозначение требует проверки — иллюстративная реконструкция по фотографии ПМА-1А (ima-usa.com), уже хранимой в карточке eng-pma-1a; исходное фото в каталог не копировалось",
-          "url": "https://www.ima-usa.com/products/original-yugoslavian-cold-war-training-pma-1a-anti-personnel-blast-mine-inert",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -39908,7 +39892,7 @@
       "archived": 0,
       "modelStatus": "designation-conflict",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "PMB-2",
         "противопехотная",
@@ -39922,17 +39906,7 @@
       "countries": [
         "yu"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-pmb-2",
-          "localPath": "images/reconstruction-v454-pmb-2.webp",
-          "caption": "PMB-2 — обозначение требует проверки — условная иллюстративная реконструкция внешнего вида по открытой фотографии ПМА-2. Не фотография и не рабочий чертёж; цвет и деталировка условны. Связь обозначения PMB с ПМА-2 не доказана, снимок не подтверждает внешний вид этой записи.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-pmb-2.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "mine-audit-v25-yu-pmb-2-designation-review-v38",
@@ -39969,12 +39943,6 @@
           "title": "U.S. Army — FM 3-34.2, B-4, PDF-стр. 77",
           "url": "https://www.bits.de/NRANEU/others/amd-us-archive/fm3-34.2%2802%29.pdf",
           "accessedAt": "2026-10-05"
-        },
-        {
-          "id": "source-reconstruction-v454-pmb-2",
-          "title": "PMB-2 — обозначение требует проверки — иллюстративная реконструкция по фотографии ПМА-2 (Wikimedia Commons, public domain), уже хранимой в карточке eng-pma-2; исходное фото в каталог не копировалось",
-          "url": "https://commons.wikimedia.org/wiki/File:PMA-2_(Mine).jpg",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -39993,7 +39961,7 @@
       "archived": 0,
       "modelStatus": "designation-conflict",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "PMB-3",
         "противопехотная",
@@ -40007,17 +39975,7 @@
       "countries": [
         "yu"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-pmb-3",
-          "localPath": "images/reconstruction-v454-pmb-3.webp",
-          "caption": "PMB-3 — обозначение требует проверки — условная иллюстративная реконструкция внешнего вида по открытой фотографии ПМА-3. Не фотография и не рабочий чертёж; цвет и деталировка условны. Связь обозначения PMB с ПМА-3 не доказана, снимок не подтверждает внешний вид этой записи.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-pmb-3.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "mine-audit-v25-yu-pmb-3-designation-review-v38",
@@ -40054,12 +40012,6 @@
           "title": "U.S. Army — FM 3-34.2, B-4, PDF-стр. 77",
           "url": "https://www.bits.de/NRANEU/others/amd-us-archive/fm3-34.2%2802%29.pdf",
           "accessedAt": "2026-10-05"
-        },
-        {
-          "id": "source-reconstruction-v454-pmb-3",
-          "title": "PMB-3 — обозначение требует проверки — иллюстративная реконструкция по фотографии ПМА-3 (Wikimedia Commons, US Army, public domain), уже хранимой в карточке eng-pma-3; исходное фото в каталог не копировалось",
-          "url": "https://en.wikipedia.org/wiki/File:PMA-3_landmine.JPEG",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -43273,7 +43225,7 @@
       "archived": 0,
       "modelStatus": "verified-experimental",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "ПЛТ-6",
         "ПЛТ-6 (опытная)",
@@ -43289,17 +43241,7 @@
         "ru",
         "su"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-plt-6",
-          "localPath": "images/reconstruction-v454-plt-6.webp",
-          "caption": "ПЛТ-6 (опытная) — иллюстративная реконструкция внешнего вида по музейной фотографии ПЛТ-2 (архив ALLMINES.NET, фото DK, 2014). Не фотография и не рабочий чертёж; цвет и деталировка условны. Музейная ПЛТ-2 — более ранняя конструкция линии ПЛТ и не подтверждает внешний вид этого проекта.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-plt-6.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "mine-audit-v26-su-plt-6-recheck-pass34",
@@ -43336,12 +43278,6 @@
           "title": "СПбГМТУ: собственная запись о выпускнике А. Д. Ботове, главный конструктор ПЛТ-6",
           "url": "https://www.smtu.ru/ru/vieweduprog/211/",
           "accessedAt": "2026-10-05"
-        },
-        {
-          "id": "source-reconstruction-v454-plt-6",
-          "title": "ПЛТ-6 (опытная) — иллюстративная реконструкция по музейного фото ПЛТ-2 (архив ALLMINES.NET, фото DK, 2014); исходное фото в каталог не копировалось",
-          "url": "https://allmines.net/catalog/russia/mines/plt2/",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -43801,7 +43737,7 @@
       "archived": 0,
       "modelStatus": "verified-experimental",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "ПЛТ-4М",
         "ПЛТ-4М (опытная)",
@@ -43817,17 +43753,7 @@
         "ru",
         "su"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-plt-4m",
-          "localPath": "images/reconstruction-v454-plt-4m.webp",
-          "caption": "ПЛТ-4М (опытная) — иллюстративная реконструкция внешнего вида по музейной фотографии ПЛТ-2 (архив ALLMINES.NET, фото DK, 2014). Не фотография и не рабочий чертёж; цвет и деталировка условны. Музейная ПЛТ-2 — более ранняя конструкция линии ПЛТ и не подтверждает внешний вид этого проекта.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-plt-4m.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "mine-audit-v26-su-plt-4m-recheck-pass34",
@@ -43864,12 +43790,6 @@
           "title": "Allmines — Плавающая подлодочная трубная мина ПЛТ-2",
           "url": "https://allmines.net/catalog/russia/mines/plt2/",
           "accessedAt": "2026-09-14"
-        },
-        {
-          "id": "source-reconstruction-v454-plt-4m",
-          "title": "ПЛТ-4М (опытная) — иллюстративная реконструкция по музейного фото ПЛТ-2 (архив ALLMINES.NET, фото DK, 2014); исходное фото в каталог не копировалось",
-          "url": "https://allmines.net/catalog/russia/mines/plt2/",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -43888,7 +43808,7 @@
       "archived": 0,
       "modelStatus": "verified-experimental",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "ПЛТ-5",
         "ПЛТ-5 (опытная)",
@@ -43904,17 +43824,7 @@
         "ru",
         "su"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-plt-5",
-          "localPath": "images/reconstruction-v454-plt-5.webp",
-          "caption": "ПЛТ-5 (опытная) — иллюстративная реконструкция внешнего вида по музейной фотографии ПЛТ-2 (архив ALLMINES.NET, фото DK, 2014). Не фотография и не рабочий чертёж; цвет и деталировка условны. Музейная ПЛТ-2 — более ранняя конструкция линии ПЛТ и не подтверждает внешний вид этого проекта.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-plt-5.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "mine-audit-v26-su-plt-5-recheck-pass34",
@@ -43951,12 +43861,6 @@
           "title": "Allmines — Плавающая подлодочная трубная мина ПЛТ-2",
           "url": "https://allmines.net/catalog/russia/mines/plt2/",
           "accessedAt": "2026-09-14"
-        },
-        {
-          "id": "source-reconstruction-v454-plt-5",
-          "title": "ПЛТ-5 (опытная) — иллюстративная реконструкция по музейного фото ПЛТ-2 (архив ALLMINES.NET, фото DK, 2014); исходное фото в каталог не копировалось",
-          "url": "https://allmines.net/catalog/russia/mines/plt2/",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -57770,7 +57674,7 @@
       "archived": 0,
       "modelStatus": "source-confirmed-candidate",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "УДМ-3",
         "кандидат морской мины",
@@ -57782,17 +57686,7 @@
         "ru",
         "su"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-udm-3",
-          "localPath": "images/reconstruction-v454-udm-3.webp",
-          "caption": "УДМ-3 — условная иллюстративная реконструкция по музейной фотографии УДМ-Э (архив ALLMINES.NET, фото DK, 2014). Не фотография и не рабочий чертёж; цвет и деталировка условны. Фотография УДМ-Э не описывает индекс УДМ-3.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-udm-3.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "ordnance-v27-udm-3-oboznachenie-ne-podtverzhdeno-recheck-pass35",
@@ -57817,12 +57711,6 @@
           "title": "Оборонпром — исторический перечень разработок предприятия",
           "url": "https://oboron-prom.ru/page%2C54%2Cpredpriyatiya-351-400.html",
           "accessedAt": "2026-09-13"
-        },
-        {
-          "id": "source-reconstruction-v454-udm-3",
-          "title": "УДМ-3 — иллюстративная реконструкция по музейного фото УДМ-Э (архив ALLMINES.NET, фото DK, 2014); исходное фото в каталог не копировалось",
-          "url": "https://allmines.net/catalog/russia/mines/udme/",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
@@ -57918,7 +57806,7 @@
       "archived": 0,
       "modelStatus": "source-confirmed-candidate",
       "sourceGrade": "B",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "КРАБ-М",
         "кандидат морской мины",
@@ -57930,17 +57818,7 @@
         "ru",
         "su"
       ],
-      "images": [
-        {
-          "id": "reconstruction-v454-krab-m",
-          "localPath": "images/reconstruction-v454-krab-m.webp",
-          "caption": "КРАБ-М — условная иллюстративная реконструкция по музейной фотографии КБ-КРАБ (архив ALLMINES.NET, фото DK, 2014). Не фотография и не рабочий чертёж; цвет и деталировка условны. КБ-КРАБ — отдельная, более ранняя мина; снимок не подтверждает внешний вид КРАБ-М.",
-          "width": 1024,
-          "height": 1024,
-          "position": 0,
-          "thumbnailPath": "thumbs/reconstruction-v454-krab-m.webp"
-        }
-      ],
+      "images": [],
       "sources": [
         {
           "id": "ordnance-v27-krab-m-oboznachenie-ne-podtverzhdeno-recheck-pass35",
@@ -57971,12 +57849,6 @@
           "title": "Allmines: КБ-КРАБ — отдельная модель, не доказательство КРАБ-М",
           "url": "https://allmines.net/catalog/russia/mines/crab/",
           "accessedAt": "2026-09-27"
-        },
-        {
-          "id": "source-reconstruction-v454-krab-m",
-          "title": "КРАБ-М — иллюстративная реконструкция по музейного фото КБ-КРАБ (архив ALLMINES.NET, фото DK, 2014); исходное фото в каталог не копировалось",
-          "url": "https://allmines.net/catalog/russia/mines/crab/",
-          "accessedAt": "2026-12-19"
         }
       ],
       "searchProjection": "reader"
