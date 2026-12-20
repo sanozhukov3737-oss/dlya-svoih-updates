@@ -46,7 +46,7 @@ class CollectionTests(unittest.TestCase):
     def test_index_matches_real_cards_and_unconfirmed_models_are_separate(self):
         index=json.loads((ASSETS/'card-index.json').read_text(encoding='utf-8'))
         ids={c for m in MODELS for c in m['cardIds']}
-        self.assertEqual(511,len(ids))
+        self.assertEqual(509,len(ids))
         self.assertEqual(sorted(ids),index)
         if catalog_cards()==1695:
             with sqlite3.connect('file:'+str(DATABASE)+'?mode=ro',uri=True) as db:

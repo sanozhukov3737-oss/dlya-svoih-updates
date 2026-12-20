@@ -27,8 +27,7 @@
       "file": "m18a1-claymore.glb",
       "title": "M18A1 Claymore",
       "cardIds": [
-        "eng-m18a1",
-        "ordnance-v29-ga-0371"
+        "eng-m18a1"
       ],
       "subtitle": "Внешний вид",
       "author": "Charlie Tinley",
@@ -1965,8 +1964,7 @@
       "subtitle": "Существующая модель · повторная привязка",
       "file": "m86-exterior.glb",
       "cardIds": [
-        "eng-m86-pdm",
-        "ordnance-v29-ga-0377"
+        "eng-m86-pdm"
       ],
       "proposedCardIds": [
         "ordnance-v29-ga-0377"
