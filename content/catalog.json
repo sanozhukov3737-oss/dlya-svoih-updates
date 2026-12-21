@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 470,
-  "catalogVersion": 470,
+  "contentVersion": 471,
+  "catalogVersion": 471,
   "countries": [
     {
       "id": "ru",
@@ -72383,7 +72383,7 @@
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "60 мм M769",
         "Миномётные боеприпасы",
@@ -72404,6 +72404,15 @@
           "height": 564,
           "position": 0,
           "thumbnailPath": "thumbs/v29-army-ga-0244.webp"
+        },
+        {
+          "id": "exterior-471-m769",
+          "localPath": "images/exterior-471-m769.webp",
+          "caption": "M769 — 60-мм учебно-практическая мина: наружный рисунок из TM 43-0001-28, печатная с. 4-30.1 (PDF 438), с размером 14.88 MAX и маркировкой CRTG M769. Не фотография. Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, формат WebP.",
+          "width": 1600,
+          "height": 446,
+          "position": 1,
+          "thumbnailPath": "thumbs/exterior-471-m769.webp"
         }
       ],
       "sources": [
@@ -72418,6 +72427,12 @@
           "title": "U.S. Army CPE — Mortar Ammo",
           "url": "https://www.cpeae.army.mil/Project-Offices/PM-CAS/Organizations/CONVENTIONAL-AMMUNITION/Products/MORTAR-AMMO/",
           "accessedAt": "2026-09-12"
+        },
+        {
+          "id": "exterior-471-m769-source",
+          "title": "TM 43-0001-28, печатная с. 4-30.1 (PDF 438): наружный рисунок",
+          "url": "https://archive.org/details/milmanual-tm-43-0001-28-army-ammunition-data-sheets",
+          "accessedAt": "2026-12-20"
         }
       ],
       "searchProjection": "reader"
@@ -73328,13 +73343,13 @@
       "title": "81 мм M816",
       "summary": "M816 — американская 81-мм инфракрасная осветительная миномётная мина парашютного типа. Трубчатый стальной корпус, хвостовой конус и стабилизатор образуют вытянутый силуэт. Её световой сигнал предназначен для наблюдения через приборы ночного видения.",
       "body": "## Описание\n\nM816 — американская 81-мм инфракрасная осветительная миномётная мина парашютного типа. Трубчатый стальной корпус, хвостовой конус и стабилизатор образуют вытянутый силуэт. Её световой сигнал предназначен для наблюдения через приборы ночного видения.\n\nВ той же 81-мм номенклатуре существует M853A1 с видимым освещением. Инфракрасное направление получило отдельные модели и в соседних калибрах — 60-мм M767 и 120-мм M983. Эта группа отражает расширение световых семейств, у которых одинаковый тип сигнала сочетается с разными корпусами.\n\n## Характеристики\n\n| Параметр | Значение |\n|---|---|\n| Калибр | 81 мм |\n| Тип | Инфракрасная осветительная |\n| Масса | ≈4,20 кг |\n| Длина изделия | ≈647 мм |\n| Осветительный состав | Инфракрасный осветительный состав |\n| Масса осветительного состава | 2,99 кг — строка Filler and weight |\n\n## При обнаружении\n\nНе приближайтесь, не трогайте и не перемещайте предмет. Отойдите по уже пройденному пути, предупредите окружающих и сообщите местным экстренным службам.",
-      "thumbnailPath": "thumbs/v29-army-ga-0263.webp",
+      "thumbnailPath": "thumbs/exterior-471-m816.webp",
       "contentStatus": "source_only",
       "reviewedAt": "2026-09-12",
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-20",
       "tags": [
         "81 мм M816",
         "Миномётные боеприпасы",
@@ -73349,13 +73364,13 @@
       ],
       "images": [
         {
-          "id": "ordnance-v29-ga-0263-visual-0",
-          "localPath": "images/v29-army-ga-0263.webp",
-          "caption": "Точное официальное предметное изображение: 81 мм M816. Источник не уточняет, является ли файл фотографией или студийным рендером. Источник: U.S. Army PAE ASA.",
-          "width": 41,
-          "height": 235,
+          "id": "exterior-471-m816",
+          "localPath": "images/exterior-471-m816.webp",
+          "caption": "M816 — 81-мм инфракрасная осветительная мина: наружный рисунок из TM 43-0001-28, печатная с. 4-66.1 (PDF 476). Не фотография. Маркировка на рисунке — «IR ILLUM 81MM CTG XM816»: XM816 — обозначение периода разработки, под которым изделие напечатано на листе (заголовок листа — M816). Армия США; public domain (произведение федерального правительства США). Извлечён только наружный вид, формат WebP.",
+          "width": 1600,
+          "height": 243,
           "position": 0,
-          "thumbnailPath": "thumbs/v29-army-ga-0263.webp"
+          "thumbnailPath": "thumbs/exterior-471-m816.webp"
         }
       ],
       "sources": [
@@ -73376,6 +73391,12 @@
           "title": "U.S. Army CPE — Mortar Ammo",
           "url": "https://www.cpeae.army.mil/Project-Offices/PM-CAS/Organizations/CONVENTIONAL-AMMUNITION/Products/MORTAR-AMMO/",
           "accessedAt": "2026-09-12"
+        },
+        {
+          "id": "exterior-471-m816-source",
+          "title": "TM 43-0001-28, печатная с. 4-66.1 (PDF 476): наружный рисунок",
+          "url": "https://archive.org/details/milmanual-tm-43-0001-28-army-ammunition-data-sheets",
+          "accessedAt": "2026-12-20"
         }
       ],
       "searchProjection": "reader"
