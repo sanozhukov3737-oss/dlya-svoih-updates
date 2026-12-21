@@ -36,7 +36,7 @@ a8addf3694d8b7c3b68243c9764b1b86d2484d52b3e57701a95a0f655d6169f6  README.md
 a76f26ef08320db8193297d827b3d93ece05294b5c7b0c4cc5b28e18a293789c  README_APP_124.txt
 f5d4e55701e2244ee6e8fd5a97519097ad5dfb12de272840fe325aaa7919dfe3  README_RU.md
 b15bca64c579f2e821b25060e6fef2bd14830316b1f4f247c64c895c910d94c0  app-0.3.124-source-patch.zip
-fb32602c54b9d60cade8b8d2d403e3a450ee39affb3162f5de18e4b2f4b8acf4  app/build.gradle.kts
+c595f72bda88c9591e563ee92f165da18b33da4046b20a94d78e4ecd3f24a6d1  app/build.gradle.kts
 52947b0eaaf58ee7ab160824bb30a19d2d01f2c0d03890c5d59219a7fb5c97c2  app/proguard-rules.pro
 1491415297f52b3d93442d0bf87d8da83fdd3ac79f8990ff84cb821b2e555042  app/schemas/README.md
 5ee32bed45517b5925c5a06f26d716d598aa95f9e879a48a3cc8fc4d066e48b4  app/schemas/ru.dlyasvoih.app.data.local.GuideDatabase/3.json
@@ -71,8 +71,8 @@ d2d6f331d1a8269ec08f1d80f4af26c18976966e415bc2361d01014464855711  app/src/androi
 518983ee02fc00ef3a7e3e0c9aa74ec742287a841402b21acf3f81514af130bd  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/SourcesCardTest.kt
 65c29bc96dde2ff5b6403a4f5fa4a9a17eb5883c2f96f2fca698630b4cdf1a5d  app/src/androidTest/java/ru/dlyasvoih/app/ui/screens/UpdateScreenTest.kt
 8e105bfb5851ca30efe0f7270df8f9523495956376492b3650ed2c39e002a8ee  app/src/main/AndroidManifest.xml
-9d2e5837df4ee69fa41a72177a4747c74b6b83c45845ef16bd78827bca0f18a0  app/src/main/assets/database/content-version.txt
-8304e4df0da2e4de036cd50f9f64f4f99e5fd1d2a5adf47f9bc5fb888bfee8aa  app/src/main/assets/database/guide-v29.db
+f8de392b88cbc0c25ad7724620c3cbc750be7032e2f6c0938eb175dbada2640d  app/src/main/assets/database/content-version.txt
+b91ec1eade2143cfd90d081317d2041eb737d8064a0a706106c5a245223f1c84  app/src/main/assets/database/guide-v29.db
 8ff10792da374979aa64b8269f90747d39fed23a10f2df9c79d6efc190b232e4  app/src/main/assets/images/ao-v208-ao-v208-de-az39.webp
 c83610c418efe03e3817b48834c8482f9b3d75b1c59bddc62672516d1cc9bfd9  app/src/main/assets/images/ao-v208-ao-v208-de-az5045.webp
 2d0cc352c15cd77d8218205bab88a947dc77cc031adc7f6c069184cccf30d977  app/src/main/assets/images/ao-v208-ao-v208-de-pzgr18.webp
@@ -1855,6 +1855,7 @@ cbab109af1d24a157e6be097748965e5ed4f69fb029c88bc8dc46252d90310e3  app/src/main/a
 21232a2d1044dfd554c5ab4705742634e124127386c5f7e2728725798b4c6a6f  app/src/main/assets/images/photo-v466-bonus-commons.webp
 13a95b9b4850d15ce83f5b639f14dd0237917ff826711f48e5b471f635f701ac  app/src/main/assets/images/photo-v470-gbu-28.webp
 7e411fdb9f63af0c8c6925c876cac87221cf82131017ee9403de6f78800c7ded  app/src/main/assets/images/photo-v470-spice-250.webp
+ef751c7e6de576f322b60f7ed10566a097cf35f3274afdeb7b2ffb6585d91e84  app/src/main/assets/images/photo-v472-kb-krab.webp
 3434cd10813edcb5bfb49084740b0bee692945410eb71b91a0e7a9d5349d20a8  app/src/main/assets/images/pptx-v166-02d797b74626c025.webp
 f9b4cbb7d26e58b68c9ec8d03f716c1ecfda90f423fd7e20f52b6ae8276c9473  app/src/main/assets/images/pptx-v166-044d5d1931120ec2.webp
 a1646e26194444f3123165cfb342b416aed665c9df2313b5c3dfaa39bf2ae8e1  app/src/main/assets/images/pptx-v166-24199ce026a6797a.webp
@@ -2710,6 +2711,7 @@ d8d679da681fe2fe467d16d31c0f14d65965657b8a7514b5a47ecf2029df315e  app/src/main/a
 5bb36c515c42cb4a87fd835c1ccfd082ad148834c0809a3a4af986fa6d81d65b  app/src/main/assets/images/reference-v7-128-0.webp
 6eb589ffba31accf907f50e4b8d814c0e370a73dad9741a0c2605e005af5dcc9  app/src/main/assets/images/reference-v7-129-0.webp
 0467bf67165f3dcfd63a48e2fb02fb894090747b20290bacdd0a0e77be992310  app/src/main/assets/images/reference-v7-133-0.webp
+3fc136d540411c4b099a2fdc9333cc029e65d484da79a2346f80410be2ae7bd7  app/src/main/assets/images/scheme-v472-kb-krab.webp
 ac7e83df17f728274460feff1c58fb2512d183d38ce2e30c67e7a7b97cd1b408  app/src/main/assets/images/school198-04df2b73aa26.jpg
 ac597b32741ca28c0f909d641388cac611d7d181f1093f8abd808f386c09312e  app/src/main/assets/images/school198-18f28ae62d49.jpg
 916e3b61b14ce4a208590f82addb6f4c1d4f6ea12d4a16956256b696a5e22b9a  app/src/main/assets/images/school198-2b8a9c5ecf54.jpg
@@ -3071,8 +3073,6 @@ fdc610c8b9d1c6944a85dc45ca17c7ae5eb7a0bc0893d841d7deb2f7ae37948b  app/src/main/a
 07755da2abc421329fbaaa203449d060c678bc6c73d6a44b08e472505d01da9a  app/src/main/assets/images/v29-army-ga-0054.webp
 2f229fa83f6d3aa4a0e74ba45feeccc8ff57065fe5ee0622d4f142cf3a123bf5  app/src/main/assets/images/v29-army-ga-0055.webp
 3f75f4e98f6d284b15bd046da30536f90eba3edadcf69968f5bb645a94183632  app/src/main/assets/images/v29-army-ga-0244.webp
-5c6c45007ddeab1042822f1e8666502c541307c9e98fce784572839e75936b87  app/src/main/assets/images/v29-army-ga-0265.webp
-fdab7a9dc8bbfeb7e2e2a769049d7171be889d4052f44aeea8fcaa8b02e4d919  app/src/main/assets/images/v29-army-ga-0266.webp
 9f5c4b8f2a928ef04a3d2d8bb53cc3dabb7a9a60633bb69bf7be668953d39ae4  app/src/main/assets/images/v29-s03-page-0034.webp
 0839c3dac1295f4c0a96580a998bc6765b43533381442b7ef7a9075d0c14b4bb  app/src/main/assets/images/v29-s03-page-0036.webp
 c656c99c51ab0829437d0a7a74458e3a50a0bbb1022d044116d2bed756e84303  app/src/main/assets/images/v29-s03-page-0038.webp
@@ -4962,6 +4962,7 @@ db9885d9b632c789cc044db491465752ddd1f88f7e26f610055e6e00b90b6fd2  app/src/main/a
 e41b19ff4643b27f86314cf419924e4c596a701607d17b62ef8d3bedc16ca32b  app/src/main/assets/thumbs/photo-v466-bonus-commons.webp
 3ff118a2d450abe5430c4a0930ea51d3ead030fbf0e85ed62fd7557a58b5d566  app/src/main/assets/thumbs/photo-v470-gbu-28.webp
 f953429d0cf4fa7837aa5118d23b376f39aaf7ce953c97161b4e208aa406cfca  app/src/main/assets/thumbs/photo-v470-spice-250.webp
+30b449d50fab31515798d7d99b30e15f7c9b1ccd80106aad119e8cbaffbcaf48  app/src/main/assets/thumbs/photo-v472-kb-krab.webp
 36b5c2c807031a1584e7b1615e1af3c193451ce953339ff1b920ba96754d8741  app/src/main/assets/thumbs/pptx-v166-02d797b74626c025.webp
 0cf00f571a3463779b1023f0186bf87f24606b3ba68ea2da27c25b17bd0bdf39  app/src/main/assets/thumbs/pptx-v166-044d5d1931120ec2.webp
 eb2afa8943c533160056292fec1d0fa1cf0b629578f1548b0e2a9ce692915309  app/src/main/assets/thumbs/pptx-v166-24199ce026a6797a.webp
@@ -5817,6 +5818,7 @@ fcb466d31443ea0074cda17e787c59330b0b35cb1f0132b445f40317967edf5a  app/src/main/a
 e86cfca425663cbfdde45a1a96e6bbde90048f010814416f8c183451d738e3ba  app/src/main/assets/thumbs/reference-v7-128-0.webp
 faaff2b5519453cd8fb685a239d8e9c32dec386f5631a82a06466a596e5f8648  app/src/main/assets/thumbs/reference-v7-129-0.webp
 1bbaf7550a615586307da43b32a890632451ec1ef66f5778b9f717a3d79aae26  app/src/main/assets/thumbs/reference-v7-133-0.webp
+6be1fc6c083e4fd3bf78c28006171b78847054d5446f663cb6242ea205d4d8bd  app/src/main/assets/thumbs/scheme-v472-kb-krab.webp
 873bff78157b9e750d2f592e7e66f3c2998aeb9e9eedeacfd78e89b8ae683021  app/src/main/assets/thumbs/school198-04df2b73aa26.jpg
 bae12332c5730129ae540584111a7d307a2626f03a2b486eaddbd3507463fcaf  app/src/main/assets/thumbs/school198-18f28ae62d49.jpg
 bc0d87ae98a34cf79d8238d9a1f5b83bbf2cf2027d12a2281dc73bbf8cfc628c  app/src/main/assets/thumbs/school198-2b8a9c5ecf54.jpg
@@ -6178,8 +6180,6 @@ fc00427c1d7534aee5d3f3611bbdd581f88f3f00d5ffbc1a153e659480a451d8  app/src/main/a
 4f7a888fcbd8ebc3582efa5d4590e59a4e675fb1f6e27826fcd4f15f4ffd8d31  app/src/main/assets/thumbs/v29-army-ga-0054.webp
 5df54727b33a9693656ff1e408b625cf227ac69fd4cc4efe78209f75aa42db2e  app/src/main/assets/thumbs/v29-army-ga-0055.webp
 d10729ca860cc714ec20676bbaa62ac13c9004708be4d5ed47e5775453546079  app/src/main/assets/thumbs/v29-army-ga-0244.webp
-302dddea9fd24b33a114981d79522c6e4178372b8a2d7d56c417288f669cb602  app/src/main/assets/thumbs/v29-army-ga-0265.webp
-862f4e55ecc1c7f8ad43a91438ac62bc15c81f1c2ce3420612f54654490d75a7  app/src/main/assets/thumbs/v29-army-ga-0266.webp
 4afe6bfe490fb453027b5d2496c205785cc2e3038510acfd6559282c678d368a  app/src/main/assets/thumbs/v29-s03-page-0034.webp
 dac5d4a6e8bed100c4c87c7cf97774e3c53260b13be66ddd0192f5b15b16b5b9  app/src/main/assets/thumbs/v29-s03-page-0036.webp
 af030cae6dc2089581f3784a1ebb78975f1a273e106e74b0ae199b05b9daa217  app/src/main/assets/thumbs/v29-s03-page-0038.webp
@@ -6445,7 +6445,7 @@ a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  baselineprofil
 a39f2408db4c26b383b69e5b705580e63a70567317b166f4663078ab0912ad0c  benchmark/src/main/AndroidManifest.xml
 4810f197b279c2e96a4c6554320e96c997f928e98f7325cb14806c93ed84ed3a  benchmark/src/main/java/ru/dlyasvoih/benchmark/GuideBenchmarks.kt
 996107d8c032620faa44e14665d8855848dca8dafc37d683723c683adc3a91fe  build.gradle.kts
-e7ec08a48a6d858e003439920964924d5e65f4878e6101502d967f09beaf638b  content/catalog.json
+aac3243509cdfc496fab03017fab3e9d24d28c32abf4557e1e0e016054602285  content/catalog.json
 669e95b930272cda327099c81e9cbfdb7b289f27d9a1ffb5692834e404090562  content/first_aid_review_v190.json
 7f6bffecd785056d89c2e43d6af7d7f30e81c4fc53315eb4e80861b76d669c45  content/inputs/pdf198-assets-manifest.json
 5ad31bcd5caa99317541d63513599f300c9fd07ce033ac01e3c766fa9b3090fb  content/inputs/school198-assets-manifest.json
@@ -6599,6 +6599,7 @@ dda77e40cf198f5b77bfc7bc3b0118e8b70c766961be0b08bb353e2b952d93a8  content/releas
 3dd65be1140abd360e40bf9fa79a9452c2dffc0557abf6f1239fcbfcd4720528  content/releases/app-0.3.216.json
 ffc4926d06d39cc7d9f0831ff41243594b1e72083752d62447090408a3cc8531  content/releases/app-0.3.217.json
 81469d62b9db796020bb01898fd90f7311905cbaaf73fa463ccfcd65ef535746  content/releases/app-0.3.218.json
+f3e00601adb650f65e20ae01cff03257fbc73e4fb3f6d8fc0ff7ecd3b50de0cd  content/releases/app-0.3.219.json
 6297324ade5f3e192b6c9a94e61361cdc1e58e7a205328430d4965f5a7895bb5  content/schema.sql
 200719558de968a07c9da2b2b4c6c40645cd8102dad62fb05bac4199bc7e74ff  docs/ALL_CARDS_FILLING_AUDIT.csv
 362302f442a22af367fd4ecb0fe959193e4d3e5c33a9b1c6e322c5e8d5997d34  docs/ALL_CARDS_TTX_AUDIT.csv
@@ -6741,6 +6742,7 @@ db04b4b646437512244e329629c5da6f92117533bd194f4b4107b0547cb7d301  tools/apply_av
 96ab91db9655cc5578653f0f50531cc91b538f4606f904c9f64e67ec21f842d5  tools/apply_better_drawings_462.py
 79e43956214c4f01918a6239d837e64104d428a24d6cb6ccaada93add786a1b8  tools/apply_broken_rows_440.py
 3e6f72a93219c0a549f380c66bb72c0c4b8314fd081d0e9dd90d763d7853c009  tools/apply_bst_image_fix_275.py
+a65c921494d28069599826e8b01d1f54934f4b3130f5e286afd0b85602e9e331  tools/apply_candidates_472.py
 1e8d6940d6ca1af87a4328899971f4ec0158f11a8291c71b076b61fda3612c17  tools/apply_candidates_audit_460.py
 43a7e464d11cfe07f7b987b8f0ed76fb333fca1f8e0d2e8ebd7d23b61bd7eefb  tools/apply_cannon_ammunition_322.py
 8c31eb8ea4943d2b7866dd5d3b533a51d7535415fb298e07a37ca41d197e3666  tools/apply_caption_caliber_fix_273.py

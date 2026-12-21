@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "contentVersion": 472,
-  "catalogVersion": 472,
+  "contentVersion": 473,
+  "catalogVersion": 473,
   "countries": [
     {
       "id": "ru",
@@ -60778,7 +60778,7 @@
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-21",
       "tags": [
         "155 мм M1123 illuminating",
         "Артиллерийские снаряды",
@@ -60799,6 +60799,15 @@
           "height": 565,
           "position": 0,
           "thumbnailPath": "thumbs/v29-army-ga-0054.webp"
+        },
+        {
+          "id": "scheme-v473-illum-155-m1123",
+          "localPath": "images/scheme-v473-illum-155.webp",
+          "caption": "155-мм осветительный снаряд: схема-разрез из буклета U.S. Army JPEO A&S Portfolio Book 2025. В буклете одна и та же схема напечатана на страницах обеих моделей — M1123 (CAS-29, PDF 56) и M1124 (CAS-30, PDF 57), поэтому она показывает общее устройство 155-мм осветительного снаряда, а не различия этих двух моделей. Не фотография. Одобрено к открытой публикации (PAO #120-25, 19.11.2024).",
+          "width": 408,
+          "height": 300,
+          "position": 1,
+          "thumbnailPath": "thumbs/scheme-v473-illum-155.webp"
         }
       ],
       "sources": [
@@ -60831,7 +60840,7 @@
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-21",
       "tags": [
         "155 мм M1124 illuminating",
         "Артиллерийские снаряды",
@@ -60852,6 +60861,15 @@
           "height": 562,
           "position": 0,
           "thumbnailPath": "thumbs/v29-army-ga-0055.webp"
+        },
+        {
+          "id": "scheme-v473-illum-155-m1124",
+          "localPath": "images/scheme-v473-illum-155.webp",
+          "caption": "155-мм осветительный снаряд: схема-разрез из буклета U.S. Army JPEO A&S Portfolio Book 2025. В буклете одна и та же схема напечатана на страницах обеих моделей — M1123 (CAS-29, PDF 56) и M1124 (CAS-30, PDF 57), поэтому она показывает общее устройство 155-мм осветительного снаряда, а не различия этих двух моделей. Не фотография. Одобрено к открытой публикации (PAO #120-25, 19.11.2024).",
+          "width": 408,
+          "height": 300,
+          "position": 1,
+          "thumbnailPath": "thumbs/scheme-v473-illum-155.webp"
         }
       ],
       "sources": [
@@ -73259,13 +73277,13 @@
       "title": "81 мм M821A2",
       "summary": "M821A2 — американская 81-мм осколочно-фугасная миномётная мина с корпусом из стали HF-1. Плавная головная часть, наружное обтюрирующее кольцо и хвостовой стабилизатор сохраняют общий силуэт семейства M821. По пропорциям она близка к M889A2.",
       "body": "## Описание\n\nM821A2 — американская 81-мм осколочно-фугасная миномётная мина с корпусом из стали HF-1. Плавная головная часть, наружное обтюрирующее кольцо и хвостовой стабилизатор сохраняют общий силуэт семейства M821. По пропорциям она близка к M889A2.\n\nИсходная M821 получила стандартный статус в июле 1984 года и имела корпус из чугуна с шаровидным графитом. Стальные исполнения продолжили эту боевую линию. В её истории переход к другому материалу сочетался с сохранением знакомой миномётной формы и развитием отдельных модификаций A1, A2 и A4.\n\n## Характеристики\n\n| Параметр | Значение |\n|---|---|\n| Калибр | 81 мм |\n| Тип | Осколочно-фугасная |\n| основное ВВ (M821A2 / M889A2) | Composition B |\n| масса основного ВВ (M821A2 / M889A2) | Около 2 lb (≈0,907 кг) |\n| масса полного изделия (M821A2 / M889A2) | 9,42 lb (≈4,273 кг) |\n| длина (M821A2 / M889A2) | 19,6 in (≈497,8 мм) |\n| корпус (M821A2 / M889A2) | Сталь HF-1 |\n\n## При обнаружении\n\nНе приближайтесь, не трогайте и не перемещайте предмет. Отойдите по уже пройденному пути, предупредите окружающих и сообщите местным экстренным службам.",
-      "thumbnailPath": "thumbs/v29-army-ga-0265.webp",
+      "thumbnailPath": "thumbs/photo-v473-m821a2.webp",
       "contentStatus": "source_only",
       "reviewedAt": "2026-09-12",
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-21",
       "tags": [
         "81 мм M821A2",
         "Миномётные боеприпасы",
@@ -73279,13 +73297,13 @@
       ],
       "images": [
         {
-          "id": "ordnance-v29-ga-0265-visual-0",
-          "localPath": "images/v29-army-ga-0265.webp",
-          "caption": "Точное официальное предметное изображение: 81 мм M821A2. Источник не уточняет, является ли файл фотографией или студийным рендером. Источник: U.S. Army PAE ASA.",
-          "width": 41,
-          "height": 232,
+          "id": "photo-v473-m821a2",
+          "localPath": "images/photo-v473-m821a2.webp",
+          "caption": "M821A2: морской пехотинец держит 81-мм осколочно-фугасную мину M821A2, извлекая её из укупорки (Camp Lejeune, 8 февраля 2017). Подпись источника прямо называет мину «M821A2 High Explosive mortar round»; видны корпус с зелёным пояском, взрыватель и метательные заряды на хвостовике. Фото: сержант Anthony Mesa, КМП США; общественное достояние (Public domain), уменьшение и WebP без ретуши.",
+          "width": 1600,
+          "height": 1067,
           "position": 0,
-          "thumbnailPath": "thumbs/v29-army-ga-0265.webp"
+          "thumbnailPath": "thumbs/photo-v473-m821a2.webp"
         }
       ],
       "sources": [
@@ -73300,6 +73318,12 @@
           "title": "U.S. Army CPE — Mortar Ammo",
           "url": "https://www.cpeae.army.mil/Project-Offices/PM-CAS/Organizations/CONVENTIONAL-AMMUNITION/Products/MORTAR-AMMO/",
           "accessedAt": "2026-09-12"
+        },
+        {
+          "id": "photo-v473-m821a2-source",
+          "title": "DVIDS — «Dropping Mortars with 2/6», изображение 3153929 (фото сержанта Anthony Mesa, КМП США, 08.02.2017): мина M821A2 в руках морского пехотинца",
+          "url": "https://www.dvidshub.net/image/3153929/dropping-mortars-with-2-6",
+          "accessedAt": "2026-12-21"
         }
       ],
       "searchProjection": "reader"
@@ -73312,13 +73336,13 @@
       "title": "81 мм M821A4",
       "summary": "M821A4 — американская 81-мм осколочно-фугасная миномётная мина современной линии M821. Стальной корпус HF-1 с хвостовым стабилизатором сохраняет общий наружный силуэт семейства. Полный индекс выделяет A4 среди более ранних версий.",
       "body": "## Описание\n\nM821A4 — американская 81-мм осколочно-фугасная миномётная мина современной линии M821. Стальной корпус HF-1 с хвостовым стабилизатором сохраняет общий наружный силуэт семейства. Полный индекс выделяет A4 среди более ранних версий.\n\nМодель получила полный допуск к снабжению армии США. Её история продолжает развитие линии, начавшейся с чугунной M821 и перешедшей к стальным исполнениям. Рядом существует семейство M889. Эти две ветви занимают собственные места в американской боевой номенклатуре одного миномётного калибра.\n\n## Характеристики\n\n| Параметр | Значение |\n|---|---|\n| Калибр | 81 мм |\n| Тип | Осколочно-фугасная |\n| Масса | ≈4,39 кг |\n| Тип ВВ | IMX-104 — основное ВВ M821A4 |\n| Полная масса M821A4 | 9,67 lb (≈4,386 кг) |\n\n## При обнаружении\n\nНе приближайтесь, не трогайте и не перемещайте предмет. Отойдите по уже пройденному пути, предупредите окружающих и сообщите местным экстренным службам.",
-      "thumbnailPath": "thumbs/v29-army-ga-0266.webp",
+      "thumbnailPath": "thumbs/photo-v473-m821a4.webp",
       "contentStatus": "source_only",
       "reviewedAt": "2026-09-12",
       "archived": 0,
       "modelStatus": "verified-model",
       "sourceGrade": "A",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-21",
       "tags": [
         "81 мм M821A4",
         "Миномётные боеприпасы",
@@ -73332,13 +73356,13 @@
       ],
       "images": [
         {
-          "id": "ordnance-v29-ga-0266-visual-0",
-          "localPath": "images/v29-army-ga-0266.webp",
-          "caption": "Точное официальное предметное изображение: 81 мм M821A4. Источник не уточняет, является ли файл фотографией или студийным рендером. Источник: U.S. Army PAE ASA.",
-          "width": 39,
-          "height": 236,
+          "id": "photo-v473-m821a4",
+          "localPath": "images/photo-v473-m821a4.webp",
+          "caption": "M821A4 — 81-мм осколочно-фугасная мина: наружный вид образца с маркировкой «81 M / IMX-104 / CTG M821A4» и предупреждающей надписью WARNING. Источник: U.S. Army CPE A&E — 2026 Product Portfolio Book, CAS-68 (PDF 99); одобрено к открытой публикации (PAO Log #130-26). Изображение уменьшено и преобразовано в WebP.",
+          "width": 102,
+          "height": 512,
           "position": 0,
-          "thumbnailPath": "thumbs/v29-army-ga-0266.webp"
+          "thumbnailPath": "thumbs/photo-v473-m821a4.webp"
         }
       ],
       "sources": [
@@ -73353,6 +73377,12 @@
           "title": "U.S. Army CPE — Mortar Ammo",
           "url": "https://www.cpeae.army.mil/Project-Offices/PM-CAS/Organizations/CONVENTIONAL-AMMUNITION/Products/MORTAR-AMMO/",
           "accessedAt": "2026-09-12"
+        },
+        {
+          "id": "photo-v473-m821a4-source",
+          "title": "U.S. Army CPE A&E — 2026 Product Portfolio Book, CAS-68 (PDF 99): фото 81-мм мины M821A4",
+          "url": "https://web.archive.org/web/20260518220807/https://www.cpeae.army.mil/Portals/94/Documents/CPE%20AE%202026%20Portfolio%20Book.pdf",
+          "accessedAt": "2026-12-21"
         }
       ],
       "searchProjection": "reader"
